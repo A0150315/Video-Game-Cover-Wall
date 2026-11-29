@@ -2000,14 +2000,14 @@
       "data/covers/501.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/9cbe38ee91368cef7c0f22de9c3461e3.png",
       "https://cdn2.steamgriddb.com/hero/a0715b3d3eeed8446fc3bf227c1e4b83.png",
+      "https://cdn2.steamgriddb.com/hero/9cbe38ee91368cef7c0f22de9c3461e3.png",
       "https://cdn2.steamgriddb.com/hero/388814209b675f2845e8737658701033.png",
       "https://cdn2.steamgriddb.com/hero/14d203158e5c5fd54555ecd1bd9ed8e3.png",
       "https://cdn2.steamgriddb.com/hero/7556224206e7d2a665dc14caa39ee31d.jpg",
       "https://cdn2.steamgriddb.com/hero/4cba8b40e26654975d5ed2256eeba2e2.png",
-      "https://cdn2.steamgriddb.com/hero/1087ef240a4fa531a4cec93d41621ca8.png",
-      "https://cdn2.steamgriddb.com/hero/7273e671a40fa9f0d3867d1098d5ac6e.png"
+      "https://cdn2.steamgriddb.com/hero/3c698034bf38af698fef6476da642fc9.png",
+      "https://cdn2.steamgriddb.com/hero/1087ef240a4fa531a4cec93d41621ca8.png"
     ],
     "releaseYear": 2011,
     "rating": 89,
@@ -2195,33 +2195,6 @@
     ]
   },
   {
-    "id": 379,
-    "name": "Metal Gear Solid 3: Snake Eater",
-    "posters": [
-      "data/covers/379.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/898dd2ab046b0799b69b6e57dd227554.png",
-      "https://cdn2.steamgriddb.com/hero/3c687c0abb1040e2f9be3a629c7da92e.jpg",
-      "https://cdn2.steamgriddb.com/hero/c5ab0bc60ac7929182aadd08703f1ec6.png",
-      "https://cdn2.steamgriddb.com/hero/a59aff30810b066bbe31d1fae79596af.png",
-      "https://cdn2.steamgriddb.com/hero/151f5aa4ed74383868fc2640b53f51ad.jpg",
-      "https://cdn2.steamgriddb.com/hero/9edd04c32a175d1c87f8dbfebba55327.jpg",
-      "https://cdn2.steamgriddb.com/hero/4636da6d04d5bde99dd2c4facb6bc5a6.png",
-      "https://cdn2.steamgriddb.com/hero/20cd514c6a61ef42df3e74f583f3ed26.png"
-    ],
-    "releaseYear": 2004,
-    "rating": 89,
-    "platforms": [
-      "PlayStation 2"
-    ],
-    "genres": [
-      "Shooter",
-      "Tactical",
-      "Adventure"
-    ]
-  },
-  {
     "id": 7342,
     "name": "Inside",
     "posters": [
@@ -2252,6 +2225,33 @@
       "Puzzle",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 379,
+    "name": "Metal Gear Solid 3: Snake Eater",
+    "posters": [
+      "data/covers/379.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/898dd2ab046b0799b69b6e57dd227554.png",
+      "https://cdn2.steamgriddb.com/hero/3c687c0abb1040e2f9be3a629c7da92e.jpg",
+      "https://cdn2.steamgriddb.com/hero/c5ab0bc60ac7929182aadd08703f1ec6.png",
+      "https://cdn2.steamgriddb.com/hero/a59aff30810b066bbe31d1fae79596af.png",
+      "https://cdn2.steamgriddb.com/hero/151f5aa4ed74383868fc2640b53f51ad.jpg",
+      "https://cdn2.steamgriddb.com/hero/9edd04c32a175d1c87f8dbfebba55327.jpg",
+      "https://cdn2.steamgriddb.com/hero/4636da6d04d5bde99dd2c4facb6bc5a6.png",
+      "https://cdn2.steamgriddb.com/hero/20cd514c6a61ef42df3e74f583f3ed26.png"
+    ],
+    "releaseYear": 2004,
+    "rating": 89,
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genres": [
+      "Shooter",
+      "Tactical",
+      "Adventure"
     ]
   },
   {
@@ -3109,9 +3109,9 @@
       "https://cdn2.steamgriddb.com/hero/8283d674a3e149941c5f8f45394cafc4.jpg",
       "https://cdn2.steamgriddb.com/hero/d91f21b6b8cbe6052238e959ef52ffb8.png",
       "https://cdn2.steamgriddb.com/hero/df07a467909d836eec9ca188a259aec0.png",
-      "https://cdn2.steamgriddb.com/hero/5c6b2bbb65d235600c127377c571410c.png",
       "https://cdn2.steamgriddb.com/hero/1d075e2fdbc8e2e66a47b39a0652ce31.png",
-      "https://cdn2.steamgriddb.com/hero/b877c34c37d3ab54dcabe110b6a67214.jpg"
+      "https://cdn2.steamgriddb.com/hero/b877c34c37d3ab54dcabe110b6a67214.jpg",
+      "https://cdn2.steamgriddb.com/hero/2f3c86149a0c6576d582a7d9fcabde4a.png"
     ],
     "releaseYear": 2007,
     "rating": 88,
@@ -3754,6 +3754,34 @@
     ]
   },
   {
+    "id": 15,
+    "name": "Fallout 3",
+    "posters": [
+      "data/covers/15.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/8c8a58fa97c205ff222de3685497742c.jpg",
+      "https://cdn2.steamgriddb.com/hero/effbb64ff6c9b38c6fcb05185cd22fc3.png",
+      "https://cdn2.steamgriddb.com/hero/dcd452092643b695257a74108459b8f3.png",
+      "https://cdn2.steamgriddb.com/hero/419af05350a960dc3b7a2c33be433f77.png",
+      "https://cdn2.steamgriddb.com/hero/045723a2e194ae8b07890dace311b402.png",
+      "https://cdn2.steamgriddb.com/hero/06a8fa39df8824ef3790040b57f6313a.png",
+      "https://cdn2.steamgriddb.com/hero/e5f8b398ee10d01e54ac6eded1976343.jpg",
+      "https://cdn2.steamgriddb.com/hero/d6e051bf653f19c95b4418047625027a.jpg"
+    ],
+    "releaseYear": 2008,
+    "rating": 86,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)"
+    ]
+  },
+  {
     "id": 118,
     "name": "Star Wars: Knights of the Old Republic II - The Sith Lords",
     "posters": [
@@ -3785,34 +3813,6 @@
       "Strategy",
       "Turn-based strategy (TBS)",
       "Adventure"
-    ]
-  },
-  {
-    "id": 15,
-    "name": "Fallout 3",
-    "posters": [
-      "data/covers/15.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/8c8a58fa97c205ff222de3685497742c.jpg",
-      "https://cdn2.steamgriddb.com/hero/effbb64ff6c9b38c6fcb05185cd22fc3.png",
-      "https://cdn2.steamgriddb.com/hero/dcd452092643b695257a74108459b8f3.png",
-      "https://cdn2.steamgriddb.com/hero/419af05350a960dc3b7a2c33be433f77.png",
-      "https://cdn2.steamgriddb.com/hero/045723a2e194ae8b07890dace311b402.png",
-      "https://cdn2.steamgriddb.com/hero/06a8fa39df8824ef3790040b57f6313a.png",
-      "https://cdn2.steamgriddb.com/hero/e5f8b398ee10d01e54ac6eded1976343.jpg",
-      "https://cdn2.steamgriddb.com/hero/d6e051bf653f19c95b4418047625027a.jpg"
-    ],
-    "releaseYear": 2008,
-    "rating": 86,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Shooter",
-      "Role-playing (RPG)"
     ]
   },
   {
@@ -4339,11 +4339,11 @@
       "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
       "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
       "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png",
-      "https://cdn2.steamgriddb.com/hero/b6d47af3f16e74c77a68d734daeba91d.png"
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
+      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
     ],
     "releaseYear": 2026,
-    "rating": 96,
+    "rating": 95,
     "platforms": [
       "Xbox Series X|S",
       "PlayStation 5"
@@ -5424,10 +5424,10 @@
       "https://cdn2.steamgriddb.com/hero/d4c2e4a3297fe25a71d030b67eb83bfc.png",
       "https://cdn2.steamgriddb.com/hero/de1fb4320bf96081f57d24d85be4bbb8.jpg",
       "https://cdn2.steamgriddb.com/hero/4c29258b1c77f254b08892bfb219a2cc.png",
+      "https://cdn2.steamgriddb.com/hero/da033754e012a33ea69aae76b19d5a46.jpg",
       "https://cdn2.steamgriddb.com/hero/e329caccd50119a7e020cb5532f30569.jpg",
       "https://cdn2.steamgriddb.com/hero/5cf2da6a50f769b01fc1f1cdadf44bc1.png",
-      "https://cdn2.steamgriddb.com/hero/a72b64a13badd04f94acbd4b1832493b.png",
-      "https://cdn2.steamgriddb.com/hero/da033754e012a33ea69aae76b19d5a46.jpg"
+      "https://cdn2.steamgriddb.com/hero/a72b64a13badd04f94acbd4b1832493b.png"
     ],
     "releaseYear": 2021,
     "rating": 89,
@@ -6915,34 +6915,6 @@
     ]
   },
   {
-    "id": 398225,
-    "name": "Metro 2039",
-    "posters": [
-      "data/covers/398225.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 404673,
     "name": "Resident Evil Veronica",
     "posters": [
@@ -6969,6 +6941,34 @@
     "genres": [
       "Shooter",
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
