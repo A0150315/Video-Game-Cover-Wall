@@ -185,11 +185,11 @@
       "https://cdn2.steamgriddb.com/hero/71d1c0c06e1ab5049644acb5cc69a090.png",
       "https://cdn2.steamgriddb.com/hero/3463afdcb438dc833d95f8d1814e4b36.png",
       "https://cdn2.steamgriddb.com/hero/e089b3b5750148e7f7fcc282635fb2d4.png",
-      "https://cdn2.steamgriddb.com/hero/253103347b0d4d622443c8e47c8a8152.png",
       "https://cdn2.steamgriddb.com/hero/ea1bd5bceddc3fe7c6f9723e81a6345f.png",
       "https://cdn2.steamgriddb.com/hero/1b290a261e08f3ffc55fa327c60f8953.png",
       "https://cdn2.steamgriddb.com/hero/990ae135628790d80170f759700f5840.png",
-      "https://cdn2.steamgriddb.com/hero/267f59186dfc4b9259759c51d3e15bf3.png"
+      "https://cdn2.steamgriddb.com/hero/267f59186dfc4b9259759c51d3e15bf3.png",
+      "https://cdn2.steamgriddb.com/hero/27c1432fc405e038f64e678d92e4aef9.png"
     ],
     "releaseYear": 2017,
     "rating": 95,
@@ -405,34 +405,6 @@
     ]
   },
   {
-    "id": 1073,
-    "name": "Super Mario World 2: Yoshi's Island",
-    "posters": [
-      "data/covers/1073.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/f66d6e86ad128c934d9f1c3ea9d19155.png",
-      "https://cdn2.steamgriddb.com/hero/3574cbb1010b32b07dd7f645153ee35c.png",
-      "https://cdn2.steamgriddb.com/hero/8b867815185dd36ff091a2702449feb9.jpg",
-      "https://cdn2.steamgriddb.com/hero/80b88f884695e0bb1e9cda1e5d22e0f3.png",
-      "https://cdn2.steamgriddb.com/hero/097bb684afbf5050abddf7e0de2c0392.jpg",
-      "https://cdn2.steamgriddb.com/hero/542b0d236eaa6e41b85fcf4d7421ab70.png",
-      "https://cdn2.steamgriddb.com/hero/d6cb92c82f82f5234fac99f025937ef4.png",
-      "https://cdn2.steamgriddb.com/hero/a55849017dabfbb40c0ee27296cf700a.png"
-    ],
-    "releaseYear": 1995,
-    "rating": 94,
-    "platforms": [
-      "Satellaview",
-      "Super Nintendo Entertainment System",
-      "Super Famicom"
-    ],
-    "genres": [
-      "Platform",
-      "Adventure"
-    ]
-  },
-  {
     "id": 25076,
     "name": "Red Dead Redemption 2",
     "posters": [
@@ -459,6 +431,34 @@
     "genres": [
       "Shooter",
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 1073,
+    "name": "Super Mario World 2: Yoshi's Island",
+    "posters": [
+      "data/covers/1073.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/f66d6e86ad128c934d9f1c3ea9d19155.png",
+      "https://cdn2.steamgriddb.com/hero/3574cbb1010b32b07dd7f645153ee35c.png",
+      "https://cdn2.steamgriddb.com/hero/8b867815185dd36ff091a2702449feb9.jpg",
+      "https://cdn2.steamgriddb.com/hero/80b88f884695e0bb1e9cda1e5d22e0f3.png",
+      "https://cdn2.steamgriddb.com/hero/097bb684afbf5050abddf7e0de2c0392.jpg",
+      "https://cdn2.steamgriddb.com/hero/542b0d236eaa6e41b85fcf4d7421ab70.png",
+      "https://cdn2.steamgriddb.com/hero/d6cb92c82f82f5234fac99f025937ef4.png",
+      "https://cdn2.steamgriddb.com/hero/a55849017dabfbb40c0ee27296cf700a.png"
+    ],
+    "releaseYear": 1995,
+    "rating": 94,
+    "platforms": [
+      "Satellaview",
+      "Super Nintendo Entertainment System",
+      "Super Famicom"
+    ],
+    "genres": [
+      "Platform",
       "Adventure"
     ]
   },
@@ -643,9 +643,9 @@
       "https://cdn2.steamgriddb.com/hero/41a9bc427ade9d587aa7762c1e9350f6.jpg",
       "https://cdn2.steamgriddb.com/hero/1dc7b3e7df9feca6fdce1b575b11ae8a.png",
       "https://cdn2.steamgriddb.com/hero/a1fffd8b6b0fe8cd5bb2b1efb059fbe9.png",
+      "https://cdn2.steamgriddb.com/hero/e5e0a58889aa247e1c2483406c46a917.jpg",
       "https://cdn2.steamgriddb.com/hero/13c04f6e6956dbd1041dbae015834feb.jpg",
-      "https://cdn2.steamgriddb.com/hero/699310cd936d2b1bd0e773f5f614532a.jpg",
-      "https://cdn2.steamgriddb.com/hero/0141e0ce1502d3c13b4a0e518b6b7a1e.jpg"
+      "https://cdn2.steamgriddb.com/hero/699310cd936d2b1bd0e773f5f614532a.jpg"
     ],
     "releaseYear": 2022,
     "rating": 93,
@@ -698,10 +698,10 @@
       "https://cdn2.steamgriddb.com/hero/3a900dc34f5f470bc5b734222f657d7f.png",
       "https://cdn2.steamgriddb.com/hero/93c6c0bd09a280606df12f66752d7b76.png",
       "https://cdn2.steamgriddb.com/hero/e8c1bdc555e17fd06b44ea4d3b4adbda.png",
-      "https://cdn2.steamgriddb.com/hero/766ebcd59621e305170616ba3d3dac32.jpg",
       "https://cdn2.steamgriddb.com/hero/6aaba9a124857622930ca4e50f5afed2.png",
       "https://cdn2.steamgriddb.com/hero/68aa2710db021ce351467da417b912d8.png",
-      "https://cdn2.steamgriddb.com/hero/049671e28a386427e432b3370a22aae4.jpg"
+      "https://cdn2.steamgriddb.com/hero/766ebcd59621e305170616ba3d3dac32.jpg",
+      "https://cdn2.steamgriddb.com/hero/c0d033cd1654b07b8016d293da32bfce.png"
     ],
     "releaseYear": 2012,
     "rating": 92,
@@ -3106,12 +3106,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/276598efa3cad81bba327f56cea301ef.jpg",
       "https://cdn2.steamgriddb.com/hero/4d3fd59d5bbacbfca10365d936592965.jpg",
+      "https://cdn2.steamgriddb.com/hero/2f3c86149a0c6576d582a7d9fcabde4a.png",
       "https://cdn2.steamgriddb.com/hero/8283d674a3e149941c5f8f45394cafc4.jpg",
       "https://cdn2.steamgriddb.com/hero/d91f21b6b8cbe6052238e959ef52ffb8.png",
       "https://cdn2.steamgriddb.com/hero/df07a467909d836eec9ca188a259aec0.png",
       "https://cdn2.steamgriddb.com/hero/1d075e2fdbc8e2e66a47b39a0652ce31.png",
-      "https://cdn2.steamgriddb.com/hero/b877c34c37d3ab54dcabe110b6a67214.jpg",
-      "https://cdn2.steamgriddb.com/hero/2f3c86149a0c6576d582a7d9fcabde4a.png"
+      "https://cdn2.steamgriddb.com/hero/b877c34c37d3ab54dcabe110b6a67214.jpg"
     ],
     "releaseYear": 2007,
     "rating": 88,
@@ -3525,11 +3525,11 @@
       "https://cdn2.steamgriddb.com/hero/644b522e92999426ab230d94a4bb4512.jpg",
       "https://cdn2.steamgriddb.com/hero/515ab26c135e92ed8bf3a594d67e4ade.jpg",
       "https://cdn2.steamgriddb.com/hero/7137debd45ae4d0ab9aa953017286b20.jpg",
+      "https://cdn2.steamgriddb.com/hero/bd50399cd8c92eb759d0c8079b3f6cfa.png",
       "https://cdn2.steamgriddb.com/hero/25e2a30f44898b9f3e978b1786dcd85c.jpg",
       "https://cdn2.steamgriddb.com/hero/74563ba21a90da13dacf2a73e3ddefa7.jpg",
       "https://cdn2.steamgriddb.com/hero/3e7e0224018ab3cf51abb96464d518cd.jpg",
-      "https://cdn2.steamgriddb.com/hero/b0cf188d74589db9b23d5d277238a929.png",
-      "https://cdn2.steamgriddb.com/hero/178b0113689dce8a7e48360c3886dc99.png"
+      "https://cdn2.steamgriddb.com/hero/b0cf188d74589db9b23d5d277238a929.png"
     ],
     "releaseYear": 2010,
     "rating": 87,
@@ -4327,34 +4327,6 @@
     ]
   },
   {
-    "id": 52189,
-    "name": "Grand Theft Auto VI",
-    "posters": [
-      "data/covers/52189.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
-      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
-      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
-      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
-      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
-    ],
-    "releaseYear": 2026,
-    "rating": 95,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Racing",
-      "Adventure"
-    ]
-  },
-  {
     "id": 109241,
     "name": "The Binding of Isaac: Repentance",
     "posters": [
@@ -4388,6 +4360,36 @@
     ]
   },
   {
+    "id": 298526,
+    "name": "Kingdom Come: Deliverance II",
+    "posters": [
+      "data/covers/298526.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/cb1f93de0aadd74c64d1004781056f5e.png",
+      "https://cdn2.steamgriddb.com/hero/e97f11c1f83bcd4d3416bdfe4a356f2d.png",
+      "https://cdn2.steamgriddb.com/hero/0a93cd1fbeb45dc6553052c91c8a42d6.png",
+      "https://cdn2.steamgriddb.com/hero/71269e0156cbe8b079f3ddf441fcb59f.jpg",
+      "https://cdn2.steamgriddb.com/hero/d147702bbe61279b97f50856337b767c.png",
+      "https://cdn2.steamgriddb.com/hero/e32a175729f0f51628aff181dfe83055.png",
+      "https://cdn2.steamgriddb.com/hero/060c7cb35d024b35db67f04bf310e3d0.png",
+      "https://cdn2.steamgriddb.com/hero/01d29a8f751be8b8190c5f07d56e8602.png"
+    ],
+    "releaseYear": 2025,
+    "rating": 93,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure"
+    ]
+  },
+  {
     "id": 126098,
     "name": "Half-Life: Alyx",
     "posters": [
@@ -4415,32 +4417,30 @@
     ]
   },
   {
-    "id": 298526,
-    "name": "Kingdom Come: Deliverance II",
+    "id": 52189,
+    "name": "Grand Theft Auto VI",
     "posters": [
-      "data/covers/298526.jpg"
+      "data/covers/52189.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/cb1f93de0aadd74c64d1004781056f5e.png",
-      "https://cdn2.steamgriddb.com/hero/e97f11c1f83bcd4d3416bdfe4a356f2d.png",
-      "https://cdn2.steamgriddb.com/hero/0a93cd1fbeb45dc6553052c91c8a42d6.png",
-      "https://cdn2.steamgriddb.com/hero/71269e0156cbe8b079f3ddf441fcb59f.jpg",
-      "https://cdn2.steamgriddb.com/hero/d147702bbe61279b97f50856337b767c.png",
-      "https://cdn2.steamgriddb.com/hero/e32a175729f0f51628aff181dfe83055.png",
-      "https://cdn2.steamgriddb.com/hero/060c7cb35d024b35db67f04bf310e3d0.png",
-      "https://cdn2.steamgriddb.com/hero/01d29a8f751be8b8190c5f07d56e8602.png"
+      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
+      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
+      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
+      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
+      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
+      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
     ],
-    "releaseYear": 2025,
+    "releaseYear": 2026,
     "rating": 93,
     "platforms": [
       "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
       "PlayStation 5"
     ],
     "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
+      "Shooter",
+      "Racing",
       "Adventure"
     ]
   },
@@ -4601,11 +4601,11 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/dadfab57415742158d615392eb2f9786.png",
-      "https://cdn2.steamgriddb.com/hero/e6dd55168d54c4d3b6e320f350c005f4.png",
-      "https://cdn2.steamgriddb.com/hero/1b473b16a0c304b8376bbf09eefde16e.png",
+      "https://cdn2.steamgriddb.com/hero/716ae7fe3527f61af3b2a2bf7d9e6ed0.png",
       "https://cdn2.steamgriddb.com/hero/e8502664bac3c418cc48b3ea12501809.jpg",
       "https://cdn2.steamgriddb.com/hero/13da48cddb6ff8cb112786ae58d17e13.png",
-      "https://cdn2.steamgriddb.com/hero/bea79f3371a5d7f46ba2f4a865758182.png",
+      "https://cdn2.steamgriddb.com/hero/e6dd55168d54c4d3b6e320f350c005f4.png",
+      "https://cdn2.steamgriddb.com/hero/1b473b16a0c304b8376bbf09eefde16e.png",
       "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png",
       "https://cdn2.steamgriddb.com/hero/39e5cddf9d6fe5c39d348b5e2d45c07d.png"
     ],
@@ -5104,13 +5104,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/dbdc69ea6ccbdea0ca2d796e1af24ebf.png",
-      "https://cdn2.steamgriddb.com/hero/42e7e1210aed7043d64111e71e0796af.png",
-      "https://cdn2.steamgriddb.com/hero/42eec71d2c9d39992c3a4d1da2984826.jpg",
       "https://cdn2.steamgriddb.com/hero/a7bcf3bc23946c7d69a73acb147ca8e8.png",
       "https://cdn2.steamgriddb.com/hero/7183145a2a3e0ce2b68cd3735186b1d5.png",
+      "https://cdn2.steamgriddb.com/hero/42e7e1210aed7043d64111e71e0796af.png",
+      "https://cdn2.steamgriddb.com/hero/42eec71d2c9d39992c3a4d1da2984826.jpg",
+      "https://cdn2.steamgriddb.com/hero/628f16b29939d1b060af49f66ae0f7f8.png",
       "https://cdn2.steamgriddb.com/hero/ffad99a1f556e0e0595aec7b8060662d.png",
-      "https://cdn2.steamgriddb.com/hero/6622392eb0d8dfdacc44c7f7397ce4ab.png",
-      "https://cdn2.steamgriddb.com/hero/15fa1fad1fc582dd65403f6f950b1e21.png"
+      "https://cdn2.steamgriddb.com/hero/6622392eb0d8dfdacc44c7f7397ce4ab.png"
     ],
     "releaseYear": 2020,
     "rating": 89,
@@ -5279,7 +5279,16 @@
     "posters": [
       "data/covers/117297.jpg"
     ],
-    "heroes": [],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
+      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
+      "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
+      "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
+      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png",
+      "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
+      "https://cdn2.steamgriddb.com/hero/0de485a7cd3e14fc0c967a2e142011d4.png",
+      "https://cdn2.steamgriddb.com/hero/482ba7b9f1fd000522de1862e1ad5776.png"
+    ],
     "releaseYear": 2025,
     "rating": 89,
     "platforms": [
@@ -6500,6 +6509,35 @@
     ]
   },
   {
+    "id": 296831,
+    "name": "Slay the Spire II",
+    "posters": [
+      "data/covers/296831.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/775f2b72be53bca3388d908ec8e28e83.jpg",
+      "https://cdn2.steamgriddb.com/hero/b5870795b849ce8888748b792579bea6.jpg",
+      "https://cdn2.steamgriddb.com/hero/cd0d38dfeb7b86562529876d8b6153b7.jpg",
+      "https://cdn2.steamgriddb.com/hero/fa16982e0beb5e2d3a4b8e13fb806a9f.jpg",
+      "https://cdn2.steamgriddb.com/hero/17b92197f1c3dad77a22d216f685fdc6.jpg",
+      "https://cdn2.steamgriddb.com/hero/14701dbe42d3932ec125ef008f5f8b45.jpg",
+      "https://cdn2.steamgriddb.com/hero/e18c3a738d1e7c4c987798c0d18769e4.jpg",
+      "https://cdn2.steamgriddb.com/hero/d8da53844282578c02828bc87dc46f58.jpg"
+    ],
+    "releaseYear": 2026,
+    "rating": 86,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Strategy",
+      "Indie",
+      "Card & Board Game"
+    ]
+  },
+  {
     "id": 191692,
     "name": "Street Fighter 6",
     "posters": [
@@ -6560,31 +6598,6 @@
       "Role-playing (RPG)",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 122238,
-    "name": "Xenoblade Chronicles: Definitive Edition",
-    "posters": [
-      "data/covers/122238.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/9390f4d0da32633807f299e76c568ace.png",
-      "https://cdn2.steamgriddb.com/hero/d468480c8d05b494fe24698b504d1944.png",
-      "https://cdn2.steamgriddb.com/hero/d1ceb8907ca026bb7d653f1eeeef1043.png",
-      "https://cdn2.steamgriddb.com/hero/e26008458428ff1d95510c3cb9ee0841.png",
-      "https://cdn2.steamgriddb.com/hero/6477a209926ef3da5b19e84acb185da9.png",
-      "https://cdn2.steamgriddb.com/hero/481c414ef02b4aa7f84364750c66b9e7.png",
-      "https://cdn2.steamgriddb.com/hero/916b5bf6880b849402735e34f0e95f28.png"
-    ],
-    "releaseYear": 2020,
-    "rating": 86,
-    "platforms": [
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Real Time Strategy (RTS)",
-      "Role-playing (RPG)"
     ]
   },
   {
@@ -6703,14 +6716,14 @@
       "data/covers/381235.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/d0079ec8248cb8f9186854872f28c1a0.png",
       "https://cdn2.steamgriddb.com/hero/1408254a666ac53db947be5aeabcc651.png",
+      "https://cdn2.steamgriddb.com/hero/d0079ec8248cb8f9186854872f28c1a0.png",
+      "https://cdn2.steamgriddb.com/hero/8dca52b4420b83ef822a982d4cbd276a.png",
       "https://cdn2.steamgriddb.com/hero/8895889e5f92e60bbceb9d1509e1b6b6.png",
       "https://cdn2.steamgriddb.com/hero/ef4348582446dbbf48e488d694b96985.png",
       "https://cdn2.steamgriddb.com/hero/f89f7c8f6dcda1c7af4daec19ab35c34.png",
       "https://cdn2.steamgriddb.com/hero/0b062809e5b413bfd9dd878ab9a1e678.png",
-      "https://cdn2.steamgriddb.com/hero/1cf3193b90b95cd3d6315b5d712c4254.png",
-      "https://cdn2.steamgriddb.com/hero/8dca52b4420b83ef822a982d4cbd276a.png"
+      "https://cdn2.steamgriddb.com/hero/1cf3193b90b95cd3d6315b5d712c4254.png"
     ],
     "releaseYear": 2027,
     "rating": 0,
@@ -6845,6 +6858,35 @@
     ]
   },
   {
+    "id": 325599,
+    "name": "Stranger Than Heaven",
+    "posters": [
+      "data/covers/325599.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/aa63cb5db66c1e8ef5028857ff1de37a.png",
+      "https://cdn2.steamgriddb.com/hero/07d87a49fed03cc7d85a6f919f781c24.jpg",
+      "https://cdn2.steamgriddb.com/hero/f06d05041bc0e147609eabdb70a68e37.png",
+      "https://cdn2.steamgriddb.com/hero/31c9d89fb29581af24f3ae4934efba58.jpg",
+      "https://cdn2.steamgriddb.com/hero/f1cab1954b1fc4ff1914fc819d30f3c1.jpg",
+      "https://cdn2.steamgriddb.com/hero/cd09fe0d3b309221c157a07513d8eceb.jpg",
+      "https://cdn2.steamgriddb.com/hero/e971c298d7fba28722b4c69b3fad1129.jpg"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Fighting",
+      "Puzzle",
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
     "id": 25905,
     "name": "Winds of Revenge",
     "posters": [
@@ -6882,35 +6924,6 @@
     "genres": [
       "Platform",
       "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 325599,
-    "name": "Stranger Than Heaven",
-    "posters": [
-      "data/covers/325599.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/aa63cb5db66c1e8ef5028857ff1de37a.png",
-      "https://cdn2.steamgriddb.com/hero/07d87a49fed03cc7d85a6f919f781c24.jpg",
-      "https://cdn2.steamgriddb.com/hero/f06d05041bc0e147609eabdb70a68e37.png",
-      "https://cdn2.steamgriddb.com/hero/31c9d89fb29581af24f3ae4934efba58.jpg",
-      "https://cdn2.steamgriddb.com/hero/f1cab1954b1fc4ff1914fc819d30f3c1.jpg",
-      "https://cdn2.steamgriddb.com/hero/cd09fe0d3b309221c157a07513d8eceb.jpg",
-      "https://cdn2.steamgriddb.com/hero/e971c298d7fba28722b4c69b3fad1129.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Fighting",
-      "Puzzle",
-      "Role-playing (RPG)",
       "Adventure"
     ]
   },
