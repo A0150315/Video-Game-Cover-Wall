@@ -188,8 +188,8 @@
       "https://cdn2.steamgriddb.com/hero/ea1bd5bceddc3fe7c6f9723e81a6345f.png",
       "https://cdn2.steamgriddb.com/hero/1b290a261e08f3ffc55fa327c60f8953.png",
       "https://cdn2.steamgriddb.com/hero/990ae135628790d80170f759700f5840.png",
-      "https://cdn2.steamgriddb.com/hero/267f59186dfc4b9259759c51d3e15bf3.png",
-      "https://cdn2.steamgriddb.com/hero/27c1432fc405e038f64e678d92e4aef9.png"
+      "https://cdn2.steamgriddb.com/hero/83e33e33f6924b9ee5526b6ed9c2eb38.png",
+      "https://cdn2.steamgriddb.com/hero/267f59186dfc4b9259759c51d3e15bf3.png"
     ],
     "releaseYear": 2017,
     "rating": 95,
@@ -323,6 +323,32 @@
     ]
   },
   {
+    "id": 119388,
+    "name": "The Legend of Zelda: Tears of the Kingdom",
+    "posters": [
+      "data/covers/119388.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/7048d1540fa99464f489f1d11db688b1.png",
+      "https://cdn2.steamgriddb.com/hero/6d6c5b7c73b3a57198402741c1e92df5.png",
+      "https://cdn2.steamgriddb.com/hero/419133b57ea628b183f73a28c5ad7a8c.png",
+      "https://cdn2.steamgriddb.com/hero/3ae5ba3e64e635a305fa740a62954d75.png",
+      "https://cdn2.steamgriddb.com/hero/892a01fa3246d61bc3cd6d16f01b9d22.png",
+      "https://cdn2.steamgriddb.com/hero/aa23a647b581371fb0c5803263da1345.png",
+      "https://cdn2.steamgriddb.com/hero/c2780f04a3434b942146ae546828a32c.jpg",
+      "https://cdn2.steamgriddb.com/hero/b61248fcbcb76b463231d88a39b5d4cb.jpg"
+    ],
+    "releaseYear": 2023,
+    "rating": 94,
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
     "id": 19560,
     "name": "God of War",
     "posters": [
@@ -348,32 +374,6 @@
     "genres": [
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 119388,
-    "name": "The Legend of Zelda: Tears of the Kingdom",
-    "posters": [
-      "data/covers/119388.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/7048d1540fa99464f489f1d11db688b1.png",
-      "https://cdn2.steamgriddb.com/hero/6d6c5b7c73b3a57198402741c1e92df5.png",
-      "https://cdn2.steamgriddb.com/hero/419133b57ea628b183f73a28c5ad7a8c.png",
-      "https://cdn2.steamgriddb.com/hero/3ae5ba3e64e635a305fa740a62954d75.png",
-      "https://cdn2.steamgriddb.com/hero/892a01fa3246d61bc3cd6d16f01b9d22.png",
-      "https://cdn2.steamgriddb.com/hero/aa23a647b581371fb0c5803263da1345.png",
-      "https://cdn2.steamgriddb.com/hero/c2780f04a3434b942146ae546828a32c.jpg",
-      "https://cdn2.steamgriddb.com/hero/b61248fcbcb76b463231d88a39b5d4cb.jpg"
-    ],
-    "releaseYear": 2023,
-    "rating": 94,
-    "platforms": [
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Puzzle",
       "Adventure"
     ]
   },
@@ -1322,8 +1322,8 @@
       "https://cdn2.steamgriddb.com/hero/beac6d8fdd97a5e184ace84f9988a0fc.png",
       "https://cdn2.steamgriddb.com/hero/763fed0defbe882aea794b20e4569b6c.png",
       "https://cdn2.steamgriddb.com/hero/56cb1764fd28103317c9cbc01f0e2f25.png",
-      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/452ae4bfb0544b0da41c345a2f1b5309.png",
+      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg",
       "https://cdn2.steamgriddb.com/hero/c6bcb74c53f3b1fbb7cc951f07923003.png",
       "https://cdn2.steamgriddb.com/hero/55f0e0017a67cfc281a02dfffe9809f5.png"
@@ -1690,6 +1690,34 @@
     ]
   },
   {
+    "id": 76882,
+    "name": "Sekiro: Shadows Die Twice",
+    "posters": [
+      "data/covers/76882.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2ee2b71a912ddc28699435eca8bd6486.png",
+      "https://cdn2.steamgriddb.com/hero/5636cbbbf9d5624b172862ee276bec73.jpg",
+      "https://cdn2.steamgriddb.com/hero/0df5627695c1aaf2a2be5c738a80f0c3.png",
+      "https://cdn2.steamgriddb.com/hero/8b2ced7428b64f653036b4a67d32302b.jpg",
+      "https://cdn2.steamgriddb.com/hero/94c8e4495d11846b18dd44998eed4968.png",
+      "https://cdn2.steamgriddb.com/hero/2750dc2828e8f769ede73fd216f19b62.png",
+      "https://cdn2.steamgriddb.com/hero/93aaa29263d4040a9099001cc887d333.png",
+      "https://cdn2.steamgriddb.com/hero/1134ac57b5b1d38b7d70c1b6feaa28cf.png"
+    ],
+    "releaseYear": 2019,
+    "rating": 90,
+    "platforms": [
+      "Google Stadia",
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
+      "Adventure"
+    ]
+  },
+  {
     "id": 7789,
     "name": "The Binding of Isaac: Rebirth",
     "posters": [
@@ -1726,34 +1754,6 @@
       "Adventure",
       "Indie",
       "Arcade"
-    ]
-  },
-  {
-    "id": 76882,
-    "name": "Sekiro: Shadows Die Twice",
-    "posters": [
-      "data/covers/76882.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2ee2b71a912ddc28699435eca8bd6486.png",
-      "https://cdn2.steamgriddb.com/hero/5636cbbbf9d5624b172862ee276bec73.jpg",
-      "https://cdn2.steamgriddb.com/hero/0df5627695c1aaf2a2be5c738a80f0c3.png",
-      "https://cdn2.steamgriddb.com/hero/8b2ced7428b64f653036b4a67d32302b.jpg",
-      "https://cdn2.steamgriddb.com/hero/94c8e4495d11846b18dd44998eed4968.png",
-      "https://cdn2.steamgriddb.com/hero/2750dc2828e8f769ede73fd216f19b62.png",
-      "https://cdn2.steamgriddb.com/hero/93aaa29263d4040a9099001cc887d333.png",
-      "https://cdn2.steamgriddb.com/hero/1134ac57b5b1d38b7d70c1b6feaa28cf.png"
-    ],
-    "releaseYear": 2019,
-    "rating": 90,
-    "platforms": [
-      "Google Stadia",
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Adventure"
     ]
   },
   {
@@ -2262,8 +2262,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/c66e591693fd6e7b26fc5a60efb68817.png",
-      "https://cdn2.steamgriddb.com/hero/262e7707a161061c2b75c75215c2c4a9.png",
       "https://cdn2.steamgriddb.com/hero/0a552abf945aad2831a917bd58bbdc70.png",
+      "https://cdn2.steamgriddb.com/hero/262e7707a161061c2b75c75215c2c4a9.png",
       "https://cdn2.steamgriddb.com/hero/9b3a07fc75f89cd8eeca533e11947204.png",
       "https://cdn2.steamgriddb.com/hero/8b9b3436fc4466e9d5432fb4296d23fd.png",
       "https://cdn2.steamgriddb.com/hero/d33174c464c877fb03e77efdab4ae804.png",
@@ -2753,8 +2753,8 @@
       "data/covers/4438.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/ab96c631d50e81c5f961bcbf25e49475.png",
       "https://cdn2.steamgriddb.com/hero/46c33e6efedb03b3ac749a2e03dc986c.png",
+      "https://cdn2.steamgriddb.com/hero/ab96c631d50e81c5f961bcbf25e49475.png",
       "https://cdn2.steamgriddb.com/hero/21ba46f91a682f0441ddd4cf2a13fba1.png",
       "https://cdn2.steamgriddb.com/hero/76892440bf8ca27a6a96e9efb4c102d2.png",
       "https://cdn2.steamgriddb.com/hero/bbf8a1300aaf90d72f33a905de90af9d.png",
@@ -3106,12 +3106,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/276598efa3cad81bba327f56cea301ef.jpg",
       "https://cdn2.steamgriddb.com/hero/4d3fd59d5bbacbfca10365d936592965.jpg",
+      "https://cdn2.steamgriddb.com/hero/df07a467909d836eec9ca188a259aec0.png",
       "https://cdn2.steamgriddb.com/hero/2f3c86149a0c6576d582a7d9fcabde4a.png",
       "https://cdn2.steamgriddb.com/hero/8283d674a3e149941c5f8f45394cafc4.jpg",
       "https://cdn2.steamgriddb.com/hero/d91f21b6b8cbe6052238e959ef52ffb8.png",
-      "https://cdn2.steamgriddb.com/hero/df07a467909d836eec9ca188a259aec0.png",
-      "https://cdn2.steamgriddb.com/hero/1d075e2fdbc8e2e66a47b39a0652ce31.png",
-      "https://cdn2.steamgriddb.com/hero/b877c34c37d3ab54dcabe110b6a67214.jpg"
+      "https://cdn2.steamgriddb.com/hero/37b7e92467019cab666124c562dd0031.png",
+      "https://cdn2.steamgriddb.com/hero/1d075e2fdbc8e2e66a47b39a0652ce31.png"
     ],
     "releaseYear": 2007,
     "rating": 88,
@@ -3543,34 +3543,6 @@
     ]
   },
   {
-    "id": 529,
-    "name": "Far Cry 3",
-    "posters": [
-      "data/covers/529.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/163f02c08eeb3462cf1be9be349d02df.png",
-      "https://cdn2.steamgriddb.com/hero/3b796bac4dc055a7358cd28ae118eb09.jpg",
-      "https://cdn2.steamgriddb.com/hero/b98ee86215125aa5b01966e7891a4cf7.png",
-      "https://cdn2.steamgriddb.com/hero/e8258e5140317ff36c7f8225a3bf9590.png",
-      "https://cdn2.steamgriddb.com/hero/b1553ff2787f1055807a8058fe1f8d99.png",
-      "https://cdn2.steamgriddb.com/hero/d5e714549e9937f437d4fc2edf35b8fb.jpg",
-      "https://cdn2.steamgriddb.com/hero/c4539e880b908ad22a401caf9046d152.jpg",
-      "https://cdn2.steamgriddb.com/hero/6151caaabf80ba5d7dc9e9e774175ab7.png"
-    ],
-    "releaseYear": 2012,
-    "rating": 86,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 26855,
     "name": "Dead Cells",
     "posters": [
@@ -3603,6 +3575,34 @@
       "Platform",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 529,
+    "name": "Far Cry 3",
+    "posters": [
+      "data/covers/529.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/163f02c08eeb3462cf1be9be349d02df.png",
+      "https://cdn2.steamgriddb.com/hero/3b796bac4dc055a7358cd28ae118eb09.jpg",
+      "https://cdn2.steamgriddb.com/hero/b98ee86215125aa5b01966e7891a4cf7.png",
+      "https://cdn2.steamgriddb.com/hero/e8258e5140317ff36c7f8225a3bf9590.png",
+      "https://cdn2.steamgriddb.com/hero/b1553ff2787f1055807a8058fe1f8d99.png",
+      "https://cdn2.steamgriddb.com/hero/d5e714549e9937f437d4fc2edf35b8fb.jpg",
+      "https://cdn2.steamgriddb.com/hero/c4539e880b908ad22a401caf9046d152.jpg",
+      "https://cdn2.steamgriddb.com/hero/a3e76dbd0758435d572478d9df74f409.png"
+    ],
+    "releaseYear": 2012,
+    "rating": 86,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
     ]
   },
   {
@@ -3679,10 +3679,10 @@
       "https://cdn2.steamgriddb.com/hero/4d2fe2e8601f7a8018594d98f28706f2.png",
       "https://cdn2.steamgriddb.com/hero/c8ad39b9579b4816dc8f6f805c190308.jpg",
       "https://cdn2.steamgriddb.com/hero/30351c0def80d8e4aa969904ad8cd614.png",
+      "https://cdn2.steamgriddb.com/hero/7789bd65cf5a7e9161503f7bbb780d65.png",
       "https://cdn2.steamgriddb.com/hero/8f63b73373003ffea6758a58b79a010f.png",
       "https://cdn2.steamgriddb.com/hero/4736c662fb27a953e23fb1a88c0bd24a.jpg",
       "https://cdn2.steamgriddb.com/hero/90a968fc0f70ab11c67b304474027f73.jpg",
-      "https://cdn2.steamgriddb.com/hero/7789bd65cf5a7e9161503f7bbb780d65.png",
       "https://cdn2.steamgriddb.com/hero/976c8e62c5c92ea735d75c19875b128f.png"
     ],
     "releaseYear": 2009,
@@ -4481,8 +4481,8 @@
       "https://cdn2.steamgriddb.com/hero/09a824a09b7734ea1cfd2f9a34dedbfd.jpg",
       "https://cdn2.steamgriddb.com/hero/2b3aa41ec493d9908c56dcd665d08d22.jpg",
       "https://cdn2.steamgriddb.com/hero/bba64e6137c253f4ae556a97869e31b1.png",
-      "https://cdn2.steamgriddb.com/hero/e94e5b12366081b7bf9b371f9b94ebb7.png",
       "https://cdn2.steamgriddb.com/hero/ce78d1da254c0843eb23951ae077ff5f.png",
+      "https://cdn2.steamgriddb.com/hero/e94e5b12366081b7bf9b371f9b94ebb7.png",
       "https://cdn2.steamgriddb.com/hero/1fd38a1c4411dcda2fc2e38ae6ffb79a.jpg",
       "https://cdn2.steamgriddb.com/hero/fb87582825f9d28a8d42c5e5e5e8b23d.png"
     ],
@@ -4654,11 +4654,11 @@
       "https://cdn2.steamgriddb.com/hero/be0a03c512e81c809b9b9f359e8f0883.jpg",
       "https://cdn2.steamgriddb.com/hero/02fc8aad99f83dd975d77b7aa954754d.png",
       "https://cdn2.steamgriddb.com/hero/bd6039f5e2457fc18f5c4559b3487666.jpg",
-      "https://cdn2.steamgriddb.com/hero/682a64a4fba9f39d954eaf28531e55a0.png",
-      "https://cdn2.steamgriddb.com/hero/2b00e20bf615db411d9bac7819b6e003.jpg",
       "https://cdn2.steamgriddb.com/hero/a48ea3f98067cb5bbd6eb863a7b40f38.png",
       "https://cdn2.steamgriddb.com/hero/bccb55e050d5c2341e12f5af65c8cb68.png",
-      "https://cdn2.steamgriddb.com/hero/08142446d0ba78b8f9091f52df384fcd.png"
+      "https://cdn2.steamgriddb.com/hero/08142446d0ba78b8f9091f52df384fcd.png",
+      "https://cdn2.steamgriddb.com/hero/a283f6b30fc942119e90f406e7b75aa6.png",
+      "https://cdn2.steamgriddb.com/hero/682a64a4fba9f39d954eaf28531e55a0.png"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -5661,6 +5661,34 @@
     ]
   },
   {
+    "id": 120710,
+    "name": "The Henry Stickmin Collection",
+    "posters": [
+      "data/covers/120710.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/b4366e4f7a98b9d6f8ff252be7206253.png",
+      "https://cdn2.steamgriddb.com/hero/d0cefa43d15f7e4b74ae21595155ec91.png",
+      "https://cdn2.steamgriddb.com/hero/1a95a20ee480d3c53bd76874aaf30773.png",
+      "https://cdn2.steamgriddb.com/hero/3ac1ebdc2f397eca8228042ec9c52c2f.png",
+      "https://cdn2.steamgriddb.com/hero/de673d31baeae5f044e0e13816fd6646.png",
+      "https://cdn2.steamgriddb.com/hero/92a69ed33c2cf792dc965b0b6b12300d.png",
+      "https://cdn2.steamgriddb.com/hero/4826267c9e5d5a80830f140a7396917f.png",
+      "https://cdn2.steamgriddb.com/hero/ab5b1583bea4ebb1f7e976e1f4d70515.png"
+    ],
+    "releaseYear": 2020,
+    "rating": 88,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Point-and-click",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  {
     "id": 136879,
     "name": "Black Myth: Wukong",
     "posters": [
@@ -5687,34 +5715,6 @@
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
       "Adventure"
-    ]
-  },
-  {
-    "id": 120710,
-    "name": "The Henry Stickmin Collection",
-    "posters": [
-      "data/covers/120710.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/b4366e4f7a98b9d6f8ff252be7206253.png",
-      "https://cdn2.steamgriddb.com/hero/d0cefa43d15f7e4b74ae21595155ec91.png",
-      "https://cdn2.steamgriddb.com/hero/1a95a20ee480d3c53bd76874aaf30773.png",
-      "https://cdn2.steamgriddb.com/hero/3ac1ebdc2f397eca8228042ec9c52c2f.png",
-      "https://cdn2.steamgriddb.com/hero/de673d31baeae5f044e0e13816fd6646.png",
-      "https://cdn2.steamgriddb.com/hero/92a69ed33c2cf792dc965b0b6b12300d.png",
-      "https://cdn2.steamgriddb.com/hero/4826267c9e5d5a80830f140a7396917f.png",
-      "https://cdn2.steamgriddb.com/hero/ab5b1583bea4ebb1f7e976e1f4d70515.png"
-    ],
-    "releaseYear": 2020,
-    "rating": 88,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Point-and-click",
-      "Adventure",
-      "Indie"
     ]
   },
   {
@@ -6210,8 +6210,8 @@
       "https://cdn2.steamgriddb.com/hero/d3c371e8bcff5911665e1cd569522973.png",
       "https://cdn2.steamgriddb.com/hero/9135d68826af2d0802c03554d508446e.png",
       "https://cdn2.steamgriddb.com/hero/44d21d4798f1f11195763debdaeba60b.png",
-      "https://cdn2.steamgriddb.com/hero/40ab5635391fe4ae6b3211682dd4178c.png",
       "https://cdn2.steamgriddb.com/hero/638ac49074f855c235e5f70dd3c1f9fd.png",
+      "https://cdn2.steamgriddb.com/hero/40ab5635391fe4ae6b3211682dd4178c.png",
       "https://cdn2.steamgriddb.com/hero/53ab50eafebbfa3920c5521d09e88d31.png",
       "https://cdn2.steamgriddb.com/hero/dd17f824776acaba60131e5da0ef7547.png"
     ],
@@ -6243,11 +6243,11 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/d692ac7798fc83dfbd340003112084f7.png",
       "https://cdn2.steamgriddb.com/hero/0218a173ca02d7c2036ab4ba42911b8e.png",
+      "https://cdn2.steamgriddb.com/hero/716ceafa7f37de96996b0154686fdcf2.png",
+      "https://cdn2.steamgriddb.com/hero/7a5efbe8db5b7092566da85315df3ee8.png",
       "https://cdn2.steamgriddb.com/hero/cff6ebf011d28a7adbdbe34fed74881f.png",
       "https://cdn2.steamgriddb.com/hero/98d097683939501582a4f9ce1253851a.jpg",
       "https://cdn2.steamgriddb.com/hero/9d1ee8cad78f6062a99c870394d35bae.png",
-      "https://cdn2.steamgriddb.com/hero/716ceafa7f37de96996b0154686fdcf2.png",
-      "https://cdn2.steamgriddb.com/hero/7a5efbe8db5b7092566da85315df3ee8.png",
       "https://cdn2.steamgriddb.com/hero/7ead969cd27b943111faf6651224f092.png"
     ],
     "releaseYear": 2024,
@@ -6364,32 +6364,6 @@
     ]
   },
   {
-    "id": 152288,
-    "name": "Immortality",
-    "posters": [
-      "data/covers/152288.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
-      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
-    ],
-    "releaseYear": 2022,
-    "rating": 87,
-    "platforms": [
-      "Xbox Series X|S",
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "genres": [
-      "Point-and-click",
-      "Simulator",
-      "Indie"
-    ]
-  },
-  {
     "id": 225582,
     "name": "Control Resonant",
     "posters": [
@@ -6417,6 +6391,32 @@
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
       "Adventure"
+    ]
+  },
+  {
+    "id": 152288,
+    "name": "Immortality",
+    "posters": [
+      "data/covers/152288.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
+      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
+    ],
+    "releaseYear": 2022,
+    "rating": 87,
+    "platforms": [
+      "Xbox Series X|S",
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "genres": [
+      "Point-and-click",
+      "Simulator",
+      "Indie"
     ]
   },
   {
@@ -6716,9 +6716,9 @@
       "data/covers/381235.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/8dca52b4420b83ef822a982d4cbd276a.png",
       "https://cdn2.steamgriddb.com/hero/1408254a666ac53db947be5aeabcc651.png",
       "https://cdn2.steamgriddb.com/hero/d0079ec8248cb8f9186854872f28c1a0.png",
-      "https://cdn2.steamgriddb.com/hero/8dca52b4420b83ef822a982d4cbd276a.png",
       "https://cdn2.steamgriddb.com/hero/8895889e5f92e60bbceb9d1509e1b6b6.png",
       "https://cdn2.steamgriddb.com/hero/ef4348582446dbbf48e488d694b96985.png",
       "https://cdn2.steamgriddb.com/hero/f89f7c8f6dcda1c7af4daec19ab35c34.png",
