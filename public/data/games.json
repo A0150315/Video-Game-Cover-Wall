@@ -608,9 +608,9 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/63c27708f9cf591e878c155f23c25b5a.jpg",
       "https://cdn2.steamgriddb.com/hero/4d19b37a2c399deace9082d464930022.png",
-      "https://cdn2.steamgriddb.com/hero/e45fdf4ab1f36ece63bba2aa48c5ac29.png",
       "https://cdn2.steamgriddb.com/hero/965bdf833cb20c44b33a6224298bf14f.png",
       "https://cdn2.steamgriddb.com/hero/da738dadbb143b8e50d8c57b4629c46d.jpg",
+      "https://cdn2.steamgriddb.com/hero/e45fdf4ab1f36ece63bba2aa48c5ac29.png",
       "https://cdn2.steamgriddb.com/hero/8ec7ff1ac324a4bed44cc51d362e5b94.png",
       "https://cdn2.steamgriddb.com/hero/e9c90b01b593102055ded15b04c396c8.png",
       "https://cdn2.steamgriddb.com/hero/33e25ce2b801662e46a7b801301d5b94.jpg"
@@ -2002,11 +2002,11 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/a0715b3d3eeed8446fc3bf227c1e4b83.png",
       "https://cdn2.steamgriddb.com/hero/9cbe38ee91368cef7c0f22de9c3461e3.png",
+      "https://cdn2.steamgriddb.com/hero/3c698034bf38af698fef6476da642fc9.png",
       "https://cdn2.steamgriddb.com/hero/388814209b675f2845e8737658701033.png",
       "https://cdn2.steamgriddb.com/hero/14d203158e5c5fd54555ecd1bd9ed8e3.png",
       "https://cdn2.steamgriddb.com/hero/7556224206e7d2a665dc14caa39ee31d.jpg",
       "https://cdn2.steamgriddb.com/hero/4cba8b40e26654975d5ed2256eeba2e2.png",
-      "https://cdn2.steamgriddb.com/hero/3c698034bf38af698fef6476da642fc9.png",
       "https://cdn2.steamgriddb.com/hero/1087ef240a4fa531a4cec93d41621ca8.png"
     ],
     "releaseYear": 2011,
@@ -2585,7 +2585,7 @@
       "https://cdn2.steamgriddb.com/hero/cf1c92539a270ed7a08f3eaeb5ad722e.png",
       "https://cdn2.steamgriddb.com/hero/dfd7468ac613286cdbb40872c8ef3b06.png",
       "https://cdn2.steamgriddb.com/hero/3585d4a47883fd0497ef6fe0b9015aee.png",
-      "https://cdn2.steamgriddb.com/hero/09e7bb8e71d5cf0750cf485e9929a50e.png"
+      "https://cdn2.steamgriddb.com/hero/570ad34b315e6329f1d12872ecb9a7ea.png"
     ],
     "releaseYear": 2009,
     "rating": 88,
@@ -2904,6 +2904,35 @@
     ]
   },
   {
+    "id": 1030,
+    "name": "The Legend of Zelda: Majora's Mask",
+    "posters": [
+      "data/covers/1030.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/25fa2d39a0143f1f30c36eece145a526.png",
+      "https://cdn2.steamgriddb.com/hero/08d98638c6fcd194a4b1e6992063e944.png",
+      "https://cdn2.steamgriddb.com/hero/a0bfd9e2a5529c21836fd99454a390bb.png",
+      "https://cdn2.steamgriddb.com/hero/b37702dda7c58db954b3a56c71412c51.png",
+      "https://cdn2.steamgriddb.com/hero/3925d313c95e874b3e75a4b6d2067d2a.png",
+      "https://cdn2.steamgriddb.com/hero/68a83eeb494a308fe5295da69428a507.png",
+      "https://cdn2.steamgriddb.com/hero/06e15c26cee86195f9392fe34b91f2c6.png",
+      "https://cdn2.steamgriddb.com/hero/481f0dd7ae83e18513be0b4e400a9535.png"
+    ],
+    "releaseYear": 2000,
+    "rating": 88,
+    "platforms": [
+      "Wii",
+      "Nintendo 64",
+      "64DD",
+      "Wii U"
+    ],
+    "genres": [
+      "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
     "id": 133,
     "name": "Warcraft III: The Frozen Throne",
     "posters": [
@@ -2955,35 +2984,6 @@
     ],
     "genres": [
       "Shooter",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 1030,
-    "name": "The Legend of Zelda: Majora's Mask",
-    "posters": [
-      "data/covers/1030.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/25fa2d39a0143f1f30c36eece145a526.png",
-      "https://cdn2.steamgriddb.com/hero/08d98638c6fcd194a4b1e6992063e944.png",
-      "https://cdn2.steamgriddb.com/hero/a0bfd9e2a5529c21836fd99454a390bb.png",
-      "https://cdn2.steamgriddb.com/hero/b37702dda7c58db954b3a56c71412c51.png",
-      "https://cdn2.steamgriddb.com/hero/3925d313c95e874b3e75a4b6d2067d2a.png",
-      "https://cdn2.steamgriddb.com/hero/68a83eeb494a308fe5295da69428a507.png",
-      "https://cdn2.steamgriddb.com/hero/06e15c26cee86195f9392fe34b91f2c6.png",
-      "https://cdn2.steamgriddb.com/hero/481f0dd7ae83e18513be0b4e400a9535.png"
-    ],
-    "releaseYear": 2000,
-    "rating": 88,
-    "platforms": [
-      "Wii",
-      "Nintendo 64",
-      "64DD",
-      "Wii U"
-    ],
-    "genres": [
-      "Puzzle",
       "Adventure"
     ]
   },
@@ -3246,9 +3246,9 @@
       "https://cdn2.steamgriddb.com/hero/648065d6b81ecfa8cc16a36a1aadb0a1.jpg",
       "https://cdn2.steamgriddb.com/hero/55c567fd4395ecef6d936cf77b8d5b2b.png",
       "https://cdn2.steamgriddb.com/hero/def7924e3199be5e18060bb3e1d547a7.png",
-      "https://cdn2.steamgriddb.com/hero/ced556cd9f9c0c8315cfbe0744a3baf0.png",
-      "https://cdn2.steamgriddb.com/hero/e215cf1fde5a2baed63faa06643fe120.jpg",
       "https://cdn2.steamgriddb.com/hero/8c44f3c42a276de9021db0e585732485.png",
+      "https://cdn2.steamgriddb.com/hero/e215cf1fde5a2baed63faa06643fe120.jpg",
+      "https://cdn2.steamgriddb.com/hero/ced556cd9f9c0c8315cfbe0744a3baf0.png",
       "https://cdn2.steamgriddb.com/hero/a70101b271810b66fdc35a5d4ff5e058.png",
       "https://cdn2.steamgriddb.com/hero/9d2987177c832d835ca5dd1291dae360.png"
     ],
@@ -3706,8 +3706,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/4f87316aad8152983ec104de3351aba9.png",
-      "https://cdn2.steamgriddb.com/hero/4c219c46862037687b97c645d0eee717.png",
       "https://cdn2.steamgriddb.com/hero/fadba6db839c36f9c6876396e55083df.png",
+      "https://cdn2.steamgriddb.com/hero/4c219c46862037687b97c645d0eee717.png",
       "https://cdn2.steamgriddb.com/hero/39ec84a99221f244f1eb7e01c2231d38.png",
       "https://cdn2.steamgriddb.com/hero/38faae069a1371784081ea9ad9b279d0.png",
       "https://cdn2.steamgriddb.com/hero/a2a6a5c6ea38cac0864685dffaea8e92.png",
@@ -4349,7 +4349,8 @@
       "PlayStation 4",
       "PC (Microsoft Windows)",
       "PlayStation 5",
-      "Xbox One"
+      "Xbox One",
+      "Nintendo Switch"
     ],
     "genres": [
       "Shooter",
@@ -4604,10 +4605,10 @@
       "https://cdn2.steamgriddb.com/hero/716ae7fe3527f61af3b2a2bf7d9e6ed0.png",
       "https://cdn2.steamgriddb.com/hero/e8502664bac3c418cc48b3ea12501809.jpg",
       "https://cdn2.steamgriddb.com/hero/13da48cddb6ff8cb112786ae58d17e13.png",
+      "https://cdn2.steamgriddb.com/hero/8cbce73b6525a10c2e4c1f079924d590.png",
       "https://cdn2.steamgriddb.com/hero/e6dd55168d54c4d3b6e320f350c005f4.png",
       "https://cdn2.steamgriddb.com/hero/1b473b16a0c304b8376bbf09eefde16e.png",
-      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png",
-      "https://cdn2.steamgriddb.com/hero/39e5cddf9d6fe5c39d348b5e2d45c07d.png"
+      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -4803,9 +4804,9 @@
       "https://cdn2.steamgriddb.com/hero/37edd41a9636ddca530d5b51baaaf8b0.jpg",
       "https://cdn2.steamgriddb.com/hero/e583e5b0310acef67b1e3a76982b78dc.png",
       "https://cdn2.steamgriddb.com/hero/539e25fe4a575fa7c365d3ffe748b59a.png",
+      "https://cdn2.steamgriddb.com/hero/7d64c3293e94a2c6155db99ac9ba13d2.jpg",
       "https://cdn2.steamgriddb.com/hero/18f16de5c7012d9ab4e5de2a0dcb829b.jpg",
-      "https://cdn2.steamgriddb.com/hero/64d45f5bfcc9ca597b956a7e3a587dca.jpg",
-      "https://cdn2.steamgriddb.com/hero/2638f62232521dd30dc5bf604a6d23e4.png"
+      "https://cdn2.steamgriddb.com/hero/64d45f5bfcc9ca597b956a7e3a587dca.jpg"
     ],
     "releaseYear": 2023,
     "rating": 90,
@@ -6350,7 +6351,9 @@
     "platforms": [
       "Xbox Series X|S",
       "PlayStation 4",
+      "Android",
       "PC (Microsoft Windows)",
+      "iOS",
       "PlayStation 5",
       "Xbox One",
       "Nintendo Switch"
@@ -6887,23 +6890,6 @@
     ]
   },
   {
-    "id": 25905,
-    "name": "Winds of Revenge",
-    "posters": [
-      "data/covers/25905.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 2016,
-    "rating": 0,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Puzzle",
-      "Arcade"
-    ]
-  },
-  {
     "id": 381234,
     "name": "Tomb Raider: Catalyst",
     "posters": [
@@ -6924,6 +6910,51 @@
     "genres": [
       "Platform",
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 25905,
+    "name": "Winds of Revenge",
+    "posters": [
+      "data/covers/25905.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 2016,
+    "rating": 0,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Puzzle",
+      "Arcade"
+    ]
+  },
+  {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
@@ -6954,34 +6985,6 @@
     "genres": [
       "Shooter",
       "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 398225,
-    "name": "Metro 2039",
-    "posters": [
-      "data/covers/398225.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
       "Adventure"
     ]
   },
@@ -7093,32 +7096,6 @@
     ]
   },
   {
-    "id": 317124,
-    "name": "Fate Trigger",
-    "posters": [
-      "data/covers/317124.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/59bea885811818e6aad0a4718cbb0916.jpg",
-      "https://cdn2.steamgriddb.com/hero/2c255bcb462668efbe82237336f95edf.jpg",
-      "https://cdn2.steamgriddb.com/hero/452780597b96d641e504d0d4018ef065.jpg",
-      "https://cdn2.steamgriddb.com/hero/c712ad198050d9f960cc6f315d453410.jpg",
-      "https://cdn2.steamgriddb.com/hero/e940416cb114586faa6b08432f9cc237.jpg"
-    ],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Tactical",
-      "Adventure",
-      "MOBA"
-    ]
-  },
-  {
     "id": 381205,
     "name": "No Law",
     "posters": [
@@ -7145,6 +7122,32 @@
       "Shooter",
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 317124,
+    "name": "Fate Trigger",
+    "posters": [
+      "data/covers/317124.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/59bea885811818e6aad0a4718cbb0916.jpg",
+      "https://cdn2.steamgriddb.com/hero/2c255bcb462668efbe82237336f95edf.jpg",
+      "https://cdn2.steamgriddb.com/hero/452780597b96d641e504d0d4018ef065.jpg",
+      "https://cdn2.steamgriddb.com/hero/c712ad198050d9f960cc6f315d453410.jpg",
+      "https://cdn2.steamgriddb.com/hero/e940416cb114586faa6b08432f9cc237.jpg"
+    ],
+    "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Tactical",
+      "Adventure",
+      "MOBA"
     ]
   },
   {
