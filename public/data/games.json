@@ -2988,26 +2988,6 @@
     ]
   },
   {
-    "id": 239,
-    "name": "StarCraft II: Wings of Liberty",
-    "posters": [
-      "data/covers/239.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/c757db153bb444294ae503de6a9f192d.png"
-    ],
-    "releaseYear": 2010,
-    "rating": 88,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Real Time Strategy (RTS)",
-      "Strategy"
-    ]
-  },
-  {
     "id": 55935,
     "name": "Doki Doki Literature Club!",
     "posters": [
@@ -3036,6 +3016,26 @@
       "Adventure",
       "Indie",
       "Visual Novel"
+    ]
+  },
+  {
+    "id": 239,
+    "name": "StarCraft II: Wings of Liberty",
+    "posters": [
+      "data/covers/239.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/c757db153bb444294ae503de6a9f192d.png"
+    ],
+    "releaseYear": 2010,
+    "rating": 88,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Real Time Strategy (RTS)",
+      "Strategy"
     ]
   },
   {
@@ -4142,7 +4142,7 @@
       "https://cdn2.steamgriddb.com/hero/704cddc91e28d1a5517518b2f12bc321.jpg",
       "https://cdn2.steamgriddb.com/hero/f581475b3b03d3686c8868d35352e20b.png",
       "https://cdn2.steamgriddb.com/hero/6a4863caddb3218f6e90af05542d6aeb.png",
-      "https://cdn2.steamgriddb.com/hero/68a64c1e5639454c3185e7ea2db9fc48.jpg"
+      "https://cdn2.steamgriddb.com/hero/7c480323029bc52851b061a91341e79a.jpg"
     ],
     "releaseYear": 2008,
     "rating": 86,
@@ -4391,6 +4391,34 @@
     ]
   },
   {
+    "id": 52189,
+    "name": "Grand Theft Auto VI",
+    "posters": [
+      "data/covers/52189.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
+      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
+      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
+      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
+      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
+      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
+    ],
+    "releaseYear": 2026,
+    "rating": 93,
+    "platforms": [
+      "Xbox Series X|S",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Racing",
+      "Adventure"
+    ]
+  },
+  {
     "id": 126098,
     "name": "Half-Life: Alyx",
     "posters": [
@@ -4414,34 +4442,6 @@
     "genres": [
       "Shooter",
       "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 52189,
-    "name": "Grand Theft Auto VI",
-    "posters": [
-      "data/covers/52189.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
-      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
-      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
-      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
-      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
-      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
-    ],
-    "releaseYear": 2026,
-    "rating": 93,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Racing",
       "Adventure"
     ]
   },
@@ -4714,11 +4714,11 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/f7e0f14d1bedfe1745347ef914d8519d.png",
       "https://cdn2.steamgriddb.com/hero/411b0fa39bff23a941ddefc879e1846b.png",
+      "https://cdn2.steamgriddb.com/hero/2d71d223de2e45dd0488a2e4d6950de8.jpg",
       "https://cdn2.steamgriddb.com/hero/fbb002e7d8870702be1792a71bfeefd5.png",
       "https://cdn2.steamgriddb.com/hero/ae39fe9f5423853964579fbc3974b436.png",
       "https://cdn2.steamgriddb.com/hero/24ac6b9505a79cbcdd60147b752e86ca.png",
       "https://cdn2.steamgriddb.com/hero/49980866d9054cf3a41d5e63a03c45cd.png",
-      "https://cdn2.steamgriddb.com/hero/2d71d223de2e45dd0488a2e4d6950de8.jpg",
       "https://cdn2.steamgriddb.com/hero/7c21d7a66b75b45b7a1d626b9747517c.jpg"
     ],
     "releaseYear": 2023,
@@ -5889,35 +5889,6 @@
     ]
   },
   {
-    "id": 250634,
-    "name": "Metal Gear Solid Delta: Snake Eater",
-    "posters": [
-      "data/covers/250634.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2722ae4ad8a4eb5c9c3e6d7095af2a17.png",
-      "https://cdn2.steamgriddb.com/hero/9974b2d01e7436f2a9f206329e40370c.jpg",
-      "https://cdn2.steamgriddb.com/hero/7b768b11f3424457e8d2958b2f670d60.png",
-      "https://cdn2.steamgriddb.com/hero/b94f73bd89a64970ead711d67d7b0bc6.jpg",
-      "https://cdn2.steamgriddb.com/hero/23b5ba7c276aba7cfb693c0111c85455.png",
-      "https://cdn2.steamgriddb.com/hero/a2ccc016c4c9cea96d0a9a9277d1535c.png",
-      "https://cdn2.steamgriddb.com/hero/f12613bbc3192e2f471d7c39c178f30d.png",
-      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg"
-    ],
-    "releaseYear": 2025,
-    "rating": 88,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Tactical",
-      "Adventure"
-    ]
-  },
-  {
     "id": 166722,
     "name": "The Case of the Golden Idol",
     "posters": [
@@ -5975,6 +5946,35 @@
     ],
     "genres": [
       "Shooter",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 250634,
+    "name": "Metal Gear Solid Delta: Snake Eater",
+    "posters": [
+      "data/covers/250634.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2722ae4ad8a4eb5c9c3e6d7095af2a17.png",
+      "https://cdn2.steamgriddb.com/hero/9974b2d01e7436f2a9f206329e40370c.jpg",
+      "https://cdn2.steamgriddb.com/hero/7b768b11f3424457e8d2958b2f670d60.png",
+      "https://cdn2.steamgriddb.com/hero/b94f73bd89a64970ead711d67d7b0bc6.jpg",
+      "https://cdn2.steamgriddb.com/hero/23b5ba7c276aba7cfb693c0111c85455.png",
+      "https://cdn2.steamgriddb.com/hero/a2ccc016c4c9cea96d0a9a9277d1535c.png",
+      "https://cdn2.steamgriddb.com/hero/f12613bbc3192e2f471d7c39c178f30d.png",
+      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg"
+    ],
+    "releaseYear": 2025,
+    "rating": 87,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Tactical",
       "Adventure"
     ]
   },
@@ -7014,6 +7014,25 @@
     ]
   },
   {
+    "id": 252840,
+    "name": "Clockwork Revolution",
+    "posters": [
+      "data/covers/252840.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ]
+  },
+  {
     "id": 347869,
     "name": "The Expanse: Osiris Reborn",
     "posters": [
@@ -7033,25 +7052,6 @@
       "Shooter",
       "Role-playing (RPG)",
       "Adventure"
-    ]
-  },
-  {
-    "id": 252840,
-    "name": "Clockwork Revolution",
-    "posters": [
-      "data/covers/252840.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
     ]
   },
   {
