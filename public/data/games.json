@@ -823,7 +823,6 @@
     "rating": 92,
     "platforms": [
       "PlayStation 3",
-      "Sega Saturn",
       "PlayStation",
       "PlayStation Portable",
       "Xbox 360"
@@ -1045,12 +1044,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/6b5bf4d4122957763ce3b07201e4003e.png",
       "https://cdn2.steamgriddb.com/hero/33ef701c8059391708f1c3ddbe9f1f81.png",
+      "https://cdn2.steamgriddb.com/hero/966027bad581348e96055f49c8af90f6.png",
       "https://cdn2.steamgriddb.com/hero/4d5c3e59543d48a0ea6152d4bad9a10d.png",
       "https://cdn2.steamgriddb.com/hero/ae3d525daf92cee0003a7f2d92c34ea3.png",
-      "https://cdn2.steamgriddb.com/hero/d256e49359ddb82dc0659cb2061cb2ee.png",
-      "https://cdn2.steamgriddb.com/hero/d23955eb48756631458a893ea6210428.jpg",
       "https://cdn2.steamgriddb.com/hero/5a9261e940edbb56aab440902b1454e2.png",
-      "https://cdn2.steamgriddb.com/hero/bb1f2ec3e130ce6e5b33c0ae9aa3ed4a.png"
+      "https://cdn2.steamgriddb.com/hero/d23955eb48756631458a893ea6210428.jpg",
+      "https://cdn2.steamgriddb.com/hero/32f14bac32a5cce63388a2ec80598c08.png"
     ],
     "releaseYear": 2004,
     "rating": 92,
@@ -1320,9 +1319,9 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/beac6d8fdd97a5e184ace84f9988a0fc.png",
+      "https://cdn2.steamgriddb.com/hero/452ae4bfb0544b0da41c345a2f1b5309.png",
       "https://cdn2.steamgriddb.com/hero/763fed0defbe882aea794b20e4569b6c.png",
       "https://cdn2.steamgriddb.com/hero/56cb1764fd28103317c9cbc01f0e2f25.png",
-      "https://cdn2.steamgriddb.com/hero/452ae4bfb0544b0da41c345a2f1b5309.png",
       "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg",
       "https://cdn2.steamgriddb.com/hero/c6bcb74c53f3b1fbb7cc951f07923003.png",
@@ -1464,11 +1463,11 @@
       "https://cdn2.steamgriddb.com/hero/75291728e2d8458a104b6abd0b062b70.jpg",
       "https://cdn2.steamgriddb.com/hero/5588902a8054f6e22ed3484c140ffc62.jpg",
       "https://cdn2.steamgriddb.com/hero/5bd529d5b07b647a8863cf71e98d651a.jpg",
+      "https://cdn2.steamgriddb.com/hero/0705dcbf6e0100e28b0b5c820781ae8d.png",
+      "https://cdn2.steamgriddb.com/hero/f996dcf73b1f585d66d53da0b66c4064.png",
+      "https://cdn2.steamgriddb.com/hero/6ebb69ffbebe9fd95d160ffc29e0fe5d.jpg",
       "https://cdn2.steamgriddb.com/hero/80619c1c78098980825a4e369f44b803.jpg",
-      "https://cdn2.steamgriddb.com/hero/54d77f5dc6f98d0d68a23cf792c49e57.jpg",
-      "https://cdn2.steamgriddb.com/hero/1a07bcc79f21590b3ed2622d5807bdd0.jpg",
-      "https://cdn2.steamgriddb.com/hero/10678b97635e173b084e8f3c681527cb.jpg",
-      "https://cdn2.steamgriddb.com/hero/3757bba1dcf9023ee926786164b5e15a.png"
+      "https://cdn2.steamgriddb.com/hero/1a07bcc79f21590b3ed2622d5807bdd0.jpg"
     ],
     "releaseYear": 2002,
     "rating": 91,
@@ -2001,8 +2000,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/a0715b3d3eeed8446fc3bf227c1e4b83.png",
-      "https://cdn2.steamgriddb.com/hero/9cbe38ee91368cef7c0f22de9c3461e3.png",
       "https://cdn2.steamgriddb.com/hero/3c698034bf38af698fef6476da642fc9.png",
+      "https://cdn2.steamgriddb.com/hero/9cbe38ee91368cef7c0f22de9c3461e3.png",
       "https://cdn2.steamgriddb.com/hero/388814209b675f2845e8737658701033.png",
       "https://cdn2.steamgriddb.com/hero/14d203158e5c5fd54555ecd1bd9ed8e3.png",
       "https://cdn2.steamgriddb.com/hero/7556224206e7d2a665dc14caa39ee31d.jpg",
@@ -2753,14 +2752,14 @@
       "data/covers/4438.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/46c33e6efedb03b3ac749a2e03dc986c.png",
       "https://cdn2.steamgriddb.com/hero/ab96c631d50e81c5f961bcbf25e49475.png",
-      "https://cdn2.steamgriddb.com/hero/21ba46f91a682f0441ddd4cf2a13fba1.png",
+      "https://cdn2.steamgriddb.com/hero/46c33e6efedb03b3ac749a2e03dc986c.png",
       "https://cdn2.steamgriddb.com/hero/76892440bf8ca27a6a96e9efb4c102d2.png",
       "https://cdn2.steamgriddb.com/hero/bbf8a1300aaf90d72f33a905de90af9d.png",
-      "https://cdn2.steamgriddb.com/hero/ec1705dd1fd2e2aec31a5876e735d6c1.png",
+      "https://cdn2.steamgriddb.com/hero/21ba46f91a682f0441ddd4cf2a13fba1.png",
       "https://cdn2.steamgriddb.com/hero/54c024de9e64af8a959229d3d49b4198.png",
-      "https://cdn2.steamgriddb.com/hero/4e5ead035b1efcaa1260bb6d7dc41bd0.png"
+      "https://cdn2.steamgriddb.com/hero/4e5ead035b1efcaa1260bb6d7dc41bd0.png",
+      "https://cdn2.steamgriddb.com/hero/56dee4306845e01554cda3f4e53daa5e.png"
     ],
     "releaseYear": 1992,
     "rating": 88,
@@ -2814,13 +2813,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/d44c78dcad9de0aed2f37902ea02cef2.png",
-      "https://cdn2.steamgriddb.com/hero/866d051deb3437d40731901ae7fd9092.jpg",
-      "https://cdn2.steamgriddb.com/hero/ccd198800cc50cc84ee327cec2f4336c.jpg",
       "https://cdn2.steamgriddb.com/hero/8ee3c97728fc56a229d2234ce1bd7cec.png",
+      "https://cdn2.steamgriddb.com/hero/866d051deb3437d40731901ae7fd9092.jpg",
       "https://cdn2.steamgriddb.com/hero/80f55b1a93513773c713cd4df7db4e44.png",
       "https://cdn2.steamgriddb.com/hero/4a7f8ff99efa3673c1bf7d079e86ff3b.png",
       "https://cdn2.steamgriddb.com/hero/a606db731d30029173a3cedca5085ae9.png",
-      "https://cdn2.steamgriddb.com/hero/e90530107c4166d88ba58e2475e958b2.png"
+      "https://cdn2.steamgriddb.com/hero/e90530107c4166d88ba58e2475e958b2.png",
+      "https://cdn2.steamgriddb.com/hero/0e64a7b00c83e3d22ce6b3acf2c582b6.png"
     ],
     "releaseYear": 2016,
     "rating": 88,
@@ -3961,8 +3960,8 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/bd76785b649c832f942bc8c88795a64f.png",
       "https://cdn2.steamgriddb.com/hero/a3f7d862c33229dcc60fa496ce61fbdf.jpg",
-      "https://cdn2.steamgriddb.com/hero/b6d767d2f8ed5d21a44b0e5886680cb9.png",
       "https://cdn2.steamgriddb.com/hero/6fa9efe2c2b098248ebf3af98a77c804.png",
+      "https://cdn2.steamgriddb.com/hero/b6d767d2f8ed5d21a44b0e5886680cb9.png",
       "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
       "https://cdn2.steamgriddb.com/hero/e6f12c7fb3719fe303849c00ad9a6367.jpg",
       "https://cdn2.steamgriddb.com/hero/95f2351eb791917e3e1cee823cf25969.png",
@@ -4327,6 +4326,34 @@
     ]
   },
   {
+    "id": 52189,
+    "name": "Grand Theft Auto VI",
+    "posters": [
+      "data/covers/52189.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
+      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
+      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
+      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
+      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
+      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
+    ],
+    "releaseYear": 2026,
+    "rating": 96,
+    "platforms": [
+      "Xbox Series X|S",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Racing",
+      "Adventure"
+    ]
+  },
+  {
     "id": 109241,
     "name": "The Binding of Isaac: Repentance",
     "posters": [
@@ -4391,34 +4418,6 @@
     ]
   },
   {
-    "id": 52189,
-    "name": "Grand Theft Auto VI",
-    "posters": [
-      "data/covers/52189.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
-      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
-      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
-      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
-      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
-    ],
-    "releaseYear": 2026,
-    "rating": 93,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Racing",
-      "Adventure"
-    ]
-  },
-  {
     "id": 126098,
     "name": "Half-Life: Alyx",
     "posters": [
@@ -4479,8 +4478,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/73338368669a521b1fff24d636c6bf7e.png",
-      "https://cdn2.steamgriddb.com/hero/09a824a09b7734ea1cfd2f9a34dedbfd.jpg",
       "https://cdn2.steamgriddb.com/hero/2b3aa41ec493d9908c56dcd665d08d22.jpg",
+      "https://cdn2.steamgriddb.com/hero/09a824a09b7734ea1cfd2f9a34dedbfd.jpg",
       "https://cdn2.steamgriddb.com/hero/bba64e6137c253f4ae556a97869e31b1.png",
       "https://cdn2.steamgriddb.com/hero/ce78d1da254c0843eb23951ae077ff5f.png",
       "https://cdn2.steamgriddb.com/hero/e94e5b12366081b7bf9b371f9b94ebb7.png",
@@ -5042,8 +5041,8 @@
       "https://cdn2.steamgriddb.com/hero/535d1ec83aa5a4aa7c2bfe6b407e2ad5.jpg",
       "https://cdn2.steamgriddb.com/hero/e2c5a7c8f6dfff70b087d86eaeae1254.jpg",
       "https://cdn2.steamgriddb.com/hero/3ff84500afe8620c3bb534674503e049.jpg",
-      "https://cdn2.steamgriddb.com/hero/adac3ab52816548eaad12812ffe86574.jpg",
       "https://cdn2.steamgriddb.com/hero/dc23640934cc23782aba6c6058d6aca3.png",
+      "https://cdn2.steamgriddb.com/hero/adac3ab52816548eaad12812ffe86574.jpg",
       "https://cdn2.steamgriddb.com/hero/1258e7898e0d685adf6b58d762e21ca4.png",
       "https://cdn2.steamgriddb.com/hero/ca75cfd1b6c503a8c1bcfcf06dde7c54.png"
     ],
@@ -5612,11 +5611,11 @@
       "data/covers/142415.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/69c465a79781ae900005cebddfb758d8.png",
       "https://cdn2.steamgriddb.com/hero/516b4673af711400934054d48d63fcdb.png",
+      "https://cdn2.steamgriddb.com/hero/69c465a79781ae900005cebddfb758d8.png",
       "https://cdn2.steamgriddb.com/hero/0b4a7b183837c441dbe027acf7fbc1d1.png",
-      "https://cdn2.steamgriddb.com/hero/d2d28361fabf5051fcc29fb17dbbe4ae.png",
       "https://cdn2.steamgriddb.com/hero/72dbe04264e9414d25bdd9a0d4392eb3.png",
+      "https://cdn2.steamgriddb.com/hero/d2d28361fabf5051fcc29fb17dbbe4ae.png",
       "https://cdn2.steamgriddb.com/hero/8563d695f4ad96aea93248344366604d.jpg",
       "https://cdn2.steamgriddb.com/hero/eee9bf07b136cc4ec40360746f31304d.png",
       "https://cdn2.steamgriddb.com/hero/6a517f8cc0559a504160465295430293.png"
@@ -5985,9 +5984,9 @@
       "data/covers/134612.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1593937e2099ea418f9c25f83e5425aa.png",
       "https://cdn2.steamgriddb.com/hero/0b9f166f1f75217d3a28dc96e53eecfb.png",
       "https://cdn2.steamgriddb.com/hero/b5a62c52a3558ae63099a7b1f21a46e1.png",
+      "https://cdn2.steamgriddb.com/hero/1593937e2099ea418f9c25f83e5425aa.png",
       "https://cdn2.steamgriddb.com/hero/646d2f7cc11dd365e6f0aaa39831a7cc.png",
       "https://cdn2.steamgriddb.com/hero/16b42e3bdfb5aa64c9519c72fb9fd613.png",
       "https://cdn2.steamgriddb.com/hero/2e951e37ba37f327f064614bc8d63378.png",
@@ -6342,9 +6341,9 @@
       "https://cdn2.steamgriddb.com/hero/0c143ec6bc106159fc0acc52039c237e.jpg",
       "https://cdn2.steamgriddb.com/hero/f54c84f16e91ac2c1137a8f504ba1db0.jpg",
       "https://cdn2.steamgriddb.com/hero/53a4f226172df01c30f90975ee5eea7b.jpg",
+      "https://cdn2.steamgriddb.com/hero/170ae7da08f02e49043dcc6973a1ec36.jpg",
       "https://cdn2.steamgriddb.com/hero/c79a41be3ea73012acd816d5e2bf130d.png",
-      "https://cdn2.steamgriddb.com/hero/f06e7e3c7a40c772b2d68918431d0e24.png",
-      "https://cdn2.steamgriddb.com/hero/ceb342b7175b60f565d8d19972d6922f.png"
+      "https://cdn2.steamgriddb.com/hero/f06e7e3c7a40c772b2d68918431d0e24.png"
     ],
     "releaseYear": 2023,
     "rating": 87,
@@ -6363,6 +6362,32 @@
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
       "Adventure",
+      "Indie"
+    ]
+  },
+  {
+    "id": 152288,
+    "name": "Immortality",
+    "posters": [
+      "data/covers/152288.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
+      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
+    ],
+    "releaseYear": 2022,
+    "rating": 87,
+    "platforms": [
+      "Xbox Series X|S",
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "genres": [
+      "Point-and-click",
+      "Simulator",
       "Indie"
     ]
   },
@@ -6394,32 +6419,6 @@
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
       "Adventure"
-    ]
-  },
-  {
-    "id": 152288,
-    "name": "Immortality",
-    "posters": [
-      "data/covers/152288.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
-      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
-    ],
-    "releaseYear": 2022,
-    "rating": 87,
-    "platforms": [
-      "Xbox Series X|S",
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "genres": [
-      "Point-and-click",
-      "Simulator",
-      "Indie"
     ]
   },
   {
@@ -6861,6 +6860,30 @@
     ]
   },
   {
+    "id": 381234,
+    "name": "Tomb Raider: Catalyst",
+    "posters": [
+      "data/covers/381234.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
+      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
+      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
+    ],
+    "releaseYear": 2028,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Platform",
+      "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
     "id": 325599,
     "name": "Stranger Than Heaven",
     "posters": [
@@ -6890,30 +6913,6 @@
     ]
   },
   {
-    "id": 381234,
-    "name": "Tomb Raider: Catalyst",
-    "posters": [
-      "data/covers/381234.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
-      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
-      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
-    ],
-    "releaseYear": 2028,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Platform",
-      "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
     "id": 25905,
     "name": "Winds of Revenge",
     "posters": [
@@ -6928,34 +6927,6 @@
     "genres": [
       "Puzzle",
       "Arcade"
-    ]
-  },
-  {
-    "id": 398225,
-    "name": "Metro 2039",
-    "posters": [
-      "data/covers/398225.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
     ]
   },
   {
@@ -6989,6 +6960,34 @@
     ]
   },
   {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ]
+  },
+  {
     "id": 331212,
     "name": "Tides of Annihilation",
     "posters": [
@@ -7014,25 +7013,6 @@
     ]
   },
   {
-    "id": 252840,
-    "name": "Clockwork Revolution",
-    "posters": [
-      "data/covers/252840.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
-    ]
-  },
-  {
     "id": 347869,
     "name": "The Expanse: Osiris Reborn",
     "posters": [
@@ -7052,6 +7032,25 @@
       "Shooter",
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 252840,
+    "name": "Clockwork Revolution",
+    "posters": [
+      "data/covers/252840.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
     ]
   },
   {
