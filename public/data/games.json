@@ -210,13 +210,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/a68d46e355456aa6bb0940317bfee570.jpg",
-      "https://cdn2.steamgriddb.com/hero/eac419c3f4586033d7f719314a102ea3.jpg",
       "https://cdn2.steamgriddb.com/hero/e8ffddd620808f7dc21eaffe35c77bcc.png",
+      "https://cdn2.steamgriddb.com/hero/eac419c3f4586033d7f719314a102ea3.jpg",
       "https://cdn2.steamgriddb.com/hero/ce333101743e542711456068ece36399.jpg",
       "https://cdn2.steamgriddb.com/hero/4bcdf75a7049c15e19797d1e5b559be3.png",
+      "https://cdn2.steamgriddb.com/hero/68c81a145181a6b3092221895a3fd1a9.jpg",
       "https://cdn2.steamgriddb.com/hero/bc22979eefd93466731822f165718745.png",
-      "https://cdn2.steamgriddb.com/hero/566c07e6b6557b529e6b411d2dc8042c.png",
-      "https://cdn2.steamgriddb.com/hero/31e32c4d4557c669262e2204e18d5091.jpg"
+      "https://cdn2.steamgriddb.com/hero/566c07e6b6557b529e6b411d2dc8042c.png"
     ],
     "releaseYear": 2023,
     "rating": 95,
@@ -1816,36 +1816,6 @@
     ]
   },
   {
-    "id": 1352,
-    "name": "Journey",
-    "posters": [
-      "data/covers/1352.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/772dd0c6c21089d7791becb7a0aeeae8.png",
-      "https://cdn2.steamgriddb.com/hero/6b42fc2011e87c7b873b2bba3bf27a36.jpg",
-      "https://cdn2.steamgriddb.com/hero/c1340d06be419cfe28c625cc8f4cebce.jpg",
-      "https://cdn2.steamgriddb.com/hero/df815c57edc6e02bfcd510d0a5dbc6a2.jpg",
-      "https://cdn2.steamgriddb.com/hero/cb92ee0067e7481c88954b7d8abd8f4a.png",
-      "https://cdn2.steamgriddb.com/hero/34c19f785e19b343fe2f54b3202f632c.png",
-      "https://cdn2.steamgriddb.com/hero/c8651789d418118b810c58696ae5ac18.jpg",
-      "https://cdn2.steamgriddb.com/hero/4e2a6330465c8ffcaa696a5a16639176.png"
-    ],
-    "releaseYear": 2012,
-    "rating": 90,
-    "platforms": [
-      "PlayStation 3",
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "iOS"
-    ],
-    "genres": [
-      "Platform",
-      "Adventure",
-      "Indie"
-    ]
-  },
-  {
     "id": 20,
     "name": "BioShock",
     "posters": [
@@ -1874,6 +1844,36 @@
       "Puzzle",
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 1352,
+    "name": "Journey",
+    "posters": [
+      "data/covers/1352.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/772dd0c6c21089d7791becb7a0aeeae8.png",
+      "https://cdn2.steamgriddb.com/hero/6b42fc2011e87c7b873b2bba3bf27a36.jpg",
+      "https://cdn2.steamgriddb.com/hero/c1340d06be419cfe28c625cc8f4cebce.jpg",
+      "https://cdn2.steamgriddb.com/hero/df815c57edc6e02bfcd510d0a5dbc6a2.jpg",
+      "https://cdn2.steamgriddb.com/hero/cb92ee0067e7481c88954b7d8abd8f4a.png",
+      "https://cdn2.steamgriddb.com/hero/34c19f785e19b343fe2f54b3202f632c.png",
+      "https://cdn2.steamgriddb.com/hero/c8651789d418118b810c58696ae5ac18.jpg",
+      "https://cdn2.steamgriddb.com/hero/4e2a6330465c8ffcaa696a5a16639176.png"
+    ],
+    "releaseYear": 2012,
+    "rating": 90,
+    "platforms": [
+      "PlayStation 3",
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "iOS"
+    ],
+    "genres": [
+      "Platform",
+      "Adventure",
+      "Indie"
     ]
   },
   {
@@ -2194,6 +2194,33 @@
     ]
   },
   {
+    "id": 379,
+    "name": "Metal Gear Solid 3: Snake Eater",
+    "posters": [
+      "data/covers/379.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/898dd2ab046b0799b69b6e57dd227554.png",
+      "https://cdn2.steamgriddb.com/hero/3c687c0abb1040e2f9be3a629c7da92e.jpg",
+      "https://cdn2.steamgriddb.com/hero/c5ab0bc60ac7929182aadd08703f1ec6.png",
+      "https://cdn2.steamgriddb.com/hero/a59aff30810b066bbe31d1fae79596af.png",
+      "https://cdn2.steamgriddb.com/hero/151f5aa4ed74383868fc2640b53f51ad.jpg",
+      "https://cdn2.steamgriddb.com/hero/9edd04c32a175d1c87f8dbfebba55327.jpg",
+      "https://cdn2.steamgriddb.com/hero/4636da6d04d5bde99dd2c4facb6bc5a6.png",
+      "https://cdn2.steamgriddb.com/hero/20cd514c6a61ef42df3e74f583f3ed26.png"
+    ],
+    "releaseYear": 2004,
+    "rating": 89,
+    "platforms": [
+      "PlayStation 2"
+    ],
+    "genres": [
+      "Shooter",
+      "Tactical",
+      "Adventure"
+    ]
+  },
+  {
     "id": 7342,
     "name": "Inside",
     "posters": [
@@ -2224,33 +2251,6 @@
       "Puzzle",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 379,
-    "name": "Metal Gear Solid 3: Snake Eater",
-    "posters": [
-      "data/covers/379.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/898dd2ab046b0799b69b6e57dd227554.png",
-      "https://cdn2.steamgriddb.com/hero/3c687c0abb1040e2f9be3a629c7da92e.jpg",
-      "https://cdn2.steamgriddb.com/hero/c5ab0bc60ac7929182aadd08703f1ec6.png",
-      "https://cdn2.steamgriddb.com/hero/a59aff30810b066bbe31d1fae79596af.png",
-      "https://cdn2.steamgriddb.com/hero/151f5aa4ed74383868fc2640b53f51ad.jpg",
-      "https://cdn2.steamgriddb.com/hero/9edd04c32a175d1c87f8dbfebba55327.jpg",
-      "https://cdn2.steamgriddb.com/hero/4636da6d04d5bde99dd2c4facb6bc5a6.png",
-      "https://cdn2.steamgriddb.com/hero/20cd514c6a61ef42df3e74f583f3ed26.png"
-    ],
-    "releaseYear": 2004,
-    "rating": 89,
-    "platforms": [
-      "PlayStation 2"
-    ],
-    "genres": [
-      "Shooter",
-      "Tactical",
-      "Adventure"
     ]
   },
   {
@@ -2325,9 +2325,9 @@
       "https://cdn2.steamgriddb.com/hero/48a0fbc23cf60d3a99d3e4e233243fa0.png",
       "https://cdn2.steamgriddb.com/hero/28621a1d674452b494c68902224f1dcd.png",
       "https://cdn2.steamgriddb.com/hero/e6293d6df91c1f64f6ce1d86c8be87e4.png",
+      "https://cdn2.steamgriddb.com/hero/5c645cc19a53ac1dfb155840d886050c.png",
       "https://cdn2.steamgriddb.com/hero/da90fdf234654eb69d7d14654641134f.png",
       "https://cdn2.steamgriddb.com/hero/ea8fcd92d59581717e06eb187f10666d.png",
-      "https://cdn2.steamgriddb.com/hero/5c645cc19a53ac1dfb155840d886050c.png",
       "https://cdn2.steamgriddb.com/hero/48dfb0e62ef53dc160c26788433c2d1a.jpg",
       "https://cdn2.steamgriddb.com/hero/d9788dca1673b499692fc7ab062e283f.jpg"
     ],
@@ -4339,7 +4339,7 @@
       "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
       "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
       "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png"
+      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png"
     ],
     "releaseYear": 2026,
     "rating": 96,
@@ -4604,10 +4604,10 @@
       "https://cdn2.steamgriddb.com/hero/716ae7fe3527f61af3b2a2bf7d9e6ed0.png",
       "https://cdn2.steamgriddb.com/hero/e8502664bac3c418cc48b3ea12501809.jpg",
       "https://cdn2.steamgriddb.com/hero/13da48cddb6ff8cb112786ae58d17e13.png",
-      "https://cdn2.steamgriddb.com/hero/8cbce73b6525a10c2e4c1f079924d590.png",
       "https://cdn2.steamgriddb.com/hero/e6dd55168d54c4d3b6e320f350c005f4.png",
       "https://cdn2.steamgriddb.com/hero/1b473b16a0c304b8376bbf09eefde16e.png",
-      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png"
+      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png",
+      "https://cdn2.steamgriddb.com/hero/39e5cddf9d6fe5c39d348b5e2d45c07d.png"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -5131,8 +5131,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/894f2c736075c519dbe099240d339277.jpg",
-      "https://cdn2.steamgriddb.com/hero/6092d29b6f8f3047da5ff4543629d5cd.jpg",
       "https://cdn2.steamgriddb.com/hero/c66e5f7ba8bb65ad35eee35f1b413a87.png",
+      "https://cdn2.steamgriddb.com/hero/6092d29b6f8f3047da5ff4543629d5cd.jpg",
       "https://cdn2.steamgriddb.com/hero/edb484b38d130b891ca248fa171b274d.png",
       "https://cdn2.steamgriddb.com/hero/422c6ac45351468ef3acf63b93faab7d.png",
       "https://cdn2.steamgriddb.com/hero/0bdeeae875330b10b50054bb6bed6f36.png",
