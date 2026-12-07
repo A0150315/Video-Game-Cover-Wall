@@ -214,9 +214,9 @@
       "https://cdn2.steamgriddb.com/hero/eac419c3f4586033d7f719314a102ea3.jpg",
       "https://cdn2.steamgriddb.com/hero/ce333101743e542711456068ece36399.jpg",
       "https://cdn2.steamgriddb.com/hero/4bcdf75a7049c15e19797d1e5b559be3.png",
-      "https://cdn2.steamgriddb.com/hero/68c81a145181a6b3092221895a3fd1a9.jpg",
       "https://cdn2.steamgriddb.com/hero/bc22979eefd93466731822f165718745.png",
-      "https://cdn2.steamgriddb.com/hero/566c07e6b6557b529e6b411d2dc8042c.png"
+      "https://cdn2.steamgriddb.com/hero/566c07e6b6557b529e6b411d2dc8042c.png",
+      "https://cdn2.steamgriddb.com/hero/31e32c4d4557c669262e2204e18d5091.jpg"
     ],
     "releaseYear": 2023,
     "rating": 95,
@@ -1019,9 +1019,9 @@
       "https://cdn2.steamgriddb.com/hero/879524f6284d9922de824c77c4a03141.png",
       "https://cdn2.steamgriddb.com/hero/3a6f7e5575a17cb1e9cecbb8f6ad3df6.jpg",
       "https://cdn2.steamgriddb.com/hero/375c5abc9bfb6079943ef3c297e4ac78.png",
-      "https://cdn2.steamgriddb.com/hero/457e7f7202e02bc05533389d9e9aef86.png",
-      "https://cdn2.steamgriddb.com/hero/c9663f86bdfd6137c73121a550887aa4.png",
-      "https://cdn2.steamgriddb.com/hero/26e49cf53d47b35b4527160c7aacd2df.png"
+      "https://cdn2.steamgriddb.com/hero/fca4c59fd05e82348d82e41f72911993.png",
+      "https://cdn2.steamgriddb.com/hero/26e49cf53d47b35b4527160c7aacd2df.png",
+      "https://cdn2.steamgriddb.com/hero/c9663f86bdfd6137c73121a550887aa4.png"
     ],
     "releaseYear": 2004,
     "rating": 92,
@@ -3524,11 +3524,11 @@
       "https://cdn2.steamgriddb.com/hero/644b522e92999426ab230d94a4bb4512.jpg",
       "https://cdn2.steamgriddb.com/hero/515ab26c135e92ed8bf3a594d67e4ade.jpg",
       "https://cdn2.steamgriddb.com/hero/7137debd45ae4d0ab9aa953017286b20.jpg",
+      "https://cdn2.steamgriddb.com/hero/bc9975cdb6151557b0e7b901607e35ec.jpg",
+      "https://cdn2.steamgriddb.com/hero/5278dd596d766bd3ed18a56b20101316.jpg",
       "https://cdn2.steamgriddb.com/hero/bd50399cd8c92eb759d0c8079b3f6cfa.png",
       "https://cdn2.steamgriddb.com/hero/25e2a30f44898b9f3e978b1786dcd85c.jpg",
-      "https://cdn2.steamgriddb.com/hero/74563ba21a90da13dacf2a73e3ddefa7.jpg",
-      "https://cdn2.steamgriddb.com/hero/3e7e0224018ab3cf51abb96464d518cd.jpg",
-      "https://cdn2.steamgriddb.com/hero/b0cf188d74589db9b23d5d277238a929.png"
+      "https://cdn2.steamgriddb.com/hero/74563ba21a90da13dacf2a73e3ddefa7.jpg"
     ],
     "releaseYear": 2010,
     "rating": 87,
@@ -4019,10 +4019,10 @@
       "https://cdn2.steamgriddb.com/hero/96da2f590cd7246bbde0051047b0d6f7.png",
       "https://cdn2.steamgriddb.com/hero/beff5a409891f9bf1bfa1e555fe213e2.png",
       "https://cdn2.steamgriddb.com/hero/180c992fb58490420acbb390f34bcd7a.png",
-      "https://cdn2.steamgriddb.com/hero/4a2ab2775c7d2f867e06bd4e11747d1f.jpg",
       "https://cdn2.steamgriddb.com/hero/19c55330a38f78e86f61e1d2831a1543.jpg",
       "https://cdn2.steamgriddb.com/hero/b54daf1b0028f1c892d8e3a56261d078.jpg",
-      "https://cdn2.steamgriddb.com/hero/66cadef07c67a314389a824fd8fa0cd1.png"
+      "https://cdn2.steamgriddb.com/hero/66cadef07c67a314389a824fd8fa0cd1.png",
+      "https://cdn2.steamgriddb.com/hero/b106332f7d804fb52d509b941d316d18.png"
     ],
     "releaseYear": 2015,
     "rating": 86,
@@ -4332,14 +4332,14 @@
       "data/covers/52189.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
-      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
-      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png",
       "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png",
-      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png"
+      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
+      "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png",
+      "https://cdn2.steamgriddb.com/hero/dd871b5eebb33dc85e4426904f90a863.png",
+      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
+      "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png"
     ],
     "releaseYear": 2026,
     "rating": 96,
@@ -4366,8 +4366,8 @@
       "https://cdn2.steamgriddb.com/hero/27a2204eccce28480215e5e8c6d11be7.png",
       "https://cdn2.steamgriddb.com/hero/42bf85e14dc95c0ad727255443108b73.png",
       "https://cdn2.steamgriddb.com/hero/37db66c660124c61c9516cf488344005.png",
-      "https://cdn2.steamgriddb.com/hero/6e4ef5c5800f3e02f08c4ca8a617c6ce.png",
-      "https://cdn2.steamgriddb.com/hero/a48325ba6c4b65b5d59ffed07796cbb3.png"
+      "https://cdn2.steamgriddb.com/hero/b2b95c9c48ca7ea00eaf79e492081f52.png",
+      "https://cdn2.steamgriddb.com/hero/6e4ef5c5800f3e02f08c4ca8a617c6ce.png"
     ],
     "releaseYear": 2021,
     "rating": 94,
@@ -4604,10 +4604,10 @@
       "https://cdn2.steamgriddb.com/hero/716ae7fe3527f61af3b2a2bf7d9e6ed0.png",
       "https://cdn2.steamgriddb.com/hero/e8502664bac3c418cc48b3ea12501809.jpg",
       "https://cdn2.steamgriddb.com/hero/13da48cddb6ff8cb112786ae58d17e13.png",
+      "https://cdn2.steamgriddb.com/hero/514d60e019ec938454132c0281181ef1.png",
       "https://cdn2.steamgriddb.com/hero/e6dd55168d54c4d3b6e320f350c005f4.png",
       "https://cdn2.steamgriddb.com/hero/1b473b16a0c304b8376bbf09eefde16e.png",
-      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png",
-      "https://cdn2.steamgriddb.com/hero/39e5cddf9d6fe5c39d348b5e2d45c07d.png"
+      "https://cdn2.steamgriddb.com/hero/88d935b0c93146a93fb7a0dc591843e3.png"
     ],
     "releaseYear": 2025,
     "rating": 91,
