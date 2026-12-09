@@ -3185,8 +3185,8 @@
       "data/covers/11208.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/248024541dbda1d3fd75fe49d1a4df4d.jpg",
       "https://cdn2.steamgriddb.com/hero/39af3153ae383ed718eb8d3aa03875bb.png",
+      "https://cdn2.steamgriddb.com/hero/248024541dbda1d3fd75fe49d1a4df4d.jpg",
       "https://cdn2.steamgriddb.com/hero/53a1320cb5d2f56130ad5222f93da374.jpg",
       "https://cdn2.steamgriddb.com/hero/2c5baeed3fd870447056fc00bf792427.png",
       "https://cdn2.steamgriddb.com/hero/c1e07a2d98b85e90cdbdf6f5658a0d5a.png",
@@ -4332,12 +4332,12 @@
       "data/covers/52189.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
       "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
+      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
       "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png",
-      "https://cdn2.steamgriddb.com/hero/dd871b5eebb33dc85e4426904f90a863.png",
       "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
       "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png"
     ],
@@ -5071,10 +5071,10 @@
       "https://cdn2.steamgriddb.com/hero/dbb500b2959b76223815fa8c62550516.png",
       "https://cdn2.steamgriddb.com/hero/75733aa82b562a1b5b6d08d6c52fbfc6.jpg",
       "https://cdn2.steamgriddb.com/hero/b8f88236cd0be638862eb71b23d41809.png",
+      "https://cdn2.steamgriddb.com/hero/d5d2c082874d1dd498f349f366524bd9.png",
       "https://cdn2.steamgriddb.com/hero/6f6db048645298245cb176e88fa0f1b0.png",
       "https://cdn2.steamgriddb.com/hero/2feb2a7d3f2db05779809b65e2ba1475.jpg",
-      "https://cdn2.steamgriddb.com/hero/4da6c481037585b860ba642df71c5072.png",
-      "https://cdn2.steamgriddb.com/hero/7172e7af1932387934411523da45519d.jpg"
+      "https://cdn2.steamgriddb.com/hero/4da6c481037585b860ba642df71c5072.png"
     ],
     "releaseYear": 2020,
     "rating": 90,
@@ -6694,24 +6694,6 @@
     ]
   },
   {
-    "id": 1936,
-    "name": "Beyond Good & Evil 2",
-    "posters": [
-      "data/covers/1936.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Adventure"
-    ]
-  },
-  {
     "id": 381235,
     "name": "Tomb Raider: Legacy of Atlantis",
     "posters": [
@@ -6738,6 +6720,24 @@
     "genres": [
       "Platform",
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 1936,
+    "name": "Beyond Good & Evil 2",
+    "posters": [
+      "data/covers/1936.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
       "Adventure"
     ]
   },
@@ -7079,6 +7079,10 @@
       "data/covers/262712.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/6843df90992475566c84c6f95b70637d.jpg",
+      "https://cdn2.steamgriddb.com/hero/faf03de2df0c7775460737dde232d9cf.jpg",
+      "https://cdn2.steamgriddb.com/hero/541e2ab9e3d9b17e243868c2538a7422.png",
+      "https://cdn2.steamgriddb.com/hero/b2e5f90cfc0b3161e4eb4e3d9113e4af.png",
       "https://cdn2.steamgriddb.com/hero/75c649d237b5987a08b050cc34c96108.png"
     ],
     "releaseYear": 2027,
