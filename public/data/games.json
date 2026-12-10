@@ -66,8 +66,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/2797fe1cc41844ef473a623bab9d32b0.png",
-      "https://cdn2.steamgriddb.com/hero/b87470782489389f344c4fa4ceb5260c.png",
       "https://cdn2.steamgriddb.com/hero/dd7d646241a0fb880caf9525f709215c.jpg",
+      "https://cdn2.steamgriddb.com/hero/b87470782489389f344c4fa4ceb5260c.png",
       "https://cdn2.steamgriddb.com/hero/a09a8faf13c2b40bbe7321e7525e0584.png",
       "https://cdn2.steamgriddb.com/hero/592d39205bdaa0ea4ae83e7397ec9416.png",
       "https://cdn2.steamgriddb.com/hero/e75a009b8a15aad6fb355cf2b5883272.png",
@@ -2413,10 +2413,10 @@
       "https://cdn2.steamgriddb.com/hero/bbcb0a179f5728cd615974a511d38bd4.png",
       "https://cdn2.steamgriddb.com/hero/66b8d6392a59b5ce703c28340d8b3565.png",
       "https://cdn2.steamgriddb.com/hero/d07ec5ea07081262d33991cea73c964c.png",
+      "https://cdn2.steamgriddb.com/hero/0f409d747e1dfadd4b6317b894bb5348.jpg",
       "https://cdn2.steamgriddb.com/hero/4204dc3a11678c6b1d0be57cfe0a21b0.png",
       "https://cdn2.steamgriddb.com/hero/8ee7730e97c67473a424ccfeff49ab20.png",
-      "https://cdn2.steamgriddb.com/hero/c6bff625bdb0393992c9d4db0c6bbe45.png",
-      "https://cdn2.steamgriddb.com/hero/59490e21e9c64b7ef8aa6eb5cdfbec82.png"
+      "https://cdn2.steamgriddb.com/hero/c6bff625bdb0393992c9d4db0c6bbe45.png"
     ],
     "releaseYear": 1996,
     "rating": 89,
@@ -4332,11 +4332,11 @@
       "data/covers/52189.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
       "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
       "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
+      "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
       "https://cdn2.steamgriddb.com/hero/f2c1f507217a5990b98b91c495c57692.png",
       "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
       "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png"
@@ -4904,7 +4904,7 @@
       "https://cdn2.steamgriddb.com/hero/2b61040f0e5261b463059d8827acf1fa.png",
       "https://cdn2.steamgriddb.com/hero/dd1ea9382335816da0932d10b0503922.jpg",
       "https://cdn2.steamgriddb.com/hero/d53a683ae5daa34edb84c7607c92d6a1.jpg",
-      "https://cdn2.steamgriddb.com/hero/2a19cad46feca9eab2214e58bbf3c02e.png"
+      "https://cdn2.steamgriddb.com/hero/b127128365ffd2f97a8bc9fadeae562e.jpg"
     ],
     "releaseYear": 2023,
     "rating": 90,
@@ -5195,8 +5195,8 @@
       "https://cdn2.steamgriddb.com/hero/2426af4e20a955e5b25da3ae3d881121.jpg",
       "https://cdn2.steamgriddb.com/hero/542a2ef216fcbc3348128461e2913137.jpg",
       "https://cdn2.steamgriddb.com/hero/622135f78082662413b50aaecc376f11.jpg",
-      "https://cdn2.steamgriddb.com/hero/f3f0ada920b52da74bd97f8facc674eb.png",
-      "https://cdn2.steamgriddb.com/hero/821a89b05f1cae4aef684684a279e66e.png"
+      "https://cdn2.steamgriddb.com/hero/2cabcc15d436ce946b4530f0f438043e.png",
+      "https://cdn2.steamgriddb.com/hero/f3f0ada920b52da74bd97f8facc674eb.png"
     ],
     "releaseYear": 2024,
     "rating": 89,
@@ -5377,8 +5377,8 @@
       "https://cdn2.steamgriddb.com/hero/992e801c9b969f93e54fb91fcca305f8.png",
       "https://cdn2.steamgriddb.com/hero/1124225a47b3f07185073f3df3b449bf.png",
       "https://cdn2.steamgriddb.com/hero/af53aa7073dfd26c04ac4055055dd716.png",
-      "https://cdn2.steamgriddb.com/hero/d0ed3ce01aa99d5f4101b196e85fba3a.png",
-      "https://cdn2.steamgriddb.com/hero/5160bab035bf7fbafe9cf178db1a44c4.jpg"
+      "https://cdn2.steamgriddb.com/hero/9cac2bf84216e6ff55213996c5be6eb3.png",
+      "https://cdn2.steamgriddb.com/hero/a85843974354760fd05e9cab49dc2d2d.png"
     ],
     "releaseYear": 2021,
     "rating": 89,
@@ -6700,9 +6700,9 @@
       "data/covers/381235.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/d0079ec8248cb8f9186854872f28c1a0.png",
       "https://cdn2.steamgriddb.com/hero/8dca52b4420b83ef822a982d4cbd276a.png",
       "https://cdn2.steamgriddb.com/hero/1408254a666ac53db947be5aeabcc651.png",
-      "https://cdn2.steamgriddb.com/hero/d0079ec8248cb8f9186854872f28c1a0.png",
       "https://cdn2.steamgriddb.com/hero/8895889e5f92e60bbceb9d1509e1b6b6.png",
       "https://cdn2.steamgriddb.com/hero/ef4348582446dbbf48e488d694b96985.png",
       "https://cdn2.steamgriddb.com/hero/f89f7c8f6dcda1c7af4daec19ab35c34.png",
@@ -6930,6 +6930,34 @@
     ]
   },
   {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ]
+  },
+  {
     "id": 404673,
     "name": "Resident Evil Veronica",
     "posters": [
@@ -6960,20 +6988,13 @@
     ]
   },
   {
-    "id": 398225,
-    "name": "Metro 2039",
+    "id": 347869,
+    "name": "The Expanse: Osiris Reborn",
     "posters": [
-      "data/covers/398225.jpg"
+      "data/covers/347869.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+      "https://cdn2.steamgriddb.com/hero/2f2eb9099a6cfbba208113179bce672e.jpg"
     ],
     "releaseYear": 2027,
     "rating": 0,
@@ -6984,6 +7005,7 @@
     ],
     "genres": [
       "Shooter",
+      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -7013,28 +7035,6 @@
     ]
   },
   {
-    "id": 347869,
-    "name": "The Expanse: Osiris Reborn",
-    "posters": [
-      "data/covers/347869.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2f2eb9099a6cfbba208113179bce672e.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 252840,
     "name": "Clockwork Revolution",
     "posters": [
@@ -7051,25 +7051,6 @@
     ],
     "genres": [
       "Role-playing (RPG)"
-    ]
-  },
-  {
-    "id": 228527,
-    "name": "Judas",
-    "posters": [
-      "data/covers/228527.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
     ]
   },
   {
@@ -7095,6 +7076,25 @@
     ],
     "genres": [
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 228527,
+    "name": "Judas",
+    "posters": [
+      "data/covers/228527.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
