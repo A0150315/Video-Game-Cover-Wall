@@ -4548,7 +4548,7 @@
       "https://cdn2.steamgriddb.com/hero/23ca2bc6358b97b675c4c10d2cc58761.png",
       "https://cdn2.steamgriddb.com/hero/aab6ed1b64428873672ae553aac1efe7.png"
     ],
-    "releaseYear": 2024,
+    "releaseYear": 2026,
     "rating": 92,
     "platforms": [
       "Xbox Series X|S",
@@ -5152,6 +5152,36 @@
     ]
   },
   {
+    "id": 133236,
+    "name": "Final Fantasy VII Rebirth",
+    "posters": [
+      "data/covers/133236.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/9b52e28bd18879106a0cf881d6eabafc.png",
+      "https://cdn2.steamgriddb.com/hero/a504fbf343c4f3f5fb41e379352651f0.png",
+      "https://cdn2.steamgriddb.com/hero/88e728cf57f3e639e24e6df5f1fb3789.png",
+      "https://cdn2.steamgriddb.com/hero/2426af4e20a955e5b25da3ae3d881121.jpg",
+      "https://cdn2.steamgriddb.com/hero/542a2ef216fcbc3348128461e2913137.jpg",
+      "https://cdn2.steamgriddb.com/hero/622135f78082662413b50aaecc376f11.jpg",
+      "https://cdn2.steamgriddb.com/hero/2cabcc15d436ce946b4530f0f438043e.png",
+      "https://cdn2.steamgriddb.com/hero/f3f0ada920b52da74bd97f8facc674eb.png"
+    ],
+    "releaseYear": 2024,
+    "rating": 89,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Strategy",
+      "Adventure"
+    ]
+  },
+  {
     "id": 26602,
     "name": "Metaphor: ReFantazio",
     "posters": [
@@ -5179,36 +5209,6 @@
     "genres": [
       "Role-playing (RPG)",
       "Turn-based strategy (TBS)",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 133236,
-    "name": "Final Fantasy VII Rebirth",
-    "posters": [
-      "data/covers/133236.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/9b52e28bd18879106a0cf881d6eabafc.png",
-      "https://cdn2.steamgriddb.com/hero/a504fbf343c4f3f5fb41e379352651f0.png",
-      "https://cdn2.steamgriddb.com/hero/88e728cf57f3e639e24e6df5f1fb3789.png",
-      "https://cdn2.steamgriddb.com/hero/2426af4e20a955e5b25da3ae3d881121.jpg",
-      "https://cdn2.steamgriddb.com/hero/542a2ef216fcbc3348128461e2913137.jpg",
-      "https://cdn2.steamgriddb.com/hero/622135f78082662413b50aaecc376f11.jpg",
-      "https://cdn2.steamgriddb.com/hero/2cabcc15d436ce946b4530f0f438043e.png",
-      "https://cdn2.steamgriddb.com/hero/f3f0ada920b52da74bd97f8facc674eb.png"
-    ],
-    "releaseYear": 2024,
-    "rating": 89,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Strategy",
       "Adventure"
     ]
   },
@@ -5280,14 +5280,14 @@
       "data/covers/117297.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
-      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
       "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
       "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
-      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png",
       "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
-      "https://cdn2.steamgriddb.com/hero/0de485a7cd3e14fc0c967a2e142011d4.png",
-      "https://cdn2.steamgriddb.com/hero/482ba7b9f1fd000522de1862e1ad5776.png"
+      "https://cdn2.steamgriddb.com/hero/9f1f420b2de771cc35e6f422d928775b.png",
+      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
+      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
+      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png",
+      "https://cdn2.steamgriddb.com/hero/0de485a7cd3e14fc0c967a2e142011d4.png"
     ],
     "releaseYear": 2025,
     "rating": 89,
@@ -6632,8 +6632,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/8eff5a27256c49b1f1d20dcbd5971edb.jpg",
-      "https://cdn2.steamgriddb.com/hero/cce8b6d3802cf80a524e4b2f41dacb73.jpg",
-      "https://cdn2.steamgriddb.com/hero/d217b49a725604883ebf4aade961ae4a.png"
+      "https://cdn2.steamgriddb.com/hero/fe529b0dcfd34163385df1d07da17788.png",
+      "https://cdn2.steamgriddb.com/hero/d859cef3e2649bf4486ba1f638d7b55f.png",
+      "https://cdn2.steamgriddb.com/hero/255b6016cdbc01fc301193713d44d9e1.png",
+      "https://cdn2.steamgriddb.com/hero/550af17aa27d5c1eaf235a283e6bdb0b.png",
+      "https://cdn2.steamgriddb.com/hero/c8b001cc7c66b64e7de61ea527df08da.png",
+      "https://cdn2.steamgriddb.com/hero/86dad43e62afda155b329772fd5f1318.png",
+      "https://cdn2.steamgriddb.com/hero/86f2c5b5426c381a953a7fea5cee8fd0.png"
     ],
     "releaseYear": 2028,
     "rating": 0,
@@ -6930,34 +6935,6 @@
     ]
   },
   {
-    "id": 398225,
-    "name": "Metro 2039",
-    "posters": [
-      "data/covers/398225.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 404673,
     "name": "Resident Evil Veronica",
     "posters": [
@@ -6984,6 +6961,34 @@
     "genres": [
       "Shooter",
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
@@ -7035,6 +7040,25 @@
     ]
   },
   {
+    "id": 228527,
+    "name": "Judas",
+    "posters": [
+      "data/covers/228527.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ]
+  },
+  {
     "id": 252840,
     "name": "Clockwork Revolution",
     "posters": [
@@ -7076,25 +7100,6 @@
     ],
     "genres": [
       "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 228527,
-    "name": "Judas",
-    "posters": [
-      "data/covers/228527.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
       "Adventure"
     ]
   },
