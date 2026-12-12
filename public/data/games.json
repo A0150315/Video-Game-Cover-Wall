@@ -211,12 +211,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/a68d46e355456aa6bb0940317bfee570.jpg",
       "https://cdn2.steamgriddb.com/hero/e8ffddd620808f7dc21eaffe35c77bcc.png",
-      "https://cdn2.steamgriddb.com/hero/eac419c3f4586033d7f719314a102ea3.jpg",
       "https://cdn2.steamgriddb.com/hero/ce333101743e542711456068ece36399.jpg",
+      "https://cdn2.steamgriddb.com/hero/eac419c3f4586033d7f719314a102ea3.jpg",
       "https://cdn2.steamgriddb.com/hero/4bcdf75a7049c15e19797d1e5b559be3.png",
-      "https://cdn2.steamgriddb.com/hero/bc22979eefd93466731822f165718745.png",
-      "https://cdn2.steamgriddb.com/hero/566c07e6b6557b529e6b411d2dc8042c.png",
-      "https://cdn2.steamgriddb.com/hero/31e32c4d4557c669262e2204e18d5091.jpg"
+      "https://cdn2.steamgriddb.com/hero/31e32c4d4557c669262e2204e18d5091.jpg",
+      "https://cdn2.steamgriddb.com/hero/bb31bb1b1b3b1900fa619d1a7e3ebb92.png",
+      "https://cdn2.steamgriddb.com/hero/68c81a145181a6b3092221895a3fd1a9.jpg"
     ],
     "releaseYear": 2023,
     "rating": 95,
@@ -1325,7 +1325,7 @@
       "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg",
       "https://cdn2.steamgriddb.com/hero/c6bcb74c53f3b1fbb7cc951f07923003.png",
-      "https://cdn2.steamgriddb.com/hero/55f0e0017a67cfc281a02dfffe9809f5.png"
+      "https://cdn2.steamgriddb.com/hero/a9f65e2da117f8fabf041be178bca3d6.jpg"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -1829,7 +1829,7 @@
       "https://cdn2.steamgriddb.com/hero/696e8c935c8ce98badc28242fad73dfb.png",
       "https://cdn2.steamgriddb.com/hero/5059216b9ce4e76eed1e909d6c7fbc52.png",
       "https://cdn2.steamgriddb.com/hero/e67eecf0ca844bd510ca62420eb53769.png",
-      "https://cdn2.steamgriddb.com/hero/a57b3c26174f2ec2c5e8c83044073c1c.png"
+      "https://cdn2.steamgriddb.com/hero/86a2cd9c81622bc127010daa5acce587.png"
     ],
     "releaseYear": 2007,
     "rating": 90,
@@ -1917,7 +1917,7 @@
       "https://cdn2.steamgriddb.com/hero/ae714b2895215ee6c844a04374bde7fb.jpg",
       "https://cdn2.steamgriddb.com/hero/233ff9b78f1fe49605dccf78bd9f42d6.png",
       "https://cdn2.steamgriddb.com/hero/022deef5f842e7b026e57398f3964a7d.png",
-      "https://cdn2.steamgriddb.com/hero/db190973a7de5c5c876cba872133442f.png"
+      "https://cdn2.steamgriddb.com/hero/bfaadb09eb2d1eb21b7b5f1eac3ea902.png"
     ],
     "releaseYear": 2013,
     "rating": 89,
@@ -4342,7 +4342,7 @@
       "https://cdn2.steamgriddb.com/hero/2bb2d7cd82fbb47f72d832d9500a3751.png"
     ],
     "releaseYear": 2026,
-    "rating": 96,
+    "rating": 97,
     "platforms": [
       "Xbox Series X|S",
       "PlayStation 5"
@@ -4541,12 +4541,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
+      "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
       "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png",
       "https://cdn2.steamgriddb.com/hero/72e10af8fb000d855f020d8d5bdec391.png",
       "https://cdn2.steamgriddb.com/hero/daf3a8509903b9dc5c719d644505bd4e.png",
-      "https://cdn2.steamgriddb.com/hero/23ca2bc6358b97b675c4c10d2cc58761.png",
-      "https://cdn2.steamgriddb.com/hero/aab6ed1b64428873672ae553aac1efe7.png"
+      "https://cdn2.steamgriddb.com/hero/23ca2bc6358b97b675c4c10d2cc58761.png"
     ],
     "releaseYear": 2026,
     "rating": 92,
@@ -6632,13 +6632,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/8eff5a27256c49b1f1d20dcbd5971edb.jpg",
+      "https://cdn2.steamgriddb.com/hero/7fd4f4a022bc3233ba0ae15659eb103e.png",
       "https://cdn2.steamgriddb.com/hero/fe529b0dcfd34163385df1d07da17788.png",
       "https://cdn2.steamgriddb.com/hero/d859cef3e2649bf4486ba1f638d7b55f.png",
       "https://cdn2.steamgriddb.com/hero/255b6016cdbc01fc301193713d44d9e1.png",
       "https://cdn2.steamgriddb.com/hero/550af17aa27d5c1eaf235a283e6bdb0b.png",
       "https://cdn2.steamgriddb.com/hero/c8b001cc7c66b64e7de61ea527df08da.png",
-      "https://cdn2.steamgriddb.com/hero/86dad43e62afda155b329772fd5f1318.png",
-      "https://cdn2.steamgriddb.com/hero/86f2c5b5426c381a953a7fea5cee8fd0.png"
+      "https://cdn2.steamgriddb.com/hero/86dad43e62afda155b329772fd5f1318.png"
     ],
     "releaseYear": 2028,
     "rating": 0,
@@ -6918,6 +6918,34 @@
     ]
   },
   {
+    "id": 398225,
+    "name": "Metro 2039",
+    "posters": [
+      "data/covers/398225.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
+      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
+      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
+      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
+      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
+      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
+      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
+      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ]
+  },
+  {
     "id": 25905,
     "name": "Winds of Revenge",
     "posters": [
@@ -6965,21 +6993,12 @@
     ]
   },
   {
-    "id": 398225,
-    "name": "Metro 2039",
+    "id": 228527,
+    "name": "Judas",
     "posters": [
-      "data/covers/398225.jpg"
+      "data/covers/228527.jpg"
     ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5ffb371628660680f9ee0baf043fb3c.jpg",
-      "https://cdn2.steamgriddb.com/hero/192443305db254afb8e532d00a34b4aa.jpg",
-      "https://cdn2.steamgriddb.com/hero/ea1f8e148cd9d42ec4ba0753f2e76b5f.png",
-      "https://cdn2.steamgriddb.com/hero/5505b04b0f722168f8ecda7712e8c2a8.png",
-      "https://cdn2.steamgriddb.com/hero/d029fb44c1e45326c0c011d48722fa68.jpg",
-      "https://cdn2.steamgriddb.com/hero/1ecb86c96dd62c982d40d0699fc5a156.jpg",
-      "https://cdn2.steamgriddb.com/hero/bcf01df2c389168594cb4f646c51e3bf.png",
-      "https://cdn2.steamgriddb.com/hero/9b60ae21f922beabfd5713248f3802d0.png"
-    ],
+    "heroes": [],
     "releaseYear": 2027,
     "rating": 0,
     "platforms": [
@@ -7036,25 +7055,6 @@
     "genres": [
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 228527,
-    "name": "Judas",
-    "posters": [
-      "data/covers/228527.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
       "Adventure"
     ]
   },
