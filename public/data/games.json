@@ -640,9 +640,9 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/768e9810f221e93905d462c8d601936e.jpg",
       "https://cdn2.steamgriddb.com/hero/6c73e29b5c799f2bd212a97678a3a197.jpg",
+      "https://cdn2.steamgriddb.com/hero/a1fffd8b6b0fe8cd5bb2b1efb059fbe9.png",
       "https://cdn2.steamgriddb.com/hero/41a9bc427ade9d587aa7762c1e9350f6.jpg",
       "https://cdn2.steamgriddb.com/hero/1dc7b3e7df9feca6fdce1b575b11ae8a.png",
-      "https://cdn2.steamgriddb.com/hero/a1fffd8b6b0fe8cd5bb2b1efb059fbe9.png",
       "https://cdn2.steamgriddb.com/hero/e5e0a58889aa247e1c2483406c46a917.jpg",
       "https://cdn2.steamgriddb.com/hero/13c04f6e6956dbd1041dbae015834feb.jpg",
       "https://cdn2.steamgriddb.com/hero/699310cd936d2b1bd0e773f5f614532a.jpg"
@@ -1319,13 +1319,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/beac6d8fdd97a5e184ace84f9988a0fc.png",
+      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/452ae4bfb0544b0da41c345a2f1b5309.png",
       "https://cdn2.steamgriddb.com/hero/763fed0defbe882aea794b20e4569b6c.png",
       "https://cdn2.steamgriddb.com/hero/56cb1764fd28103317c9cbc01f0e2f25.png",
-      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
-      "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg",
+      "https://cdn2.steamgriddb.com/hero/c458bd28e35355b59b992e93869d322f.png",
       "https://cdn2.steamgriddb.com/hero/c6bcb74c53f3b1fbb7cc951f07923003.png",
-      "https://cdn2.steamgriddb.com/hero/a9f65e2da117f8fabf041be178bca3d6.jpg"
+      "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -3542,6 +3542,34 @@
     ]
   },
   {
+    "id": 529,
+    "name": "Far Cry 3",
+    "posters": [
+      "data/covers/529.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/163f02c08eeb3462cf1be9be349d02df.png",
+      "https://cdn2.steamgriddb.com/hero/3b796bac4dc055a7358cd28ae118eb09.jpg",
+      "https://cdn2.steamgriddb.com/hero/b98ee86215125aa5b01966e7891a4cf7.png",
+      "https://cdn2.steamgriddb.com/hero/e8258e5140317ff36c7f8225a3bf9590.png",
+      "https://cdn2.steamgriddb.com/hero/b1553ff2787f1055807a8058fe1f8d99.png",
+      "https://cdn2.steamgriddb.com/hero/d5e714549e9937f437d4fc2edf35b8fb.jpg",
+      "https://cdn2.steamgriddb.com/hero/c4539e880b908ad22a401caf9046d152.jpg",
+      "https://cdn2.steamgriddb.com/hero/a3e76dbd0758435d572478d9df74f409.png"
+    ],
+    "releaseYear": 2012,
+    "rating": 86,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure"
+    ]
+  },
+  {
     "id": 26855,
     "name": "Dead Cells",
     "posters": [
@@ -3574,34 +3602,6 @@
       "Platform",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 529,
-    "name": "Far Cry 3",
-    "posters": [
-      "data/covers/529.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/163f02c08eeb3462cf1be9be349d02df.png",
-      "https://cdn2.steamgriddb.com/hero/3b796bac4dc055a7358cd28ae118eb09.jpg",
-      "https://cdn2.steamgriddb.com/hero/b98ee86215125aa5b01966e7891a4cf7.png",
-      "https://cdn2.steamgriddb.com/hero/e8258e5140317ff36c7f8225a3bf9590.png",
-      "https://cdn2.steamgriddb.com/hero/b1553ff2787f1055807a8058fe1f8d99.png",
-      "https://cdn2.steamgriddb.com/hero/d5e714549e9937f437d4fc2edf35b8fb.jpg",
-      "https://cdn2.steamgriddb.com/hero/c4539e880b908ad22a401caf9046d152.jpg",
-      "https://cdn2.steamgriddb.com/hero/a3e76dbd0758435d572478d9df74f409.png"
-    ],
-    "releaseYear": 2012,
-    "rating": 86,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
     ]
   },
   {
@@ -3844,31 +3844,6 @@
     ]
   },
   {
-    "id": 109462,
-    "name": "Animal Crossing: New Horizons",
-    "posters": [
-      "data/covers/109462.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/3649a6a2557a26ada5a5751518e711f7.png",
-      "https://cdn2.steamgriddb.com/hero/7e2674f6f4343ce9f635b86d124851ce.png",
-      "https://cdn2.steamgriddb.com/hero/10eb6500bd1e4a3704818012a1593cc3.png",
-      "https://cdn2.steamgriddb.com/hero/08780eb9b58091a2d4b81a1af602b617.png",
-      "https://cdn2.steamgriddb.com/hero/f51338d736f95dd42427296047067694.png",
-      "https://cdn2.steamgriddb.com/hero/d4d8d1ac7e00e9105775a6b660dd3cbb.jpg",
-      "https://cdn2.steamgriddb.com/hero/0ff3ff9a2e7015c82f41ce154a0444fd.jpg",
-      "https://cdn2.steamgriddb.com/hero/bd512457089d25ca3e703850618847d9.png"
-    ],
-    "releaseYear": 2020,
-    "rating": 86,
-    "platforms": [
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Simulator"
-    ]
-  },
-  {
     "id": 3035,
     "name": "The Stanley Parable",
     "posters": [
@@ -3894,6 +3869,31 @@
     "genres": [
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 109462,
+    "name": "Animal Crossing: New Horizons",
+    "posters": [
+      "data/covers/109462.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/3649a6a2557a26ada5a5751518e711f7.png",
+      "https://cdn2.steamgriddb.com/hero/7e2674f6f4343ce9f635b86d124851ce.png",
+      "https://cdn2.steamgriddb.com/hero/10eb6500bd1e4a3704818012a1593cc3.png",
+      "https://cdn2.steamgriddb.com/hero/08780eb9b58091a2d4b81a1af602b617.png",
+      "https://cdn2.steamgriddb.com/hero/f51338d736f95dd42427296047067694.png",
+      "https://cdn2.steamgriddb.com/hero/d4d8d1ac7e00e9105775a6b660dd3cbb.jpg",
+      "https://cdn2.steamgriddb.com/hero/0ff3ff9a2e7015c82f41ce154a0444fd.jpg",
+      "https://cdn2.steamgriddb.com/hero/bd512457089d25ca3e703850618847d9.png"
+    ],
+    "releaseYear": 2020,
+    "rating": 86,
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Simulator"
     ]
   },
   {
@@ -4332,14 +4332,14 @@
       "data/covers/52189.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
-      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
+      "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
+      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
+      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
       "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
       "https://cdn2.steamgriddb.com/hero/0e346568bf7aee58d1556688ba2ce9bc.png",
-      "https://cdn2.steamgriddb.com/hero/c947af88a298f0f0bcb953b10b83f587.png",
-      "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png"
+      "https://cdn2.steamgriddb.com/hero/c947af88a298f0f0bcb953b10b83f587.png"
     ],
     "releaseYear": 2026,
     "rating": 96,
@@ -4543,10 +4543,10 @@
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
       "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
       "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png",
       "https://cdn2.steamgriddb.com/hero/72e10af8fb000d855f020d8d5bdec391.png",
-      "https://cdn2.steamgriddb.com/hero/daf3a8509903b9dc5c719d644505bd4e.png",
-      "https://cdn2.steamgriddb.com/hero/23ca2bc6358b97b675c4c10d2cc58761.png"
+      "https://cdn2.steamgriddb.com/hero/daf3a8509903b9dc5c719d644505bd4e.png"
     ],
     "releaseYear": 2026,
     "rating": 92,
@@ -5773,6 +5773,36 @@
     ]
   },
   {
+    "id": 132205,
+    "name": "F1 2020",
+    "posters": [
+      "data/covers/132205.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a9857545e0fa248ba383afdb20b60d16.png",
+      "https://cdn2.steamgriddb.com/hero/a7b344c58979fefcf891b91a8e5abb22.png",
+      "https://cdn2.steamgriddb.com/hero/53fe29850f38fb360cce08cddb8128e0.png",
+      "https://cdn2.steamgriddb.com/hero/52967a3855319c3e7ac5731091dda96e.jpg",
+      "https://cdn2.steamgriddb.com/hero/9e38b231e32ad1066f81da8e83626957.jpg",
+      "https://cdn2.steamgriddb.com/hero/4de16f0e676519dbecb1a611b0e29cea.png",
+      "https://cdn2.steamgriddb.com/hero/e0df2a6236771992a0d39345c4b73f71.png",
+      "https://cdn2.steamgriddb.com/hero/f93de28d9a9839c043f525890cb2f2fa.jpg"
+    ],
+    "releaseYear": 2020,
+    "rating": 88,
+    "platforms": [
+      "Google Stadia",
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
+      "Racing",
+      "Simulator",
+      "Sport"
+    ]
+  },
+  {
     "id": 250621,
     "name": "Neva",
     "posters": [
@@ -5803,36 +5833,6 @@
       "Puzzle",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 132205,
-    "name": "F1 2020",
-    "posters": [
-      "data/covers/132205.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a9857545e0fa248ba383afdb20b60d16.png",
-      "https://cdn2.steamgriddb.com/hero/a7b344c58979fefcf891b91a8e5abb22.png",
-      "https://cdn2.steamgriddb.com/hero/53fe29850f38fb360cce08cddb8128e0.png",
-      "https://cdn2.steamgriddb.com/hero/52967a3855319c3e7ac5731091dda96e.jpg",
-      "https://cdn2.steamgriddb.com/hero/9e38b231e32ad1066f81da8e83626957.jpg",
-      "https://cdn2.steamgriddb.com/hero/4de16f0e676519dbecb1a611b0e29cea.png",
-      "https://cdn2.steamgriddb.com/hero/e0df2a6236771992a0d39345c4b73f71.png",
-      "https://cdn2.steamgriddb.com/hero/f93de28d9a9839c043f525890cb2f2fa.jpg"
-    ],
-    "releaseYear": 2020,
-    "rating": 88,
-    "platforms": [
-      "Google Stadia",
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Racing",
-      "Simulator",
-      "Sport"
     ]
   },
   {
@@ -5975,6 +5975,35 @@
       "Shooter",
       "Tactical",
       "Adventure"
+    ]
+  },
+  {
+    "id": 103287,
+    "name": "Cuphead: The Delicious Last Course",
+    "posters": [
+      "data/covers/103287.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2c1b23bfcffac279f722741d56b3c802.png",
+      "https://cdn2.steamgriddb.com/hero/0c9ddf184c9e86e0b8fc24fa8cf19672.png",
+      "https://cdn2.steamgriddb.com/hero/6098eddc58e31ac2f3e070cb839faa6a.png",
+      "https://cdn2.steamgriddb.com/hero/2addbd4a1393f01bae959e9dbd0569e3.jpg"
+    ],
+    "releaseYear": 2022,
+    "rating": 87,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Mac",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Shooter",
+      "Platform",
+      "Adventure",
+      "Indie",
+      "Arcade"
     ]
   },
   {
@@ -6298,35 +6327,6 @@
       "Simulator",
       "Strategy",
       "Indie"
-    ]
-  },
-  {
-    "id": 103287,
-    "name": "Cuphead: The Delicious Last Course",
-    "posters": [
-      "data/covers/103287.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2c1b23bfcffac279f722741d56b3c802.png",
-      "https://cdn2.steamgriddb.com/hero/0c9ddf184c9e86e0b8fc24fa8cf19672.png",
-      "https://cdn2.steamgriddb.com/hero/6098eddc58e31ac2f3e070cb839faa6a.png",
-      "https://cdn2.steamgriddb.com/hero/2addbd4a1393f01bae959e9dbd0569e3.jpg"
-    ],
-    "releaseYear": 2022,
-    "rating": 87,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Mac",
-      "Xbox One",
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Shooter",
-      "Platform",
-      "Adventure",
-      "Indie",
-      "Arcade"
     ]
   },
   {
@@ -6798,11 +6798,11 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
+      "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
       "https://cdn2.steamgriddb.com/hero/9362f03e6b7def611630ed04a13c1773.png",
       "https://cdn2.steamgriddb.com/hero/30d48090373dda4c05e2a1390c0b8130.png",
       "https://cdn2.steamgriddb.com/hero/a4e71966921dc9ac734b977997c47d3b.png",
       "https://cdn2.steamgriddb.com/hero/4ac0ceb92439717ab2f870200854042f.png",
-      "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
       "https://cdn2.steamgriddb.com/hero/5a639a8fd3c26aacfab9dc9476302518.png",
       "https://cdn2.steamgriddb.com/hero/fdefce0c6aa7fc8695eb7aa910b08189.png"
     ],
@@ -6896,35 +6896,6 @@
     ]
   },
   {
-    "id": 325599,
-    "name": "Stranger Than Heaven",
-    "posters": [
-      "data/covers/325599.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/aa63cb5db66c1e8ef5028857ff1de37a.png",
-      "https://cdn2.steamgriddb.com/hero/07d87a49fed03cc7d85a6f919f781c24.jpg",
-      "https://cdn2.steamgriddb.com/hero/f06d05041bc0e147609eabdb70a68e37.png",
-      "https://cdn2.steamgriddb.com/hero/31c9d89fb29581af24f3ae4934efba58.jpg",
-      "https://cdn2.steamgriddb.com/hero/f1cab1954b1fc4ff1914fc819d30f3c1.jpg",
-      "https://cdn2.steamgriddb.com/hero/cd09fe0d3b309221c157a07513d8eceb.jpg",
-      "https://cdn2.steamgriddb.com/hero/e971c298d7fba28722b4c69b3fad1129.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Fighting",
-      "Puzzle",
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 398225,
     "name": "Metro 2039",
     "posters": [
@@ -6953,20 +6924,32 @@
     ]
   },
   {
-    "id": 25905,
-    "name": "Winds of Revenge",
+    "id": 325599,
+    "name": "Stranger Than Heaven",
     "posters": [
-      "data/covers/25905.jpg"
+      "data/covers/325599.jpg"
     ],
-    "heroes": [],
-    "releaseYear": 2016,
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/aa63cb5db66c1e8ef5028857ff1de37a.png",
+      "https://cdn2.steamgriddb.com/hero/07d87a49fed03cc7d85a6f919f781c24.jpg",
+      "https://cdn2.steamgriddb.com/hero/f06d05041bc0e147609eabdb70a68e37.png",
+      "https://cdn2.steamgriddb.com/hero/31c9d89fb29581af24f3ae4934efba58.jpg",
+      "https://cdn2.steamgriddb.com/hero/f1cab1954b1fc4ff1914fc819d30f3c1.jpg",
+      "https://cdn2.steamgriddb.com/hero/cd09fe0d3b309221c157a07513d8eceb.jpg",
+      "https://cdn2.steamgriddb.com/hero/e971c298d7fba28722b4c69b3fad1129.jpg"
+    ],
+    "releaseYear": 2027,
     "rating": 0,
     "platforms": [
-      "PC (Microsoft Windows)"
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
     ],
     "genres": [
+      "Fighting",
       "Puzzle",
-      "Arcade"
+      "Role-playing (RPG)",
+      "Adventure"
     ]
   },
   {
@@ -6997,6 +6980,23 @@
       "Shooter",
       "Puzzle",
       "Adventure"
+    ]
+  },
+  {
+    "id": 25905,
+    "name": "Winds of Revenge",
+    "posters": [
+      "data/covers/25905.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 2016,
+    "rating": 0,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Puzzle",
+      "Arcade"
     ]
   },
   {
