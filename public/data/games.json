@@ -6632,13 +6632,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/86dad43e62afda155b329772fd5f1318.png",
-      "https://cdn2.steamgriddb.com/hero/8eff5a27256c49b1f1d20dcbd5971edb.jpg",
-      "https://cdn2.steamgriddb.com/hero/7fd4f4a022bc3233ba0ae15659eb103e.png",
       "https://cdn2.steamgriddb.com/hero/fe529b0dcfd34163385df1d07da17788.png",
       "https://cdn2.steamgriddb.com/hero/d859cef3e2649bf4486ba1f638d7b55f.png",
-      "https://cdn2.steamgriddb.com/hero/255b6016cdbc01fc301193713d44d9e1.png",
       "https://cdn2.steamgriddb.com/hero/550af17aa27d5c1eaf235a283e6bdb0b.png",
-      "https://cdn2.steamgriddb.com/hero/c8b001cc7c66b64e7de61ea527df08da.png"
+      "https://cdn2.steamgriddb.com/hero/c8b001cc7c66b64e7de61ea527df08da.png",
+      "https://cdn2.steamgriddb.com/hero/0d39ebb01fe61fc673fd2f1ca37d58d4.png",
+      "https://cdn2.steamgriddb.com/hero/188affb5301192f53995a4c2118d298b.png",
+      "https://cdn2.steamgriddb.com/hero/6eafe6f904e97a6172c9ab308f3d0c27.jpg"
     ],
     "releaseYear": 2028,
     "rating": 0,
@@ -6800,11 +6800,11 @@
       "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
       "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
       "https://cdn2.steamgriddb.com/hero/432e1eca01ce7d5acc3477ba2d2bcbf3.png",
+      "https://cdn2.steamgriddb.com/hero/2af8ca3e8f48c736a62ed64b1d297fee.png",
       "https://cdn2.steamgriddb.com/hero/9362f03e6b7def611630ed04a13c1773.png",
       "https://cdn2.steamgriddb.com/hero/30d48090373dda4c05e2a1390c0b8130.png",
       "https://cdn2.steamgriddb.com/hero/a4e71966921dc9ac734b977997c47d3b.png",
-      "https://cdn2.steamgriddb.com/hero/4ac0ceb92439717ab2f870200854042f.png",
-      "https://cdn2.steamgriddb.com/hero/5a639a8fd3c26aacfab9dc9476302518.png"
+      "https://cdn2.steamgriddb.com/hero/4ac0ceb92439717ab2f870200854042f.png"
     ],
     "releaseYear": 2026,
     "rating": 0,
