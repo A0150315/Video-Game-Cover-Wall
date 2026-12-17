@@ -3844,34 +3844,6 @@
     ]
   },
   {
-    "id": 3035,
-    "name": "The Stanley Parable",
-    "posters": [
-      "data/covers/3035.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/f3bb06607732c34aecec5683f27d2fcd.jpg",
-      "https://cdn2.steamgriddb.com/hero/141aa4fef48df77f954d60a373a3c322.jpg",
-      "https://cdn2.steamgriddb.com/hero/a1a3e1728ecc9bfe4ca64599f0e661df.jpg",
-      "https://cdn2.steamgriddb.com/hero/c027effd536eff7b0336fea943804650.jpg",
-      "https://cdn2.steamgriddb.com/hero/d5fabce49f5adecb609da8982139cf89.png",
-      "https://cdn2.steamgriddb.com/hero/7fb77bdd5b2593ea8e2235e4e5df03fe.png",
-      "https://cdn2.steamgriddb.com/hero/12f2b19fb872d854ceffd60459a20dee.jpg",
-      "https://cdn2.steamgriddb.com/hero/0b8d15b9be67bfc4e5e70f75220a12f3.png"
-    ],
-    "releaseYear": 2013,
-    "rating": 86,
-    "platforms": [
-      "Linux",
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ]
-  },
-  {
     "id": 109462,
     "name": "Animal Crossing: New Horizons",
     "posters": [
@@ -3922,6 +3894,34 @@
     "genres": [
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 3035,
+    "name": "The Stanley Parable",
+    "posters": [
+      "data/covers/3035.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/f3bb06607732c34aecec5683f27d2fcd.jpg",
+      "https://cdn2.steamgriddb.com/hero/141aa4fef48df77f954d60a373a3c322.jpg",
+      "https://cdn2.steamgriddb.com/hero/a1a3e1728ecc9bfe4ca64599f0e661df.jpg",
+      "https://cdn2.steamgriddb.com/hero/c027effd536eff7b0336fea943804650.jpg",
+      "https://cdn2.steamgriddb.com/hero/d5fabce49f5adecb609da8982139cf89.png",
+      "https://cdn2.steamgriddb.com/hero/7fb77bdd5b2593ea8e2235e4e5df03fe.png",
+      "https://cdn2.steamgriddb.com/hero/12f2b19fb872d854ceffd60459a20dee.jpg",
+      "https://cdn2.steamgriddb.com/hero/0b8d15b9be67bfc4e5e70f75220a12f3.png"
+    ],
+    "releaseYear": 2013,
+    "rating": 86,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
     ]
   },
   {
@@ -3994,7 +3994,7 @@
       "https://cdn2.steamgriddb.com/hero/97cc775a12dd85b38c4c63bf11e43fef.png",
       "https://cdn2.steamgriddb.com/hero/89f927c72c9114c5c36b7fdb2d1198a8.jpg",
       "https://cdn2.steamgriddb.com/hero/3de74f78d82c374f9edd8dc7f3b126ed.png",
-      "https://cdn2.steamgriddb.com/hero/f0e6055aa7c6f509c6385327eb615820.jpg"
+      "https://cdn2.steamgriddb.com/hero/f070d86251aaa3f977261bc44bce5341.jpg"
     ],
     "releaseYear": 2016,
     "rating": 86,
@@ -5274,34 +5274,6 @@
     ]
   },
   {
-    "id": 117297,
-    "name": "Aion 2",
-    "posters": [
-      "data/covers/117297.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
-      "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
-      "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
-      "https://cdn2.steamgriddb.com/hero/9f1f420b2de771cc35e6f422d928775b.png",
-      "https://cdn2.steamgriddb.com/hero/967b664a4304098ac3c0c12cb92a5de8.png",
-      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
-      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
-      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png"
-    ],
-    "releaseYear": 2025,
-    "rating": 89,
-    "platforms": [
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 153700,
     "name": "Ghost of Tsushima: Director's Cut",
     "posters": [
@@ -5446,6 +5418,34 @@
     ],
     "genres": [
       "Platform"
+    ]
+  },
+  {
+    "id": 117297,
+    "name": "Aion 2",
+    "posters": [
+      "data/covers/117297.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
+      "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
+      "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
+      "https://cdn2.steamgriddb.com/hero/9f1f420b2de771cc35e6f422d928775b.png",
+      "https://cdn2.steamgriddb.com/hero/967b664a4304098ac3c0c12cb92a5de8.png",
+      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
+      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
+      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png"
+    ],
+    "releaseYear": 2025,
+    "rating": 89,
+    "platforms": [
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
     ]
   },
   {
@@ -6631,14 +6631,8 @@
       "data/covers/194662.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/86dad43e62afda155b329772fd5f1318.png",
-      "https://cdn2.steamgriddb.com/hero/fe529b0dcfd34163385df1d07da17788.png",
-      "https://cdn2.steamgriddb.com/hero/d859cef3e2649bf4486ba1f638d7b55f.png",
-      "https://cdn2.steamgriddb.com/hero/550af17aa27d5c1eaf235a283e6bdb0b.png",
-      "https://cdn2.steamgriddb.com/hero/c8b001cc7c66b64e7de61ea527df08da.png",
-      "https://cdn2.steamgriddb.com/hero/0d39ebb01fe61fc673fd2f1ca37d58d4.png",
-      "https://cdn2.steamgriddb.com/hero/188affb5301192f53995a4c2118d298b.png",
-      "https://cdn2.steamgriddb.com/hero/6eafe6f904e97a6172c9ab308f3d0c27.jpg"
+      "https://cdn2.steamgriddb.com/hero/8eff5a27256c49b1f1d20dcbd5971edb.jpg",
+      "https://cdn2.steamgriddb.com/hero/cce8b6d3802cf80a524e4b2f41dacb73.jpg"
     ],
     "releaseYear": 2028,
     "rating": 0,
@@ -6729,24 +6723,6 @@
     ]
   },
   {
-    "id": 1936,
-    "name": "Beyond Good & Evil 2",
-    "posters": [
-      "data/covers/1936.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Adventure"
-    ]
-  },
-  {
     "id": 279621,
     "name": "Exodus",
     "posters": [
@@ -6762,6 +6738,24 @@
     ],
     "genres": [
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 1936,
+    "name": "Beyond Good & Evil 2",
+    "posters": [
+      "data/covers/1936.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
       "Adventure"
     ]
   },
@@ -6799,12 +6793,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
       "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
+      "https://cdn2.steamgriddb.com/hero/f959ba68dc87755b83e12d204c1cf2dc.png",
       "https://cdn2.steamgriddb.com/hero/432e1eca01ce7d5acc3477ba2d2bcbf3.png",
       "https://cdn2.steamgriddb.com/hero/2af8ca3e8f48c736a62ed64b1d297fee.png",
       "https://cdn2.steamgriddb.com/hero/9362f03e6b7def611630ed04a13c1773.png",
       "https://cdn2.steamgriddb.com/hero/30d48090373dda4c05e2a1390c0b8130.png",
-      "https://cdn2.steamgriddb.com/hero/a4e71966921dc9ac734b977997c47d3b.png",
-      "https://cdn2.steamgriddb.com/hero/4ac0ceb92439717ab2f870200854042f.png"
+      "https://cdn2.steamgriddb.com/hero/a4e71966921dc9ac734b977997c47d3b.png"
     ],
     "releaseYear": 2026,
     "rating": 0,
