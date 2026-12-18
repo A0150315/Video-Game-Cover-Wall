@@ -35,8 +35,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/2dec8d122fa3447e2baa42fbe4fe7918.png",
-      "https://cdn2.steamgriddb.com/hero/818cdcf067c824a4e34f9293de3b15a9.png",
       "https://cdn2.steamgriddb.com/hero/f54b2770a52782948d825faaecd2c438.png",
+      "https://cdn2.steamgriddb.com/hero/818cdcf067c824a4e34f9293de3b15a9.png",
       "https://cdn2.steamgriddb.com/hero/c4107f9ce8356ce74b5c65ac6665c485.jpg",
       "https://cdn2.steamgriddb.com/hero/dd23490768a67ebc2fc92804d875f292.png",
       "https://cdn2.steamgriddb.com/hero/2444fb11f56795030f2a634a56e19042.png",
@@ -1325,7 +1325,7 @@
       "https://cdn2.steamgriddb.com/hero/56cb1764fd28103317c9cbc01f0e2f25.png",
       "https://cdn2.steamgriddb.com/hero/c458bd28e35355b59b992e93869d322f.png",
       "https://cdn2.steamgriddb.com/hero/c6bcb74c53f3b1fbb7cc951f07923003.png",
-      "https://cdn2.steamgriddb.com/hero/a940947825c0a0e51ddcd726cf6353ae.jpg"
+      "https://cdn2.steamgriddb.com/hero/2912d16a5e5e6ae4ba503a17da077b25.jpg"
     ],
     "releaseYear": 2025,
     "rating": 91,
@@ -1922,10 +1922,12 @@
     "releaseYear": 2013,
     "rating": 89,
     "platforms": [
+      "Xbox Series X|S",
       "PlayStation 3",
       "PlayStation 4",
       "Linux",
       "PC (Microsoft Windows)",
+      "PlayStation 5",
       "Mac",
       "Xbox 360",
       "Xbox One"
@@ -2580,8 +2582,8 @@
       "https://cdn2.steamgriddb.com/hero/0415740eaa4d9decbc8da001d3fd805f.png",
       "https://cdn2.steamgriddb.com/hero/af523c5d4c1038a5f074c4320af0ce78.png",
       "https://cdn2.steamgriddb.com/hero/97275a23ca44226c9964043c8462be96.jpg",
-      "https://cdn2.steamgriddb.com/hero/e651fdc0316d0d16c6af304d2023ca3f.jpg",
       "https://cdn2.steamgriddb.com/hero/cf1c92539a270ed7a08f3eaeb5ad722e.png",
+      "https://cdn2.steamgriddb.com/hero/e651fdc0316d0d16c6af304d2023ca3f.jpg",
       "https://cdn2.steamgriddb.com/hero/dfd7468ac613286cdbb40872c8ef3b06.png",
       "https://cdn2.steamgriddb.com/hero/3585d4a47883fd0497ef6fe0b9015aee.png",
       "https://cdn2.steamgriddb.com/hero/570ad34b315e6329f1d12872ecb9a7ea.png"
@@ -4543,10 +4545,10 @@
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
       "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
       "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
       "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png",
-      "https://cdn2.steamgriddb.com/hero/72e10af8fb000d855f020d8d5bdec391.png",
-      "https://cdn2.steamgriddb.com/hero/daf3a8509903b9dc5c719d644505bd4e.png"
+      "https://cdn2.steamgriddb.com/hero/72e10af8fb000d855f020d8d5bdec391.png"
     ],
     "releaseYear": 2026,
     "rating": 92,
@@ -4954,12 +4956,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/0dd95a7728742f77d0bcd4a5988b0daa.jpg",
       "https://cdn2.steamgriddb.com/hero/7754747050d51e40650737204a3c02d5.png",
+      "https://cdn2.steamgriddb.com/hero/e19bd161e67208d50a8dd6f3ba3ea582.jpg",
       "https://cdn2.steamgriddb.com/hero/55b963b039cd73cc8f61b6730f0d5099.png",
       "https://cdn2.steamgriddb.com/hero/225b13b17df5a65427070216ac0a2b10.jpg",
       "https://cdn2.steamgriddb.com/hero/51a1f67432f7cb0f6e885a6b9dcaf1f1.png",
       "https://cdn2.steamgriddb.com/hero/00c00ce7585b86af6b5567f6c62e6a7f.png",
-      "https://cdn2.steamgriddb.com/hero/5a502a2b24f7a2dcf0aeb21804e9668e.png",
-      "https://cdn2.steamgriddb.com/hero/d9970d914c7f3e873ae0c999aed5fcdc.png"
+      "https://cdn2.steamgriddb.com/hero/5a502a2b24f7a2dcf0aeb21804e9668e.png"
     ],
     "releaseYear": 2021,
     "rating": 90,
@@ -5209,6 +5211,37 @@
     "genres": [
       "Role-playing (RPG)",
       "Turn-based strategy (TBS)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 252647,
+    "name": "Persona 3 Reload",
+    "posters": [
+      "data/covers/252647.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/915464a6b655320681a2a2557623a88c.png",
+      "https://cdn2.steamgriddb.com/hero/7587d3514b0acf05f71217ccedc39a0e.png",
+      "https://cdn2.steamgriddb.com/hero/edb932e845b3b816bc39ef91f702042b.png",
+      "https://cdn2.steamgriddb.com/hero/f5376def264bb8f80e75febe0a36b089.png",
+      "https://cdn2.steamgriddb.com/hero/f52cb0325088a89af9c48d4e89dd2ce2.png",
+      "https://cdn2.steamgriddb.com/hero/b1248c25e8dd803710143fa7cb1a80ff.png",
+      "https://cdn2.steamgriddb.com/hero/b87dbad34e20b42e70f2ff693ad9537d.png",
+      "https://cdn2.steamgriddb.com/hero/9bcc497db9a888cacffb2780c613790c.png"
+    ],
+    "releaseYear": 2024,
+    "rating": 89,
+    "platforms": [
+      "Xbox Series X|S",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Xbox One"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -5571,37 +5604,6 @@
       "Turn-based strategy (TBS)",
       "Indie",
       "Card & Board Game"
-    ]
-  },
-  {
-    "id": 252647,
-    "name": "Persona 3 Reload",
-    "posters": [
-      "data/covers/252647.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/915464a6b655320681a2a2557623a88c.png",
-      "https://cdn2.steamgriddb.com/hero/7587d3514b0acf05f71217ccedc39a0e.png",
-      "https://cdn2.steamgriddb.com/hero/edb932e845b3b816bc39ef91f702042b.png",
-      "https://cdn2.steamgriddb.com/hero/f5376def264bb8f80e75febe0a36b089.png",
-      "https://cdn2.steamgriddb.com/hero/f52cb0325088a89af9c48d4e89dd2ce2.png",
-      "https://cdn2.steamgriddb.com/hero/b1248c25e8dd803710143fa7cb1a80ff.png",
-      "https://cdn2.steamgriddb.com/hero/b87dbad34e20b42e70f2ff693ad9537d.png",
-      "https://cdn2.steamgriddb.com/hero/9bcc497db9a888cacffb2780c613790c.png"
-    ],
-    "releaseYear": 2024,
-    "rating": 88,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 4",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Xbox One"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
     ]
   },
   {
@@ -6866,30 +6868,6 @@
     ]
   },
   {
-    "id": 381234,
-    "name": "Tomb Raider: Catalyst",
-    "posters": [
-      "data/covers/381234.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
-      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
-      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
-    ],
-    "releaseYear": 2028,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Platform",
-      "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
     "id": 398225,
     "name": "Metro 2039",
     "posters": [
@@ -6914,6 +6892,30 @@
     ],
     "genres": [
       "Shooter",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 381234,
+    "name": "Tomb Raider: Catalyst",
+    "posters": [
+      "data/covers/381234.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
+      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
+      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
+    ],
+    "releaseYear": 2028,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Platform",
+      "Puzzle",
       "Adventure"
     ]
   },
@@ -7160,22 +7162,6 @@
     ]
   },
   {
-    "id": 330379,
-    "name": "Fellowship",
-    "posters": [
-      "data/covers/330379.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 2025,
-    "rating": 0,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
-    ]
-  },
-  {
     "id": 216315,
     "name": "Marvel 1943: Rise of Hydra",
     "posters": [
@@ -7289,6 +7275,29 @@
       "Puzzle",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 318503,
+    "name": "Lords of the Fallen II",
+    "posters": [
+      "data/covers/318503.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/3add183d639625c4de86d69036d894ee.png",
+      "https://cdn2.steamgriddb.com/hero/fef1f68f6ada6e01d5e2f5633a27f4cb.png"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
     ]
   }
 ]
