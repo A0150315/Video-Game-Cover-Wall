@@ -1080,12 +1080,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/222c44c26a02c54e3a9fd0d895b12df4.png",
       "https://cdn2.steamgriddb.com/hero/e19099504769f3f7eb7e2f8b933db898.png",
-      "https://cdn2.steamgriddb.com/hero/8a1854f491c11482630ebb4135df2d2b.jpg",
       "https://cdn2.steamgriddb.com/hero/2a23698064df1354a4ba703528ef20e9.png",
       "https://cdn2.steamgriddb.com/hero/6f971b8a5752c9a4a44306db39282683.jpg",
+      "https://cdn2.steamgriddb.com/hero/8a1854f491c11482630ebb4135df2d2b.jpg",
       "https://cdn2.steamgriddb.com/hero/4f70c8394c223f9330963fe63f2e789b.png",
-      "https://cdn2.steamgriddb.com/hero/d127197413a482f061a58e301c09f8d7.jpg",
-      "https://cdn2.steamgriddb.com/hero/2565f91315efd36cfd3dc1119fec85ff.jpg"
+      "https://cdn2.steamgriddb.com/hero/b65a8785e558f48efb163c73881bae5f.jpg",
+      "https://cdn2.steamgriddb.com/hero/c5c3227bc73a334c267859304a9b7b0c.jpg"
     ],
     "releaseYear": 2017,
     "rating": 92,
@@ -2999,10 +2999,10 @@
       "https://cdn2.steamgriddb.com/hero/31d08e66ac5b3a4f66a9f76a340169b8.jpg",
       "https://cdn2.steamgriddb.com/hero/6fd9a99a5abed788d9afc9d52d54e91b.jpg",
       "https://cdn2.steamgriddb.com/hero/59cf35ec5effe5787749804bd77dfb45.png",
-      "https://cdn2.steamgriddb.com/hero/719c42e8fb7d391f1f8481ccba539727.png",
       "https://cdn2.steamgriddb.com/hero/239a08b036996af21be91c28f8b985cb.png",
-      "https://cdn2.steamgriddb.com/hero/5fbfd8e90448df4c7adfd6f16bca0b51.png",
-      "https://cdn2.steamgriddb.com/hero/77db8276d9c9286f4c406beb516cb15f.png"
+      "https://cdn2.steamgriddb.com/hero/719c42e8fb7d391f1f8481ccba539727.png",
+      "https://cdn2.steamgriddb.com/hero/a4713247c553519f3d5df34d190cd021.jpg",
+      "https://cdn2.steamgriddb.com/hero/5fbfd8e90448df4c7adfd6f16bca0b51.png"
     ],
     "releaseYear": 2017,
     "rating": 88,
@@ -4545,10 +4545,10 @@
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
       "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
       "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
       "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
-      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png",
-      "https://cdn2.steamgriddb.com/hero/72e10af8fb000d855f020d8d5bdec391.png"
+      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png"
     ],
     "releaseYear": 2026,
     "rating": 92,
@@ -4791,6 +4791,32 @@
       "Puzzle",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 317627,
+    "name": "Ghost of Yotei",
+    "posters": [
+      "data/covers/317627.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2970aa3d325be49e7b01c34fe9b22f81.png",
+      "https://cdn2.steamgriddb.com/hero/377580ab7301d99e3ce5cab6e55190ba.png",
+      "https://cdn2.steamgriddb.com/hero/03a7c983dc2f6588d35a5db0fc93dcdd.png",
+      "https://cdn2.steamgriddb.com/hero/2edad989553573af7807ad0803d6f712.png",
+      "https://cdn2.steamgriddb.com/hero/1572e6df6cc099653c6abcfcd65ba478.png",
+      "https://cdn2.steamgriddb.com/hero/e1a3a6f38219e9a9689dc1d029efa285.png",
+      "https://cdn2.steamgriddb.com/hero/ef484451acd5c10ff84797b4a5e5cb27.png",
+      "https://cdn2.steamgriddb.com/hero/fd1f8b44640c1dfa191c74b7836be8ee.png"
+    ],
+    "releaseYear": 2025,
+    "rating": 90,
+    "platforms": [
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
     ]
   },
   {
@@ -5864,32 +5890,6 @@
     ]
   },
   {
-    "id": 317627,
-    "name": "Ghost of Yotei",
-    "posters": [
-      "data/covers/317627.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2970aa3d325be49e7b01c34fe9b22f81.png",
-      "https://cdn2.steamgriddb.com/hero/377580ab7301d99e3ce5cab6e55190ba.png",
-      "https://cdn2.steamgriddb.com/hero/03a7c983dc2f6588d35a5db0fc93dcdd.png",
-      "https://cdn2.steamgriddb.com/hero/2edad989553573af7807ad0803d6f712.png",
-      "https://cdn2.steamgriddb.com/hero/1572e6df6cc099653c6abcfcd65ba478.png",
-      "https://cdn2.steamgriddb.com/hero/e1a3a6f38219e9a9689dc1d029efa285.png",
-      "https://cdn2.steamgriddb.com/hero/ef484451acd5c10ff84797b4a5e5cb27.png",
-      "https://cdn2.steamgriddb.com/hero/fd1f8b44640c1dfa191c74b7836be8ee.png"
-    ],
-    "releaseYear": 2025,
-    "rating": 88,
-    "platforms": [
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 166722,
     "name": "The Case of the Golden Idol",
     "posters": [
@@ -6308,9 +6308,9 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/ffc905126015cdc6758873970fb59828.jpg",
       "https://cdn2.steamgriddb.com/hero/804470ff5ab9f90642183405e20d9c59.png",
+      "https://cdn2.steamgriddb.com/hero/6531a4eee52c8f400a4827a748555cd3.jpg",
       "https://cdn2.steamgriddb.com/hero/8d386d9b05554015449fb345d3d05206.png",
       "https://cdn2.steamgriddb.com/hero/1787613399fde2b4ba215041e01574d0.png",
-      "https://cdn2.steamgriddb.com/hero/6531a4eee52c8f400a4827a748555cd3.jpg",
       "https://cdn2.steamgriddb.com/hero/85ab47123d2138529434bd993f13f3af.jpg",
       "https://cdn2.steamgriddb.com/hero/f558adc9bd6be4efdff8a2010283df68.jpg",
       "https://cdn2.steamgriddb.com/hero/a526cf98a75561b0ac2cb66001e64468.jpg"
@@ -6896,30 +6896,6 @@
     ]
   },
   {
-    "id": 381234,
-    "name": "Tomb Raider: Catalyst",
-    "posters": [
-      "data/covers/381234.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
-      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
-      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
-    ],
-    "releaseYear": 2028,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Platform",
-      "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
     "id": 325599,
     "name": "Stranger Than Heaven",
     "posters": [
@@ -6945,6 +6921,30 @@
       "Fighting",
       "Puzzle",
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 381234,
+    "name": "Tomb Raider: Catalyst",
+    "posters": [
+      "data/covers/381234.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/1318e9f2f201b64c51692ee8c03afda2.jpg",
+      "https://cdn2.steamgriddb.com/hero/da0a717aae40dd08c29ffae111e6ce54.jpg",
+      "https://cdn2.steamgriddb.com/hero/fd89c8d2a3f6525b79aa4996fdab4ba2.png"
+    ],
+    "releaseYear": 2028,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Platform",
+      "Puzzle",
       "Adventure"
     ]
   },
@@ -7015,6 +7015,28 @@
     ]
   },
   {
+    "id": 347869,
+    "name": "The Expanse: Osiris Reborn",
+    "posters": [
+      "data/covers/347869.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/2f2eb9099a6cfbba208113179bce672e.jpg"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
     "id": 331212,
     "name": "Tides of Annihilation",
     "posters": [
@@ -7036,28 +7058,6 @@
     "genres": [
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 347869,
-    "name": "The Expanse: Osiris Reborn",
-    "posters": [
-      "data/covers/347869.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/2f2eb9099a6cfbba208113179bce672e.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Role-playing (RPG)",
       "Adventure"
     ]
   },
