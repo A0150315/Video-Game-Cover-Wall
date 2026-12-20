@@ -127,11 +127,11 @@
       "data/covers/6036.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/3016a447172f3045b65f5fc83e04b554.png",
       "https://cdn2.steamgriddb.com/hero/f8ff98b632333d342e5ff8ddcd6f73f1.jpg",
+      "https://cdn2.steamgriddb.com/hero/c9ec554b083f95d66a79e730589dcad2.jpg",
+      "https://cdn2.steamgriddb.com/hero/3016a447172f3045b65f5fc83e04b554.png",
       "https://cdn2.steamgriddb.com/hero/d6a1499555c182d0fa8919c666fa4710.png",
       "https://cdn2.steamgriddb.com/hero/714a39cd3293e3458c37bdddefa7a1f2.jpg",
-      "https://cdn2.steamgriddb.com/hero/c9ec554b083f95d66a79e730589dcad2.jpg",
       "https://cdn2.steamgriddb.com/hero/ea124309f3fcddae024f16bb79a91103.png"
     ],
     "releaseYear": 2014,
@@ -778,6 +778,35 @@
     ]
   },
   {
+    "id": 9643,
+    "name": "Return of the Obra Dinn",
+    "posters": [
+      "data/covers/9643.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/30aaa42805c04522a16e12d7e5b87437.png",
+      "https://cdn2.steamgriddb.com/hero/64932b5ac0489696a19c899d53a20c3a.png",
+      "https://cdn2.steamgriddb.com/hero/ac3e2c4e1d4bd07fb973a2ea4d250160.png",
+      "https://cdn2.steamgriddb.com/hero/2c618774f88d9b2a617f9683b6a6ee5c.jpg",
+      "https://cdn2.steamgriddb.com/hero/66250ae9f7a74c628ebdc09bcfc25d96.jpg",
+      "https://cdn2.steamgriddb.com/hero/b25a79d775f5adb4b15703cde4bb5f84.png"
+    ],
+    "releaseYear": 2018,
+    "rating": 92,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Mac",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  {
     "id": 1009,
     "name": "The Last of Us",
     "posters": [
@@ -831,35 +860,6 @@
       "Platform",
       "Role-playing (RPG)",
       "Adventure"
-    ]
-  },
-  {
-    "id": 9643,
-    "name": "Return of the Obra Dinn",
-    "posters": [
-      "data/covers/9643.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/30aaa42805c04522a16e12d7e5b87437.png",
-      "https://cdn2.steamgriddb.com/hero/64932b5ac0489696a19c899d53a20c3a.png",
-      "https://cdn2.steamgriddb.com/hero/ac3e2c4e1d4bd07fb973a2ea4d250160.png",
-      "https://cdn2.steamgriddb.com/hero/2c618774f88d9b2a617f9683b6a6ee5c.jpg",
-      "https://cdn2.steamgriddb.com/hero/66250ae9f7a74c628ebdc09bcfc25d96.jpg",
-      "https://cdn2.steamgriddb.com/hero/b25a79d775f5adb4b15703cde4bb5f84.png"
-    ],
-    "releaseYear": 2018,
-    "rating": 92,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Mac",
-      "Xbox One",
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Puzzle",
-      "Adventure",
-      "Indie"
     ]
   },
   {
@@ -1877,6 +1877,36 @@
     ]
   },
   {
+    "id": 305152,
+    "name": "Clair Obscur: Expedition 33",
+    "posters": [
+      "data/covers/305152.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/905372ea814051dfb31429fe44e18cab.png",
+      "https://cdn2.steamgriddb.com/hero/42aae50b505bb0adbedb1f8f8bbd6378.jpg",
+      "https://cdn2.steamgriddb.com/hero/d2d195657240f493374e95e2b75cc8cf.png",
+      "https://cdn2.steamgriddb.com/hero/3bfe11904d16672c7c87e30d58894339.png",
+      "https://cdn2.steamgriddb.com/hero/90deff4b32c134f32e3f0d7e8a2aad92.png",
+      "https://cdn2.steamgriddb.com/hero/143f8d687ce439ff0e5dce08c4c92c89.png",
+      "https://cdn2.steamgriddb.com/hero/99ff24f584f13674c97e24730ec9674a.png",
+      "https://cdn2.steamgriddb.com/hero/351264651d762713a247d997f6eae551.png"
+    ],
+    "releaseYear": 2025,
+    "rating": 90,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Turn-based strategy (TBS)",
+      "Adventure",
+      "Indie"
+    ]
+  },
+  {
     "id": 376,
     "name": "Metal Gear Solid 2: Sons of Liberty",
     "posters": [
@@ -1962,36 +1992,6 @@
     ],
     "genres": [
       "Role-playing (RPG)"
-    ]
-  },
-  {
-    "id": 305152,
-    "name": "Clair Obscur: Expedition 33",
-    "posters": [
-      "data/covers/305152.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/905372ea814051dfb31429fe44e18cab.png",
-      "https://cdn2.steamgriddb.com/hero/42aae50b505bb0adbedb1f8f8bbd6378.jpg",
-      "https://cdn2.steamgriddb.com/hero/d2d195657240f493374e95e2b75cc8cf.png",
-      "https://cdn2.steamgriddb.com/hero/3bfe11904d16672c7c87e30d58894339.png",
-      "https://cdn2.steamgriddb.com/hero/90deff4b32c134f32e3f0d7e8a2aad92.png",
-      "https://cdn2.steamgriddb.com/hero/143f8d687ce439ff0e5dce08c4c92c89.png",
-      "https://cdn2.steamgriddb.com/hero/99ff24f584f13674c97e24730ec9674a.png",
-      "https://cdn2.steamgriddb.com/hero/351264651d762713a247d997f6eae551.png"
-    ],
-    "releaseYear": 2025,
-    "rating": 89,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Turn-based strategy (TBS)",
-      "Adventure",
-      "Indie"
     ]
   },
   {
@@ -3964,8 +3964,8 @@
       "https://cdn2.steamgriddb.com/hero/a3f7d862c33229dcc60fa496ce61fbdf.jpg",
       "https://cdn2.steamgriddb.com/hero/6fa9efe2c2b098248ebf3af98a77c804.png",
       "https://cdn2.steamgriddb.com/hero/b6d767d2f8ed5d21a44b0e5886680cb9.png",
-      "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
       "https://cdn2.steamgriddb.com/hero/e6f12c7fb3719fe303849c00ad9a6367.jpg",
+      "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
       "https://cdn2.steamgriddb.com/hero/95f2351eb791917e3e1cee823cf25969.png",
       "https://cdn2.steamgriddb.com/hero/947bfc4139626776fbf85b85583077d2.jpg"
     ],
@@ -4293,7 +4293,7 @@
       "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png"
     ],
     "releaseYear": 2026,
-    "rating": 99,
+    "rating": 98,
     "platforms": [
       "Nintendo Switch 2"
     ],
@@ -5011,14 +5011,14 @@
       "data/covers/277143.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/42ecf12411b5b8e910c45048f5aba5fe.jpg",
       "https://cdn2.steamgriddb.com/hero/16027c9f54c2ac3e7fa0da84dbdabbac.jpg",
       "https://cdn2.steamgriddb.com/hero/0e626a593c9b57f601f18adcbc70cf69.jpg",
       "https://cdn2.steamgriddb.com/hero/adfe876ae8618aa5df77dd6946ba37c6.jpg",
+      "https://cdn2.steamgriddb.com/hero/42ecf12411b5b8e910c45048f5aba5fe.jpg",
       "https://cdn2.steamgriddb.com/hero/a6efdcdac561cf7cac3eb26913604236.jpg",
+      "https://cdn2.steamgriddb.com/hero/06e09c5acbe7005cd445dd52535bf4ac.png",
       "https://cdn2.steamgriddb.com/hero/024837d0351c168899a8474e4a899114.jpg",
-      "https://cdn2.steamgriddb.com/hero/3248de86531b86b0c34ca89a7c461b7f.jpg",
-      "https://cdn2.steamgriddb.com/hero/13fab8f603b4f039cdb17126612252ea.jpg"
+      "https://cdn2.steamgriddb.com/hero/3248de86531b86b0c34ca89a7c461b7f.jpg"
     ],
     "releaseYear": 2024,
     "rating": 90,
@@ -6368,32 +6368,6 @@
     ]
   },
   {
-    "id": 152288,
-    "name": "Immortality",
-    "posters": [
-      "data/covers/152288.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
-      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
-    ],
-    "releaseYear": 2022,
-    "rating": 87,
-    "platforms": [
-      "Xbox Series X|S",
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "genres": [
-      "Point-and-click",
-      "Simulator",
-      "Indie"
-    ]
-  },
-  {
     "id": 225582,
     "name": "Control Resonant",
     "posters": [
@@ -6421,6 +6395,32 @@
       "Role-playing (RPG)",
       "Hack and slash/Beat 'em up",
       "Adventure"
+    ]
+  },
+  {
+    "id": 152288,
+    "name": "Immortality",
+    "posters": [
+      "data/covers/152288.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a5362e8ba96b8ff0e70419048cc03bcb.png",
+      "https://cdn2.steamgriddb.com/hero/a9dd0997b8d8d9a47c9a42aecb811e57.jpg"
+    ],
+    "releaseYear": 2022,
+    "rating": 87,
+    "platforms": [
+      "Xbox Series X|S",
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "genres": [
+      "Point-and-click",
+      "Simulator",
+      "Indie"
     ]
   },
   {
@@ -6794,8 +6794,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
-      "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
       "https://cdn2.steamgriddb.com/hero/f959ba68dc87755b83e12d204c1cf2dc.png",
+      "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
       "https://cdn2.steamgriddb.com/hero/432e1eca01ce7d5acc3477ba2d2bcbf3.png",
       "https://cdn2.steamgriddb.com/hero/2af8ca3e8f48c736a62ed64b1d297fee.png",
       "https://cdn2.steamgriddb.com/hero/9362f03e6b7def611630ed04a13c1773.png",
