@@ -988,11 +988,11 @@
       "https://cdn2.steamgriddb.com/hero/f3d0c38aba71c170a70fc61c71db4e6f.png",
       "https://cdn2.steamgriddb.com/hero/1595af6435015c77a7149e92a551338e.png",
       "https://cdn2.steamgriddb.com/hero/dbb795db64c6ab685cc819262a4c36fc.png",
+      "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png",
       "https://cdn2.steamgriddb.com/hero/6e92962008491b24a803ff3b7d61734b.png",
       "https://cdn2.steamgriddb.com/hero/c39082397ba4e81d4c9525ee3c56ffc7.png",
       "https://cdn2.steamgriddb.com/hero/299024cfe2cd92197e0ab02d2421285c.png",
-      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png",
-      "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png"
+      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png"
     ],
     "releaseYear": 1998,
     "rating": 92,
@@ -1946,8 +1946,8 @@
       "https://cdn2.steamgriddb.com/hero/51a93b1b7421fc7ca001d7793eadb53b.png",
       "https://cdn2.steamgriddb.com/hero/ae714b2895215ee6c844a04374bde7fb.jpg",
       "https://cdn2.steamgriddb.com/hero/233ff9b78f1fe49605dccf78bd9f42d6.png",
-      "https://cdn2.steamgriddb.com/hero/022deef5f842e7b026e57398f3964a7d.png",
-      "https://cdn2.steamgriddb.com/hero/8cc2a93f269a11b7893ea6af0c1bb813.png"
+      "https://cdn2.steamgriddb.com/hero/8cc2a93f269a11b7893ea6af0c1bb813.png",
+      "https://cdn2.steamgriddb.com/hero/022deef5f842e7b026e57398f3964a7d.png"
     ],
     "releaseYear": 2013,
     "rating": 89,
@@ -2526,8 +2526,8 @@
       "data/covers/26764.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/14a8a3cb9047493efaaafb7c6d7770f0.png",
       "https://cdn2.steamgriddb.com/hero/17d318553212d07475b484909ba74aaa.png",
+      "https://cdn2.steamgriddb.com/hero/14a8a3cb9047493efaaafb7c6d7770f0.png",
       "https://cdn2.steamgriddb.com/hero/3383ecc5c97cc5ce4a9c95f7b55d1530.png",
       "https://cdn2.steamgriddb.com/hero/cdf46b717a85b9a78ef149178f943fd8.png",
       "https://cdn2.steamgriddb.com/hero/85e1b8bbda1bd1ec3465c9728f7d7d2e.png",
@@ -4286,11 +4286,11 @@
       "https://cdn2.steamgriddb.com/hero/f3d0c38aba71c170a70fc61c71db4e6f.png",
       "https://cdn2.steamgriddb.com/hero/1595af6435015c77a7149e92a551338e.png",
       "https://cdn2.steamgriddb.com/hero/dbb795db64c6ab685cc819262a4c36fc.png",
+      "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png",
       "https://cdn2.steamgriddb.com/hero/6e92962008491b24a803ff3b7d61734b.png",
       "https://cdn2.steamgriddb.com/hero/c39082397ba4e81d4c9525ee3c56ffc7.png",
       "https://cdn2.steamgriddb.com/hero/299024cfe2cd92197e0ab02d2421285c.png",
-      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png",
-      "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png"
+      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png"
     ],
     "releaseYear": 2026,
     "rating": 98,
@@ -4336,12 +4336,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png",
       "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
       "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
       "https://cdn2.steamgriddb.com/hero/0e346568bf7aee58d1556688ba2ce9bc.png",
       "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
-      "https://cdn2.steamgriddb.com/hero/c947af88a298f0f0bcb953b10b83f587.png"
+      "https://cdn2.steamgriddb.com/hero/c947af88a298f0f0bcb953b10b83f587.png",
+      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png"
     ],
     "releaseYear": 2026,
     "rating": 96,
@@ -4531,36 +4531,6 @@
     "genres": [
       "Shooter",
       "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 125642,
-    "name": "Path of Exile 2",
-    "posters": [
-      "data/covers/125642.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
-      "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
-      "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
-      "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
-      "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
-      "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
-      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
-      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png"
-    ],
-    "releaseYear": 2026,
-    "rating": 92,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
       "Adventure"
     ]
   },
@@ -4826,8 +4796,8 @@
       "data/covers/233571.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/de646eafb46fad3dd363e893401c2db9.png",
       "https://cdn2.steamgriddb.com/hero/3bb0577e59c2399860bdb9e5b3f6b496.png",
+      "https://cdn2.steamgriddb.com/hero/de646eafb46fad3dd363e893401c2db9.png",
       "https://cdn2.steamgriddb.com/hero/37edd41a9636ddca530d5b51baaaf8b0.jpg",
       "https://cdn2.steamgriddb.com/hero/e583e5b0310acef67b1e3a76982b78dc.png",
       "https://cdn2.steamgriddb.com/hero/539e25fe4a575fa7c365d3ffe748b59a.png",
@@ -5451,6 +5421,36 @@
       "Puzzle",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 125642,
+    "name": "Path of Exile 2",
+    "posters": [
+      "data/covers/125642.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
+      "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
+      "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
+      "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
+      "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
+      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
+      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png"
+    ],
+    "releaseYear": 2026,
+    "rating": 89,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
     ]
   },
   {
@@ -6378,10 +6378,10 @@
       "https://cdn2.steamgriddb.com/hero/667d22dfde43bafb3f8fada578c96c25.png",
       "https://cdn2.steamgriddb.com/hero/bd40e4bd7c3fd394cfe926660335b391.png",
       "https://cdn2.steamgriddb.com/hero/96681ebcc11afbcc7613b688e37af4b8.png",
-      "https://cdn2.steamgriddb.com/hero/c9e171b812992625c75344234c09e92a.png",
       "https://cdn2.steamgriddb.com/hero/7a934761e561e88a0ddb7c2611d55ba6.png",
-      "https://cdn2.steamgriddb.com/hero/abb7e54b51ba50dc6954a512d1a132fa.jpg",
-      "https://cdn2.steamgriddb.com/hero/6a480dde4a529565d473063cc43cb551.png"
+      "https://cdn2.steamgriddb.com/hero/c9e171b812992625c75344234c09e92a.png",
+      "https://cdn2.steamgriddb.com/hero/9384fe92aef7ea0128be2c916ed07cea.jpg",
+      "https://cdn2.steamgriddb.com/hero/abb7e54b51ba50dc6954a512d1a132fa.jpg"
     ],
     "releaseYear": 2026,
     "rating": 87,
@@ -7278,16 +7278,18 @@
     ]
   },
   {
-    "id": 318503,
-    "name": "Lords of the Fallen II",
+    "id": 168665,
+    "name": "Star Wars: Knights of the Old Republic - Remake",
     "posters": [
-      "data/covers/318503.jpg"
+      "data/covers/168665.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/3add183d639625c4de86d69036d894ee.png",
-      "https://cdn2.steamgriddb.com/hero/fef1f68f6ada6e01d5e2f5633a27f4cb.png"
+      "https://cdn2.steamgriddb.com/hero/a66efcc3540bd0e771e7c0b8de798d4b.png",
+      "https://cdn2.steamgriddb.com/hero/0e915601468376b32aa3ed94c20d949f.png",
+      "https://cdn2.steamgriddb.com/hero/003c52cf1a4890843fc8c85c6c64846d.png",
+      "https://cdn2.steamgriddb.com/hero/b8feed246945057fc799573b899a9f45.jpg"
     ],
-    "releaseYear": 2027,
+    "releaseYear": 0,
     "rating": 0,
     "platforms": [
       "Xbox Series X|S",
