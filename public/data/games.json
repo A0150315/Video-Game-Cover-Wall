@@ -500,12 +500,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/007202387c4274c570d9cb72943fc873.png",
       "https://cdn2.steamgriddb.com/hero/2a9107054df6d34d8fcfafa19f74dd9d.jpg",
+      "https://cdn2.steamgriddb.com/hero/cbd37fc75cd08ceff5c904ec09374997.png",
       "https://cdn2.steamgriddb.com/hero/8fb134f258b1f7865a6ab2d935a897c9.png",
       "https://cdn2.steamgriddb.com/hero/43a1b6e30d834c57456f0f6f727026b8.png",
       "https://cdn2.steamgriddb.com/hero/132869b213f5a988d51c4b74efc46fd5.png",
       "https://cdn2.steamgriddb.com/hero/225cd8f83abe18a58caec371b03dae8d.png",
-      "https://cdn2.steamgriddb.com/hero/0d31940f0774a13369f1cae430e85aba.png",
-      "https://cdn2.steamgriddb.com/hero/109a0ca3bc27f3e96597370d5c8cf03d.png"
+      "https://cdn2.steamgriddb.com/hero/0d31940f0774a13369f1cae430e85aba.png"
     ],
     "releaseYear": 2002,
     "rating": 93,
@@ -1667,9 +1667,9 @@
       "https://cdn2.steamgriddb.com/hero/335539659442f5bc793956f825e7d0e4.jpg",
       "https://cdn2.steamgriddb.com/hero/17fafe5f6ce2f1904eb09d2e80a4cbf6.png",
       "https://cdn2.steamgriddb.com/hero/48844d599ebe54c8802b137e7fd804c3.png",
+      "https://cdn2.steamgriddb.com/hero/a82f0f2a60495609a5ee457f8978ef07.jpg",
       "https://cdn2.steamgriddb.com/hero/2387337ba1e0b0249ba90f55b2ba2521.jpg",
-      "https://cdn2.steamgriddb.com/hero/f0c71c1df02b6a3ff844aad4a3710df9.png",
-      "https://cdn2.steamgriddb.com/hero/a82f0f2a60495609a5ee457f8978ef07.jpg"
+      "https://cdn2.steamgriddb.com/hero/f0c71c1df02b6a3ff844aad4a3710df9.png"
     ],
     "releaseYear": 2019,
     "rating": 90,
@@ -1702,7 +1702,7 @@
       "https://cdn2.steamgriddb.com/hero/94c8e4495d11846b18dd44998eed4968.png",
       "https://cdn2.steamgriddb.com/hero/2750dc2828e8f769ede73fd216f19b62.png",
       "https://cdn2.steamgriddb.com/hero/93aaa29263d4040a9099001cc887d333.png",
-      "https://cdn2.steamgriddb.com/hero/1134ac57b5b1d38b7d70c1b6feaa28cf.png"
+      "https://cdn2.steamgriddb.com/hero/65f5a24d2b690cf3819e992cc20173e6.png"
     ],
     "releaseYear": 2019,
     "rating": 90,
@@ -2703,10 +2703,10 @@
       "data/covers/19565.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/a7a450dcea5ea8c5782e00d67838c441.png",
       "https://cdn2.steamgriddb.com/hero/729b05a43b36330ad8c0d7d5216247c0.png",
       "https://cdn2.steamgriddb.com/hero/e72d760a8952d3ae95a15f40cf8f56d3.jpg",
       "https://cdn2.steamgriddb.com/hero/cc0e1713aa0e2bcba6f5edf1436b81ef.png",
-      "https://cdn2.steamgriddb.com/hero/a7a450dcea5ea8c5782e00d67838c441.png",
       "https://cdn2.steamgriddb.com/hero/9dd89c0343aeef155fbe39b0b956d64f.jpg",
       "https://cdn2.steamgriddb.com/hero/6072cd1424d62d9c33c6a7a82cacd40e.png",
       "https://cdn2.steamgriddb.com/hero/fd512441a1a791770a6fa573d688bff5.png",
@@ -3324,29 +3324,6 @@
     ]
   },
   {
-    "id": 620,
-    "name": "Burnout Paradise",
-    "posters": [
-      "data/covers/620.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1068c6e4c8051cfd4e9ea8072e3189e2.jpg",
-      "https://cdn2.steamgriddb.com/hero/487d2595b01818e7e50ab02cae458182.png",
-      "https://cdn2.steamgriddb.com/hero/d82e8c597f33f54ae2396e3effc34fbd.jpg",
-      "https://cdn2.steamgriddb.com/hero/bd5e1e0597ef620657bdd9f8b6f397a9.jpg"
-    ],
-    "releaseYear": 2008,
-    "rating": 87,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Racing"
-    ]
-  },
-  {
     "id": 11737,
     "name": "Outer Wilds",
     "posters": [
@@ -3377,6 +3354,29 @@
       "Simulator",
       "Adventure",
       "Indie"
+    ]
+  },
+  {
+    "id": 620,
+    "name": "Burnout Paradise",
+    "posters": [
+      "data/covers/620.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/1068c6e4c8051cfd4e9ea8072e3189e2.jpg",
+      "https://cdn2.steamgriddb.com/hero/487d2595b01818e7e50ab02cae458182.png",
+      "https://cdn2.steamgriddb.com/hero/d82e8c597f33f54ae2396e3effc34fbd.jpg",
+      "https://cdn2.steamgriddb.com/hero/bd5e1e0597ef620657bdd9f8b6f397a9.jpg"
+    ],
+    "releaseYear": 2008,
+    "rating": 87,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Racing"
     ]
   },
   {
@@ -4952,12 +4952,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/0dd95a7728742f77d0bcd4a5988b0daa.jpg",
       "https://cdn2.steamgriddb.com/hero/7754747050d51e40650737204a3c02d5.png",
+      "https://cdn2.steamgriddb.com/hero/d9970d914c7f3e873ae0c999aed5fcdc.png",
       "https://cdn2.steamgriddb.com/hero/e19bd161e67208d50a8dd6f3ba3ea582.jpg",
       "https://cdn2.steamgriddb.com/hero/55b963b039cd73cc8f61b6730f0d5099.png",
       "https://cdn2.steamgriddb.com/hero/225b13b17df5a65427070216ac0a2b10.jpg",
       "https://cdn2.steamgriddb.com/hero/51a1f67432f7cb0f6e885a6b9dcaf1f1.png",
-      "https://cdn2.steamgriddb.com/hero/00c00ce7585b86af6b5567f6c62e6a7f.png",
-      "https://cdn2.steamgriddb.com/hero/5a502a2b24f7a2dcf0aeb21804e9668e.png"
+      "https://cdn2.steamgriddb.com/hero/00c00ce7585b86af6b5567f6c62e6a7f.png"
     ],
     "releaseYear": 2021,
     "rating": 90,
