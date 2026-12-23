@@ -985,14 +985,14 @@
       "data/covers/1029.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/f3d0c38aba71c170a70fc61c71db4e6f.png",
       "https://cdn2.steamgriddb.com/hero/1595af6435015c77a7149e92a551338e.png",
       "https://cdn2.steamgriddb.com/hero/dbb795db64c6ab685cc819262a4c36fc.png",
       "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png",
       "https://cdn2.steamgriddb.com/hero/6e92962008491b24a803ff3b7d61734b.png",
       "https://cdn2.steamgriddb.com/hero/c39082397ba4e81d4c9525ee3c56ffc7.png",
       "https://cdn2.steamgriddb.com/hero/299024cfe2cd92197e0ab02d2421285c.png",
-      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png"
+      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png",
+      "https://cdn2.steamgriddb.com/hero/4da04049a062f5adfe81b67dd755cecc.png"
     ],
     "releaseYear": 1998,
     "rating": 92,
@@ -3182,7 +3182,7 @@
   },
   {
     "id": 11208,
-    "name": "NieR:Automata",
+    "name": "Nier: Automata",
     "posters": [
       "data/covers/11208.jpg"
     ],
@@ -4283,14 +4283,14 @@
       "data/covers/405460.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/f3d0c38aba71c170a70fc61c71db4e6f.png",
       "https://cdn2.steamgriddb.com/hero/1595af6435015c77a7149e92a551338e.png",
       "https://cdn2.steamgriddb.com/hero/dbb795db64c6ab685cc819262a4c36fc.png",
       "https://cdn2.steamgriddb.com/hero/6597e35504c82e2f89f20837fb631376.png",
       "https://cdn2.steamgriddb.com/hero/6e92962008491b24a803ff3b7d61734b.png",
       "https://cdn2.steamgriddb.com/hero/c39082397ba4e81d4c9525ee3c56ffc7.png",
       "https://cdn2.steamgriddb.com/hero/299024cfe2cd92197e0ab02d2421285c.png",
-      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png"
+      "https://cdn2.steamgriddb.com/hero/f4655a2b707853f1b118e0dadc52f9ba.png",
+      "https://cdn2.steamgriddb.com/hero/4da04049a062f5adfe81b67dd755cecc.png"
     ],
     "releaseYear": 2026,
     "rating": 98,
@@ -4337,11 +4337,11 @@
       "https://cdn2.steamgriddb.com/hero/2d5fb1ecd865bff5dd1b6afd6da8d2a4.png",
       "https://cdn2.steamgriddb.com/hero/f8f3e2e64f15fb85c3e630d6c6553e9e.jpg",
       "https://cdn2.steamgriddb.com/hero/14e9516686e544244653c40c95ebac82.png",
-      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
       "https://cdn2.steamgriddb.com/hero/0e346568bf7aee58d1556688ba2ce9bc.png",
-      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
       "https://cdn2.steamgriddb.com/hero/c947af88a298f0f0bcb953b10b83f587.png",
-      "https://cdn2.steamgriddb.com/hero/b80be7960918982fceea91afaf4d5e27.png"
+      "https://cdn2.steamgriddb.com/hero/46a428fa75c714ab98a8e9348c85179a.png",
+      "https://cdn2.steamgriddb.com/hero/648ccfeeecdd575d6c605a8acc6249c7.png",
+      "https://cdn2.steamgriddb.com/hero/838c3442d88f204d75d335378e18c5ec.png"
     ],
     "releaseYear": 2026,
     "rating": 96,
@@ -5434,10 +5434,10 @@
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
       "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/981020b1e5c06e2a5b64240682df92ec.png",
       "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
       "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
-      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
-      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png"
+      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg"
     ],
     "releaseYear": 2026,
     "rating": 89,
@@ -6339,9 +6339,9 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/58deef2e771fccf51741836cedecf5e8.png",
+      "https://cdn2.steamgriddb.com/hero/53a4f226172df01c30f90975ee5eea7b.jpg",
       "https://cdn2.steamgriddb.com/hero/f088f3bceb9b9a61ed624105f9fa9af8.png",
       "https://cdn2.steamgriddb.com/hero/0c143ec6bc106159fc0acc52039c237e.jpg",
-      "https://cdn2.steamgriddb.com/hero/53a4f226172df01c30f90975ee5eea7b.jpg",
       "https://cdn2.steamgriddb.com/hero/f54c84f16e91ac2c1137a8f504ba1db0.jpg",
       "https://cdn2.steamgriddb.com/hero/170ae7da08f02e49043dcc6973a1ec36.jpg",
       "https://cdn2.steamgriddb.com/hero/c79a41be3ea73012acd816d5e2bf130d.png",
@@ -7148,7 +7148,7 @@
       "https://cdn2.steamgriddb.com/hero/c712ad198050d9f960cc6f315d453410.jpg",
       "https://cdn2.steamgriddb.com/hero/e940416cb114586faa6b08432f9cc237.jpg"
     ],
-    "releaseYear": 0,
+    "releaseYear": 2027,
     "rating": 0,
     "platforms": [
       "PC (Microsoft Windows)",
