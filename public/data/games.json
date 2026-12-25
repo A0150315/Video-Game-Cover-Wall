@@ -2639,35 +2639,6 @@
     ]
   },
   {
-    "id": 36926,
-    "name": "Monster Hunter: World",
-    "posters": [
-      "data/covers/36926.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/daa28096f9e8879ab3a02b90aa0e2f83.png",
-      "https://cdn2.steamgriddb.com/hero/9da3bbc7c90afeae7fe153b1ff238c35.png",
-      "https://cdn2.steamgriddb.com/hero/de2126a9b990548c1c93f5de4f8bc640.png",
-      "https://cdn2.steamgriddb.com/hero/44228097f45b64cf24f6a533803743e1.png",
-      "https://cdn2.steamgriddb.com/hero/f26e9d8b1065c3dc872995dda5a9ea6c.png",
-      "https://cdn2.steamgriddb.com/hero/4fd2055007a6c4e3ddcf335738d972b6.png",
-      "https://cdn2.steamgriddb.com/hero/169557952c3a937230c3c8880146f494.jpg",
-      "https://cdn2.steamgriddb.com/hero/2ebcdae9bbf2c2dbc0228d7bccc805a4.jpg"
-    ],
-    "releaseYear": 2018,
-    "rating": 88,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
-      "Adventure"
-    ]
-  },
-  {
     "id": 41,
     "name": "Deus Ex",
     "posters": [
@@ -2693,6 +2664,35 @@
     "genres": [
       "Shooter",
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 36926,
+    "name": "Monster Hunter: World",
+    "posters": [
+      "data/covers/36926.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/daa28096f9e8879ab3a02b90aa0e2f83.png",
+      "https://cdn2.steamgriddb.com/hero/9da3bbc7c90afeae7fe153b1ff238c35.png",
+      "https://cdn2.steamgriddb.com/hero/de2126a9b990548c1c93f5de4f8bc640.png",
+      "https://cdn2.steamgriddb.com/hero/44228097f45b64cf24f6a533803743e1.png",
+      "https://cdn2.steamgriddb.com/hero/f26e9d8b1065c3dc872995dda5a9ea6c.png",
+      "https://cdn2.steamgriddb.com/hero/4fd2055007a6c4e3ddcf335738d972b6.png",
+      "https://cdn2.steamgriddb.com/hero/169557952c3a937230c3c8880146f494.jpg",
+      "https://cdn2.steamgriddb.com/hero/2ebcdae9bbf2c2dbc0228d7bccc805a4.jpg"
+    ],
+    "releaseYear": 2018,
+    "rating": 88,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
       "Adventure"
     ]
   },
@@ -2967,14 +2967,14 @@
       "data/covers/38.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/cbaf30bcaccd92e95da57295aaf62851.jpg",
       "https://cdn2.steamgriddb.com/hero/24e01830d213d75deb99c22b9cd91ddd.jpg",
       "https://cdn2.steamgriddb.com/hero/eef6a11d6c02f4443cf9c5e91947536d.png",
       "https://cdn2.steamgriddb.com/hero/55b1927fdafef39c48e5b73b5d61ea60.png",
-      "https://cdn2.steamgriddb.com/hero/cbaf30bcaccd92e95da57295aaf62851.jpg",
       "https://cdn2.steamgriddb.com/hero/070dbb6024b5ef93784428afc71f2146.jpg",
       "https://cdn2.steamgriddb.com/hero/05b0afd266cc205432b8dad3f3413c28.jpg",
-      "https://cdn2.steamgriddb.com/hero/3ada268dec01dab0f6434c3ef50ec89f.png",
-      "https://cdn2.steamgriddb.com/hero/d94e18a8adb4cc0f623f7a83b1ac75b4.jpg"
+      "https://cdn2.steamgriddb.com/hero/d94e18a8adb4cc0f623f7a83b1ac75b4.jpg",
+      "https://cdn2.steamgriddb.com/hero/3ada268dec01dab0f6434c3ef50ec89f.png"
     ],
     "releaseYear": 2011,
     "rating": 88,
@@ -4535,6 +4535,36 @@
     ]
   },
   {
+    "id": 125642,
+    "name": "Path of Exile 2",
+    "posters": [
+      "data/covers/125642.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
+      "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
+      "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
+      "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
+      "https://cdn2.steamgriddb.com/hero/981020b1e5c06e2a5b64240682df92ec.png",
+      "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
+      "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
+      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg"
+    ],
+    "releaseYear": 2026,
+    "rating": 92,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ]
+  },
+  {
     "id": 240009,
     "name": "Elden Ring: Shadow of the Erdtree",
     "posters": [
@@ -5421,36 +5451,6 @@
       "Puzzle",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 125642,
-    "name": "Path of Exile 2",
-    "posters": [
-      "data/covers/125642.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/0496f9b544243ec5dff64344d1477858.png",
-      "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
-      "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
-      "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
-      "https://cdn2.steamgriddb.com/hero/981020b1e5c06e2a5b64240682df92ec.png",
-      "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
-      "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
-      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg"
-    ],
-    "releaseYear": 2026,
-    "rating": 89,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Mac"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
-      "Adventure"
     ]
   },
   {
@@ -6787,35 +6787,6 @@
     ]
   },
   {
-    "id": 343335,
-    "name": "Silver Palace",
-    "posters": [
-      "data/covers/343335.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/ff7f32eb6956b8453423038370658e69.png",
-      "https://cdn2.steamgriddb.com/hero/f959ba68dc87755b83e12d204c1cf2dc.png",
-      "https://cdn2.steamgriddb.com/hero/b31180a350215dd091d356827abfd0bf.png",
-      "https://cdn2.steamgriddb.com/hero/432e1eca01ce7d5acc3477ba2d2bcbf3.png",
-      "https://cdn2.steamgriddb.com/hero/2af8ca3e8f48c736a62ed64b1d297fee.png",
-      "https://cdn2.steamgriddb.com/hero/9362f03e6b7def611630ed04a13c1773.png",
-      "https://cdn2.steamgriddb.com/hero/30d48090373dda4c05e2a1390c0b8130.png",
-      "https://cdn2.steamgriddb.com/hero/a4e71966921dc9ac734b977997c47d3b.png"
-    ],
-    "releaseYear": 2026,
-    "rating": 0,
-    "platforms": [
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 142520,
     "name": "Ill",
     "posters": [
@@ -7284,12 +7255,39 @@
       "data/covers/168665.jpg"
     ],
     "heroes": [
+      "https://cdn2.steamgriddb.com/hero/235b41f5a44c576f26c729fccaa0ae49.png",
+      "https://cdn2.steamgriddb.com/hero/e2d0a6744acbb141852e95910ea18d65.png",
+      "https://cdn2.steamgriddb.com/hero/cf106d35445b4b475e8c074a5b576b29.png",
+      "https://cdn2.steamgriddb.com/hero/3e98bb841b431f83c1f5d9b024f06da9.png",
       "https://cdn2.steamgriddb.com/hero/a66efcc3540bd0e771e7c0b8de798d4b.png",
       "https://cdn2.steamgriddb.com/hero/0e915601468376b32aa3ed94c20d949f.png",
       "https://cdn2.steamgriddb.com/hero/003c52cf1a4890843fc8c85c6c64846d.png",
       "https://cdn2.steamgriddb.com/hero/b8feed246945057fc799573b899a9f45.jpg"
     ],
     "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 318503,
+    "name": "Lords of the Fallen II",
+    "posters": [
+      "data/covers/318503.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/3add183d639625c4de86d69036d894ee.png",
+      "https://cdn2.steamgriddb.com/hero/fef1f68f6ada6e01d5e2f5633a27f4cb.png"
+    ],
+    "releaseYear": 2027,
     "rating": 0,
     "platforms": [
       "Xbox Series X|S",
