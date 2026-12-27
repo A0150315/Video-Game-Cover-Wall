@@ -717,6 +717,34 @@
     ]
   },
   {
+    "id": 1802,
+    "name": "Chrono Trigger",
+    "posters": [
+      "data/covers/1802.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/da3c55e3be0a795729261bfd8776a627.png",
+      "https://cdn2.steamgriddb.com/hero/27c2eee02ba24911d6d88b05da1340f2.png",
+      "https://cdn2.steamgriddb.com/hero/976f1ecb676aa1bb3bb86ed84e79cdfa.png",
+      "https://cdn2.steamgriddb.com/hero/40e058330f014c529b23bcb157f7da4a.png",
+      "https://cdn2.steamgriddb.com/hero/7fc7b7979ce9c02bb7a36e5500726053.png",
+      "https://cdn2.steamgriddb.com/hero/5a6ce3e53bbfb06dd5822fe254494010.png",
+      "https://cdn2.steamgriddb.com/hero/58531c85829c056175c3c27c7360e9fd.png",
+      "https://cdn2.steamgriddb.com/hero/d68bb1f0fb85633dd36522959be89149.png"
+    ],
+    "releaseYear": 1995,
+    "rating": 92,
+    "platforms": [
+      "Satellaview",
+      "Super Nintendo Entertainment System",
+      "Wii",
+      "Super Famicom"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ]
+  },
+  {
     "id": 132181,
     "name": "Resident Evil 4",
     "posters": [
@@ -747,34 +775,6 @@
       "Shooter",
       "Puzzle",
       "Adventure"
-    ]
-  },
-  {
-    "id": 1802,
-    "name": "Chrono Trigger",
-    "posters": [
-      "data/covers/1802.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/da3c55e3be0a795729261bfd8776a627.png",
-      "https://cdn2.steamgriddb.com/hero/27c2eee02ba24911d6d88b05da1340f2.png",
-      "https://cdn2.steamgriddb.com/hero/976f1ecb676aa1bb3bb86ed84e79cdfa.png",
-      "https://cdn2.steamgriddb.com/hero/40e058330f014c529b23bcb157f7da4a.png",
-      "https://cdn2.steamgriddb.com/hero/7fc7b7979ce9c02bb7a36e5500726053.png",
-      "https://cdn2.steamgriddb.com/hero/5a6ce3e53bbfb06dd5822fe254494010.png",
-      "https://cdn2.steamgriddb.com/hero/58531c85829c056175c3c27c7360e9fd.png",
-      "https://cdn2.steamgriddb.com/hero/d68bb1f0fb85633dd36522959be89149.png"
-    ],
-    "releaseYear": 1995,
-    "rating": 92,
-    "platforms": [
-      "Satellaview",
-      "Super Nintendo Entertainment System",
-      "Wii",
-      "Super Famicom"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
     ]
   },
   {
@@ -1226,40 +1226,6 @@
     ]
   },
   {
-    "id": 12517,
-    "name": "Undertale",
-    "posters": [
-      "data/covers/12517.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/b65f2ecd2900ba6ae49a14d9c4b16fb4.png",
-      "https://cdn2.steamgriddb.com/hero/ba3866600c3540f67c1e9575e213be0a.png",
-      "https://cdn2.steamgriddb.com/hero/07c0dec6e97ec77c01aa90902a3fc6b5.png",
-      "https://cdn2.steamgriddb.com/hero/b645e524a1512ce68947d3b9c948aa46.png",
-      "https://cdn2.steamgriddb.com/hero/93ba9969f25a0f565622c8688139657c.png",
-      "https://cdn2.steamgriddb.com/hero/550473c18fb7b4e9ed2f08cecabdbc15.png",
-      "https://cdn2.steamgriddb.com/hero/4ea685678fbab5a72218005bafe255d6.png",
-      "https://cdn2.steamgriddb.com/hero/5697ca5c1f129e1c634c9016cce74e62.png"
-    ],
-    "releaseYear": 2015,
-    "rating": 91,
-    "platforms": [
-      "PlayStation 4",
-      "Linux",
-      "PC (Microsoft Windows)",
-      "Mac",
-      "PlayStation Vita",
-      "Xbox One",
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Puzzle",
-      "Role-playing (RPG)",
-      "Adventure",
-      "Indie"
-    ]
-  },
-  {
     "id": 1039,
     "name": "The Legend of Zelda: Ocarina of Time 3D",
     "posters": [
@@ -1283,6 +1249,40 @@
     "genres": [
       "Puzzle",
       "Adventure"
+    ]
+  },
+  {
+    "id": 12517,
+    "name": "Undertale",
+    "posters": [
+      "data/covers/12517.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/b65f2ecd2900ba6ae49a14d9c4b16fb4.png",
+      "https://cdn2.steamgriddb.com/hero/ba3866600c3540f67c1e9575e213be0a.png",
+      "https://cdn2.steamgriddb.com/hero/07c0dec6e97ec77c01aa90902a3fc6b5.png",
+      "https://cdn2.steamgriddb.com/hero/b645e524a1512ce68947d3b9c948aa46.png",
+      "https://cdn2.steamgriddb.com/hero/93ba9969f25a0f565622c8688139657c.png",
+      "https://cdn2.steamgriddb.com/hero/550473c18fb7b4e9ed2f08cecabdbc15.png",
+      "https://cdn2.steamgriddb.com/hero/6c61fd4842a6569b383b659379091181.png",
+      "https://cdn2.steamgriddb.com/hero/4ea685678fbab5a72218005bafe255d6.png"
+    ],
+    "releaseYear": 2015,
+    "rating": 91,
+    "platforms": [
+      "PlayStation 4",
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac",
+      "PlayStation Vita",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Puzzle",
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
     ]
   },
   {
@@ -2464,6 +2464,33 @@
     ]
   },
   {
+    "id": 26764,
+    "name": "Mario Kart 8 Deluxe",
+    "posters": [
+      "data/covers/26764.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/17d318553212d07475b484909ba74aaa.png",
+      "https://cdn2.steamgriddb.com/hero/14a8a3cb9047493efaaafb7c6d7770f0.png",
+      "https://cdn2.steamgriddb.com/hero/3383ecc5c97cc5ce4a9c95f7b55d1530.png",
+      "https://cdn2.steamgriddb.com/hero/cdf46b717a85b9a78ef149178f943fd8.png",
+      "https://cdn2.steamgriddb.com/hero/85e1b8bbda1bd1ec3465c9728f7d7d2e.png",
+      "https://cdn2.steamgriddb.com/hero/154293234dcf93e1a988ff00a234ba11.png",
+      "https://cdn2.steamgriddb.com/hero/19f3cd308f1455b3fa09a282e0d496f4.png",
+      "https://cdn2.steamgriddb.com/hero/731a312e7a9b59e5870695e0f3cfa037.png"
+    ],
+    "releaseYear": 2017,
+    "rating": 89,
+    "platforms": [
+      "Nintendo Switch 2",
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Racing",
+      "Arcade"
+    ]
+  },
+  {
     "id": 2350,
     "name": "Mario Kart 8",
     "posters": [
@@ -2520,33 +2547,6 @@
     ]
   },
   {
-    "id": 26764,
-    "name": "Mario Kart 8 Deluxe",
-    "posters": [
-      "data/covers/26764.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/17d318553212d07475b484909ba74aaa.png",
-      "https://cdn2.steamgriddb.com/hero/14a8a3cb9047493efaaafb7c6d7770f0.png",
-      "https://cdn2.steamgriddb.com/hero/3383ecc5c97cc5ce4a9c95f7b55d1530.png",
-      "https://cdn2.steamgriddb.com/hero/cdf46b717a85b9a78ef149178f943fd8.png",
-      "https://cdn2.steamgriddb.com/hero/85e1b8bbda1bd1ec3465c9728f7d7d2e.png",
-      "https://cdn2.steamgriddb.com/hero/154293234dcf93e1a988ff00a234ba11.png",
-      "https://cdn2.steamgriddb.com/hero/19f3cd308f1455b3fa09a282e0d496f4.png",
-      "https://cdn2.steamgriddb.com/hero/731a312e7a9b59e5870695e0f3cfa037.png"
-    ],
-    "releaseYear": 2017,
-    "rating": 89,
-    "platforms": [
-      "Nintendo Switch 2",
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Racing",
-      "Arcade"
-    ]
-  },
-  {
     "id": 1033,
     "name": "The Legend of Zelda: The Wind Waker",
     "posters": [
@@ -2569,6 +2569,35 @@
     ],
     "genres": [
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 36926,
+    "name": "Monster Hunter: World",
+    "posters": [
+      "data/covers/36926.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/daa28096f9e8879ab3a02b90aa0e2f83.png",
+      "https://cdn2.steamgriddb.com/hero/9da3bbc7c90afeae7fe153b1ff238c35.png",
+      "https://cdn2.steamgriddb.com/hero/de2126a9b990548c1c93f5de4f8bc640.png",
+      "https://cdn2.steamgriddb.com/hero/44228097f45b64cf24f6a533803743e1.png",
+      "https://cdn2.steamgriddb.com/hero/f26e9d8b1065c3dc872995dda5a9ea6c.png",
+      "https://cdn2.steamgriddb.com/hero/4fd2055007a6c4e3ddcf335738d972b6.png",
+      "https://cdn2.steamgriddb.com/hero/169557952c3a937230c3c8880146f494.jpg",
+      "https://cdn2.steamgriddb.com/hero/2ebcdae9bbf2c2dbc0228d7bccc805a4.jpg"
+    ],
+    "releaseYear": 2018,
+    "rating": 88,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
       "Adventure"
     ]
   },
@@ -2668,35 +2697,6 @@
     ]
   },
   {
-    "id": 36926,
-    "name": "Monster Hunter: World",
-    "posters": [
-      "data/covers/36926.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/daa28096f9e8879ab3a02b90aa0e2f83.png",
-      "https://cdn2.steamgriddb.com/hero/9da3bbc7c90afeae7fe153b1ff238c35.png",
-      "https://cdn2.steamgriddb.com/hero/de2126a9b990548c1c93f5de4f8bc640.png",
-      "https://cdn2.steamgriddb.com/hero/44228097f45b64cf24f6a533803743e1.png",
-      "https://cdn2.steamgriddb.com/hero/f26e9d8b1065c3dc872995dda5a9ea6c.png",
-      "https://cdn2.steamgriddb.com/hero/4fd2055007a6c4e3ddcf335738d972b6.png",
-      "https://cdn2.steamgriddb.com/hero/169557952c3a937230c3c8880146f494.jpg",
-      "https://cdn2.steamgriddb.com/hero/2ebcdae9bbf2c2dbc0228d7bccc805a4.jpg"
-    ],
-    "releaseYear": 2018,
-    "rating": 88,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
-      "Adventure"
-    ]
-  },
-  {
     "id": 19565,
     "name": "Marvel's Spider-Man",
     "posters": [
@@ -2771,6 +2771,7 @@
       "Wii",
       "Sega Mega Drive/Genesis",
       "PC (Microsoft Windows)",
+      "iOS",
       "Wii U",
       "Xbox 360"
     ],
@@ -3416,8 +3417,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/4f4adcbf8c6f66dcfc8a3282ac2bf10a.jpg",
-      "https://cdn2.steamgriddb.com/hero/389bc7bb1e1c2a5e7e147703232a88f6.png",
       "https://cdn2.steamgriddb.com/hero/9a8a7205e2aa8f927bd0ee99371f8e41.png",
+      "https://cdn2.steamgriddb.com/hero/389bc7bb1e1c2a5e7e147703232a88f6.png",
       "https://cdn2.steamgriddb.com/hero/1f591c0d09bbc2473bcb436439df2a54.jpg",
       "https://cdn2.steamgriddb.com/hero/8757150decbd89b0f5442ca3db4d0e0e.png",
       "https://cdn2.steamgriddb.com/hero/0b32f1a9efe5edf3dd2f38b0c0052bfe.jpg",
@@ -3463,32 +3464,6 @@
     ]
   },
   {
-    "id": 90101,
-    "name": "Super Smash Bros. Ultimate",
-    "posters": [
-      "data/covers/90101.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/d9db2bba49b1f97833bd51b102e9a790.jpg",
-      "https://cdn2.steamgriddb.com/hero/984597eaac5a8f8021c11225693a27aa.png",
-      "https://cdn2.steamgriddb.com/hero/2a960e2c4cf05b146eadfb3fc72b6665.png",
-      "https://cdn2.steamgriddb.com/hero/82b8a3434904411a9fdc43ca87cee70c.jpg",
-      "https://cdn2.steamgriddb.com/hero/3f98e3391365916c44c062a3f90d3a70.jpg",
-      "https://cdn2.steamgriddb.com/hero/157d9f8e3592c76c244fa8f0327a04c0.png",
-      "https://cdn2.steamgriddb.com/hero/51b51df8a3111f3a0cde084b46acf1b6.png",
-      "https://cdn2.steamgriddb.com/hero/93dc3da88ca1fdc08bd44748ce7b1da1.png"
-    ],
-    "releaseYear": 2018,
-    "rating": 87,
-    "platforms": [
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Fighting",
-      "Platform"
-    ]
-  },
-  {
     "id": 11133,
     "name": "Dark Souls III",
     "posters": [
@@ -3514,6 +3489,32 @@
     "genres": [
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 90101,
+    "name": "Super Smash Bros. Ultimate",
+    "posters": [
+      "data/covers/90101.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/d9db2bba49b1f97833bd51b102e9a790.jpg",
+      "https://cdn2.steamgriddb.com/hero/984597eaac5a8f8021c11225693a27aa.png",
+      "https://cdn2.steamgriddb.com/hero/2a960e2c4cf05b146eadfb3fc72b6665.png",
+      "https://cdn2.steamgriddb.com/hero/82b8a3434904411a9fdc43ca87cee70c.jpg",
+      "https://cdn2.steamgriddb.com/hero/3f98e3391365916c44c062a3f90d3a70.jpg",
+      "https://cdn2.steamgriddb.com/hero/157d9f8e3592c76c244fa8f0327a04c0.png",
+      "https://cdn2.steamgriddb.com/hero/51b51df8a3111f3a0cde084b46acf1b6.png",
+      "https://cdn2.steamgriddb.com/hero/93dc3da88ca1fdc08bd44748ce7b1da1.png"
+    ],
+    "releaseYear": 2018,
+    "rating": 87,
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Fighting",
+      "Platform"
     ]
   },
   {
@@ -3607,6 +3608,35 @@
     ]
   },
   {
+    "id": 76253,
+    "name": "Devil May Cry 5",
+    "posters": [
+      "data/covers/76253.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/4f513f68a7732df8db6b106ba6565073.png",
+      "https://cdn2.steamgriddb.com/hero/b92894e4589f652dc3116cb3a8c48c08.png",
+      "https://cdn2.steamgriddb.com/hero/72dfa10de34751253a094e8db24a0567.jpg",
+      "https://cdn2.steamgriddb.com/hero/4a50099e4b1e3d4376fa30b80a5d604f.png",
+      "https://cdn2.steamgriddb.com/hero/779ce0602e357694977a3a40c4e50121.png",
+      "https://cdn2.steamgriddb.com/hero/d79199b86238c86baa35733a3a1ce4a5.jpg",
+      "https://cdn2.steamgriddb.com/hero/2d1ef8f39d2c1590daf9a3737c8a931d.png",
+      "https://cdn2.steamgriddb.com/hero/89885ff2c83a10305ee08bd507c1049c.png"
+    ],
+    "releaseYear": 2019,
+    "rating": 86,
+    "platforms": [
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "genres": [
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ]
+  },
+  {
     "id": 6707,
     "name": "Tales from the Borderlands",
     "posters": [
@@ -3638,35 +3668,6 @@
     "genres": [
       "Point-and-click",
       "Puzzle",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 76253,
-    "name": "Devil May Cry 5",
-    "posters": [
-      "data/covers/76253.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/4f513f68a7732df8db6b106ba6565073.png",
-      "https://cdn2.steamgriddb.com/hero/b92894e4589f652dc3116cb3a8c48c08.png",
-      "https://cdn2.steamgriddb.com/hero/72dfa10de34751253a094e8db24a0567.jpg",
-      "https://cdn2.steamgriddb.com/hero/4a50099e4b1e3d4376fa30b80a5d604f.png",
-      "https://cdn2.steamgriddb.com/hero/779ce0602e357694977a3a40c4e50121.png",
-      "https://cdn2.steamgriddb.com/hero/d79199b86238c86baa35733a3a1ce4a5.jpg",
-      "https://cdn2.steamgriddb.com/hero/2d1ef8f39d2c1590daf9a3737c8a931d.png",
-      "https://cdn2.steamgriddb.com/hero/89885ff2c83a10305ee08bd507c1049c.png"
-    ],
-    "releaseYear": 2019,
-    "rating": 86,
-    "platforms": [
-      "PlayStation 4",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "Xbox One"
-    ],
-    "genres": [
-      "Hack and slash/Beat 'em up",
       "Adventure"
     ]
   },
@@ -3967,7 +3968,7 @@
       "https://cdn2.steamgriddb.com/hero/e6f12c7fb3719fe303849c00ad9a6367.jpg",
       "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
       "https://cdn2.steamgriddb.com/hero/95f2351eb791917e3e1cee823cf25969.png",
-      "https://cdn2.steamgriddb.com/hero/947bfc4139626776fbf85b85583077d2.jpg"
+      "https://cdn2.steamgriddb.com/hero/8785e7c18e98c02d380b214e2afa7240.png"
     ],
     "releaseYear": 2007,
     "rating": 86,
@@ -5071,9 +5072,9 @@
       "https://cdn2.steamgriddb.com/hero/02d3465230b21c8a7732d411b87a7ca5.jpg",
       "https://cdn2.steamgriddb.com/hero/88a9401beac028d192ea33b2e3d081ef.png",
       "https://cdn2.steamgriddb.com/hero/7d66788d9bbbdc992995a492075269a5.jpg",
-      "https://cdn2.steamgriddb.com/hero/99665b901ab21d09dab51ca2f581d777.jpg",
       "https://cdn2.steamgriddb.com/hero/9398f589012c416aefc7eeb6384bfef1.jpg",
       "https://cdn2.steamgriddb.com/hero/dad7e851012c3d9c094e3c0702b089d6.png",
+      "https://cdn2.steamgriddb.com/hero/99665b901ab21d09dab51ca2f581d777.jpg",
       "https://cdn2.steamgriddb.com/hero/5037910c245dfac3926ca5fa0758ec37.png",
       "https://cdn2.steamgriddb.com/hero/8dbc97d9720940c30d0c7ffec4ba41c7.jpg"
     ],
@@ -5633,36 +5634,6 @@
     ]
   },
   {
-    "id": 142415,
-    "name": "Indiana Jones and the Great Circle",
-    "posters": [
-      "data/covers/142415.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/516b4673af711400934054d48d63fcdb.png",
-      "https://cdn2.steamgriddb.com/hero/69c465a79781ae900005cebddfb758d8.png",
-      "https://cdn2.steamgriddb.com/hero/0b4a7b183837c441dbe027acf7fbc1d1.png",
-      "https://cdn2.steamgriddb.com/hero/72dbe04264e9414d25bdd9a0d4392eb3.png",
-      "https://cdn2.steamgriddb.com/hero/d2d28361fabf5051fcc29fb17dbbe4ae.png",
-      "https://cdn2.steamgriddb.com/hero/8563d695f4ad96aea93248344366604d.jpg",
-      "https://cdn2.steamgriddb.com/hero/eee9bf07b136cc4ec40360746f31304d.png",
-      "https://cdn2.steamgriddb.com/hero/6a517f8cc0559a504160465295430293.png"
-    ],
-    "releaseYear": 2024,
-    "rating": 88,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Puzzle",
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 119295,
     "name": "Microsoft Flight Simulator",
     "posters": [
@@ -5797,6 +5768,36 @@
     "genres": [
       "Shooter",
       "Platform",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 142415,
+    "name": "Indiana Jones and the Great Circle",
+    "posters": [
+      "data/covers/142415.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/516b4673af711400934054d48d63fcdb.png",
+      "https://cdn2.steamgriddb.com/hero/69c465a79781ae900005cebddfb758d8.png",
+      "https://cdn2.steamgriddb.com/hero/0b4a7b183837c441dbe027acf7fbc1d1.png",
+      "https://cdn2.steamgriddb.com/hero/72dbe04264e9414d25bdd9a0d4392eb3.png",
+      "https://cdn2.steamgriddb.com/hero/d2d28361fabf5051fcc29fb17dbbe4ae.png",
+      "https://cdn2.steamgriddb.com/hero/8563d695f4ad96aea93248344366604d.jpg",
+      "https://cdn2.steamgriddb.com/hero/eee9bf07b136cc4ec40360746f31304d.png",
+      "https://cdn2.steamgriddb.com/hero/6a517f8cc0559a504160465295430293.png"
+    ],
+    "releaseYear": 2024,
+    "rating": 88,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Puzzle",
+      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -6583,8 +6584,8 @@
       "https://cdn2.steamgriddb.com/hero/d6d7f563c6ce9c976832bca992a70102.png",
       "https://cdn2.steamgriddb.com/hero/5e5e0bd5ad7c2ca72b0c5ff8b6debbba.png",
       "https://cdn2.steamgriddb.com/hero/2ef6599cefce40c2b215fc43491006a5.png",
-      "https://cdn2.steamgriddb.com/hero/bdcd5f96320d42af21d8ca5b26bbb74c.png",
-      "https://cdn2.steamgriddb.com/hero/bdfee46a99c2e1aed598b0a404178e24.png"
+      "https://cdn2.steamgriddb.com/hero/b0b137bcc29c7d9d40d7d0d483017d16.png",
+      "https://cdn2.steamgriddb.com/hero/bdcd5f96320d42af21d8ca5b26bbb74c.png"
     ],
     "releaseYear": 2020,
     "rating": 86,
@@ -7033,25 +7034,6 @@
     ]
   },
   {
-    "id": 252840,
-    "name": "Clockwork Revolution",
-    "posters": [
-      "data/covers/252840.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
-    ],
-    "releaseYear": 2027,
-    "rating": 0,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
-    ]
-  },
-  {
     "id": 262712,
     "name": "Ananta",
     "posters": [
@@ -7075,6 +7057,25 @@
     "genres": [
       "Role-playing (RPG)",
       "Adventure"
+    ]
+  },
+  {
+    "id": 252840,
+    "name": "Clockwork Revolution",
+    "posters": [
+      "data/covers/252840.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/fc42f2114057ed36c8a40034814c8d93.jpg"
+    ],
+    "releaseYear": 2027,
+    "rating": 0,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
     ]
   },
   {
