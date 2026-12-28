@@ -189,7 +189,7 @@
       "https://cdn2.steamgriddb.com/hero/1b290a261e08f3ffc55fa327c60f8953.png",
       "https://cdn2.steamgriddb.com/hero/990ae135628790d80170f759700f5840.png",
       "https://cdn2.steamgriddb.com/hero/83e33e33f6924b9ee5526b6ed9c2eb38.png",
-      "https://cdn2.steamgriddb.com/hero/6b3369b4e489f5a07743c05d4d8d1da5.png"
+      "https://cdn2.steamgriddb.com/hero/7a6cf684b9a118bb463d1c16b8432734.png"
     ],
     "releaseYear": 2017,
     "rating": 95,
@@ -415,8 +415,8 @@
       "https://cdn2.steamgriddb.com/hero/e4037822f631cf13d894ef7837c90ad6.png",
       "https://cdn2.steamgriddb.com/hero/4d57c8ac8153e8565a307084434a7355.png",
       "https://cdn2.steamgriddb.com/hero/cd758e8f59dfdf06a852adad277986ca.png",
-      "https://cdn2.steamgriddb.com/hero/5d48e9f704ec8385f0c4e97dfcb6aa33.png",
       "https://cdn2.steamgriddb.com/hero/81e5f81db77c596492e6f1a5a792ed53.png",
+      "https://cdn2.steamgriddb.com/hero/5d48e9f704ec8385f0c4e97dfcb6aa33.png",
       "https://cdn2.steamgriddb.com/hero/b0a4fed42fc9723fc5ef166da6e25614.png",
       "https://cdn2.steamgriddb.com/hero/9e9e1b7ea4e250af8fe1f1865650d42b.png"
     ],
@@ -688,6 +688,34 @@
     ]
   },
   {
+    "id": 1802,
+    "name": "Chrono Trigger",
+    "posters": [
+      "data/covers/1802.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/da3c55e3be0a795729261bfd8776a627.png",
+      "https://cdn2.steamgriddb.com/hero/27c2eee02ba24911d6d88b05da1340f2.png",
+      "https://cdn2.steamgriddb.com/hero/976f1ecb676aa1bb3bb86ed84e79cdfa.png",
+      "https://cdn2.steamgriddb.com/hero/40e058330f014c529b23bcb157f7da4a.png",
+      "https://cdn2.steamgriddb.com/hero/7fc7b7979ce9c02bb7a36e5500726053.png",
+      "https://cdn2.steamgriddb.com/hero/5a6ce3e53bbfb06dd5822fe254494010.png",
+      "https://cdn2.steamgriddb.com/hero/58531c85829c056175c3c27c7360e9fd.png",
+      "https://cdn2.steamgriddb.com/hero/d68bb1f0fb85633dd36522959be89149.png"
+    ],
+    "releaseYear": 1995,
+    "rating": 92,
+    "platforms": [
+      "Satellaview",
+      "Super Nintendo Entertainment System",
+      "Wii",
+      "Super Famicom"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ]
+  },
+  {
     "id": 45181,
     "name": "Mass Effect Trilogy",
     "posters": [
@@ -714,34 +742,6 @@
       "Shooter",
       "Role-playing (RPG)",
       "Adventure"
-    ]
-  },
-  {
-    "id": 1802,
-    "name": "Chrono Trigger",
-    "posters": [
-      "data/covers/1802.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/da3c55e3be0a795729261bfd8776a627.png",
-      "https://cdn2.steamgriddb.com/hero/27c2eee02ba24911d6d88b05da1340f2.png",
-      "https://cdn2.steamgriddb.com/hero/976f1ecb676aa1bb3bb86ed84e79cdfa.png",
-      "https://cdn2.steamgriddb.com/hero/40e058330f014c529b23bcb157f7da4a.png",
-      "https://cdn2.steamgriddb.com/hero/7fc7b7979ce9c02bb7a36e5500726053.png",
-      "https://cdn2.steamgriddb.com/hero/5a6ce3e53bbfb06dd5822fe254494010.png",
-      "https://cdn2.steamgriddb.com/hero/58531c85829c056175c3c27c7360e9fd.png",
-      "https://cdn2.steamgriddb.com/hero/d68bb1f0fb85633dd36522959be89149.png"
-    ],
-    "releaseYear": 1995,
-    "rating": 92,
-    "platforms": [
-      "Satellaview",
-      "Super Nintendo Entertainment System",
-      "Wii",
-      "Super Famicom"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
     ]
   },
   {
@@ -1017,11 +1017,11 @@
       "https://cdn2.steamgriddb.com/hero/6c71c32d4dbcd21cd73552855eed2d79.png",
       "https://cdn2.steamgriddb.com/hero/99e477044cde45c8abef17d848d453f2.jpg",
       "https://cdn2.steamgriddb.com/hero/879524f6284d9922de824c77c4a03141.png",
-      "https://cdn2.steamgriddb.com/hero/3a6f7e5575a17cb1e9cecbb8f6ad3df6.jpg",
-      "https://cdn2.steamgriddb.com/hero/375c5abc9bfb6079943ef3c297e4ac78.png",
       "https://cdn2.steamgriddb.com/hero/fca4c59fd05e82348d82e41f72911993.png",
+      "https://cdn2.steamgriddb.com/hero/375c5abc9bfb6079943ef3c297e4ac78.png",
       "https://cdn2.steamgriddb.com/hero/26e49cf53d47b35b4527160c7aacd2df.png",
-      "https://cdn2.steamgriddb.com/hero/c9663f86bdfd6137c73121a550887aa4.png"
+      "https://cdn2.steamgriddb.com/hero/c9663f86bdfd6137c73121a550887aa4.png",
+      "https://cdn2.steamgriddb.com/hero/457e7f7202e02bc05533389d9e9aef86.png"
     ],
     "releaseYear": 2004,
     "rating": 92,
@@ -1532,7 +1532,7 @@
       "https://cdn2.steamgriddb.com/hero/b0fae80dbb4cabab2a00827fd7389f21.png"
     ],
     "releaseYear": 2001,
-    "rating": 91,
+    "rating": 90,
     "platforms": [
       "PlayStation 2"
     ],
@@ -1552,10 +1552,10 @@
       "https://cdn2.steamgriddb.com/hero/e074a2975740cdf3948cfc063892260e.png",
       "https://cdn2.steamgriddb.com/hero/7f2b2f3993942d8fffe0959b532816ea.png",
       "https://cdn2.steamgriddb.com/hero/cf8d01ec24a6c47b5790cba5d83aa8c0.jpg",
-      "https://cdn2.steamgriddb.com/hero/12e1b435e5e53888e787d22c1e8d262d.jpg",
-      "https://cdn2.steamgriddb.com/hero/9268af5da9feae3889bf508d60235c2c.png",
       "https://cdn2.steamgriddb.com/hero/c04049647770b1cd061ebf1194b9b969.png",
-      "https://cdn2.steamgriddb.com/hero/8aa903e40952a84bd7177ad2daeb5962.jpg"
+      "https://cdn2.steamgriddb.com/hero/8aa903e40952a84bd7177ad2daeb5962.jpg",
+      "https://cdn2.steamgriddb.com/hero/12e1b435e5e53888e787d22c1e8d262d.jpg",
+      "https://cdn2.steamgriddb.com/hero/9268af5da9feae3889bf508d60235c2c.png"
     ],
     "releaseYear": 2010,
     "rating": 90,
@@ -2614,8 +2614,8 @@
       "https://cdn2.steamgriddb.com/hero/cf1c92539a270ed7a08f3eaeb5ad722e.png",
       "https://cdn2.steamgriddb.com/hero/e651fdc0316d0d16c6af304d2023ca3f.jpg",
       "https://cdn2.steamgriddb.com/hero/dfd7468ac613286cdbb40872c8ef3b06.png",
-      "https://cdn2.steamgriddb.com/hero/3585d4a47883fd0497ef6fe0b9015aee.png",
-      "https://cdn2.steamgriddb.com/hero/570ad34b315e6329f1d12872ecb9a7ea.png"
+      "https://cdn2.steamgriddb.com/hero/570ad34b315e6329f1d12872ecb9a7ea.png",
+      "https://cdn2.steamgriddb.com/hero/3585d4a47883fd0497ef6fe0b9015aee.png"
     ],
     "releaseYear": 2009,
     "rating": 88,
@@ -5959,13 +5959,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/2722ae4ad8a4eb5c9c3e6d7095af2a17.png",
-      "https://cdn2.steamgriddb.com/hero/9974b2d01e7436f2a9f206329e40370c.jpg",
       "https://cdn2.steamgriddb.com/hero/7b768b11f3424457e8d2958b2f670d60.png",
       "https://cdn2.steamgriddb.com/hero/b94f73bd89a64970ead711d67d7b0bc6.jpg",
-      "https://cdn2.steamgriddb.com/hero/23b5ba7c276aba7cfb693c0111c85455.png",
+      "https://cdn2.steamgriddb.com/hero/9974b2d01e7436f2a9f206329e40370c.jpg",
       "https://cdn2.steamgriddb.com/hero/a2ccc016c4c9cea96d0a9a9277d1535c.png",
       "https://cdn2.steamgriddb.com/hero/f12613bbc3192e2f471d7c39c178f30d.png",
-      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg"
+      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg",
+      "https://cdn2.steamgriddb.com/hero/9e7d04fbbff07517b7b660c0434bac2c.png"
     ],
     "releaseYear": 2025,
     "rating": 87,
