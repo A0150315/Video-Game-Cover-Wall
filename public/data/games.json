@@ -1934,6 +1934,33 @@
     ]
   },
   {
+    "id": 6,
+    "name": "Baldur's Gate II: Shadows of Amn",
+    "posters": [
+      "data/covers/6.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/007ad58edbc2780f6bf6cf14e12c063f.jpg",
+      "https://cdn2.steamgriddb.com/hero/dc1ac4cef27c6a26c8e60656341c209b.jpg",
+      "https://cdn2.steamgriddb.com/hero/60f2af4652da10f8a4918a64350c92ba.jpg",
+      "https://cdn2.steamgriddb.com/hero/365cbca5056e775d18c3707c87654fc3.jpg",
+      "https://cdn2.steamgriddb.com/hero/48b02d6fbfb23c6011d5e88834a5ef45.png",
+      "https://cdn2.steamgriddb.com/hero/d978feca237e502810bbe54a398e1dac.jpg",
+      "https://cdn2.steamgriddb.com/hero/751d51528afe5e6f7fe95dece4ed32ba.png",
+      "https://cdn2.steamgriddb.com/hero/a43fc3d27915b373b163da088684d4a9.png"
+    ],
+    "releaseYear": 2000,
+    "rating": 89,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ]
+  },
+  {
     "id": 538,
     "name": "BioShock Infinite",
     "posters": [
@@ -1965,33 +1992,6 @@
     "genres": [
       "Shooter",
       "Adventure"
-    ]
-  },
-  {
-    "id": 6,
-    "name": "Baldur's Gate II: Shadows of Amn",
-    "posters": [
-      "data/covers/6.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/007ad58edbc2780f6bf6cf14e12c063f.jpg",
-      "https://cdn2.steamgriddb.com/hero/dc1ac4cef27c6a26c8e60656341c209b.jpg",
-      "https://cdn2.steamgriddb.com/hero/60f2af4652da10f8a4918a64350c92ba.jpg",
-      "https://cdn2.steamgriddb.com/hero/365cbca5056e775d18c3707c87654fc3.jpg",
-      "https://cdn2.steamgriddb.com/hero/48b02d6fbfb23c6011d5e88834a5ef45.png",
-      "https://cdn2.steamgriddb.com/hero/d978feca237e502810bbe54a398e1dac.jpg",
-      "https://cdn2.steamgriddb.com/hero/751d51528afe5e6f7fe95dece4ed32ba.png",
-      "https://cdn2.steamgriddb.com/hero/a43fc3d27915b373b163da088684d4a9.png"
-    ],
-    "releaseYear": 2000,
-    "rating": 89,
-    "platforms": [
-      "Linux",
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Role-playing (RPG)"
     ]
   },
   {
@@ -2116,33 +2116,6 @@
     ]
   },
   {
-    "id": 14,
-    "name": "Fallout 2",
-    "posters": [
-      "data/covers/14.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/d479263a1438a8f9e85937a3a2d4f4a8.png",
-      "https://cdn2.steamgriddb.com/hero/10c5b95ddde3ba08fbf895d082f9b5e0.png",
-      "https://cdn2.steamgriddb.com/hero/4d7a236fafc9dbdf27697fadd7ff14cc.png",
-      "https://cdn2.steamgriddb.com/hero/3998f40ab605512d599d8b96550e084d.png",
-      "https://cdn2.steamgriddb.com/hero/63e8e9536fbbf4d06828cb7958a93d58.png",
-      "https://cdn2.steamgriddb.com/hero/917c5ffe030a6f7a0bd034248ac6e645.png",
-      "https://cdn2.steamgriddb.com/hero/3df1d4b96d8976ff5986393e8767f5b2.png",
-      "https://cdn2.steamgriddb.com/hero/517cd23ae4375b47d04ef6363a229b13.png"
-    ],
-    "releaseYear": 1998,
-    "rating": 89,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Puzzle",
-      "Role-playing (RPG)"
-    ]
-  },
-  {
     "id": 1221,
     "name": "Kingdom Hearts II",
     "posters": [
@@ -2193,6 +2166,33 @@
       "Platform",
       "Hack and slash/Beat 'em up",
       "Adventure"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Fallout 2",
+    "posters": [
+      "data/covers/14.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/d479263a1438a8f9e85937a3a2d4f4a8.png",
+      "https://cdn2.steamgriddb.com/hero/10c5b95ddde3ba08fbf895d082f9b5e0.png",
+      "https://cdn2.steamgriddb.com/hero/4d7a236fafc9dbdf27697fadd7ff14cc.png",
+      "https://cdn2.steamgriddb.com/hero/3998f40ab605512d599d8b96550e084d.png",
+      "https://cdn2.steamgriddb.com/hero/63e8e9536fbbf4d06828cb7958a93d58.png",
+      "https://cdn2.steamgriddb.com/hero/917c5ffe030a6f7a0bd034248ac6e645.png",
+      "https://cdn2.steamgriddb.com/hero/3df1d4b96d8976ff5986393e8767f5b2.png",
+      "https://cdn2.steamgriddb.com/hero/517cd23ae4375b47d04ef6363a229b13.png"
+    ],
+    "releaseYear": 1998,
+    "rating": 89,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Puzzle",
+      "Role-playing (RPG)"
     ]
   },
   {
@@ -3955,35 +3955,6 @@
     ]
   },
   {
-    "id": 623,
-    "name": "Call of Duty 4: Modern Warfare",
-    "posters": [
-      "data/covers/623.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/bd76785b649c832f942bc8c88795a64f.png",
-      "https://cdn2.steamgriddb.com/hero/a3f7d862c33229dcc60fa496ce61fbdf.jpg",
-      "https://cdn2.steamgriddb.com/hero/6fa9efe2c2b098248ebf3af98a77c804.png",
-      "https://cdn2.steamgriddb.com/hero/b6d767d2f8ed5d21a44b0e5886680cb9.png",
-      "https://cdn2.steamgriddb.com/hero/e6f12c7fb3719fe303849c00ad9a6367.jpg",
-      "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
-      "https://cdn2.steamgriddb.com/hero/95f2351eb791917e3e1cee823cf25969.png",
-      "https://cdn2.steamgriddb.com/hero/8785e7c18e98c02d380b214e2afa7240.png"
-    ],
-    "releaseYear": 2007,
-    "rating": 86,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Mac",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Shooter",
-      "Simulator"
-    ]
-  },
-  {
     "id": 17447,
     "name": "Titanfall 2",
     "posters": [
@@ -4040,6 +4011,35 @@
       "Simulator",
       "Hack and slash/Beat 'em up",
       "Adventure"
+    ]
+  },
+  {
+    "id": 623,
+    "name": "Call of Duty 4: Modern Warfare",
+    "posters": [
+      "data/covers/623.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/bd76785b649c832f942bc8c88795a64f.png",
+      "https://cdn2.steamgriddb.com/hero/a3f7d862c33229dcc60fa496ce61fbdf.jpg",
+      "https://cdn2.steamgriddb.com/hero/6fa9efe2c2b098248ebf3af98a77c804.png",
+      "https://cdn2.steamgriddb.com/hero/b6d767d2f8ed5d21a44b0e5886680cb9.png",
+      "https://cdn2.steamgriddb.com/hero/e6f12c7fb3719fe303849c00ad9a6367.jpg",
+      "https://cdn2.steamgriddb.com/hero/90306a0237c000d33f4dbd3f8f41ba7c.png",
+      "https://cdn2.steamgriddb.com/hero/95f2351eb791917e3e1cee823cf25969.png",
+      "https://cdn2.steamgriddb.com/hero/8785e7c18e98c02d380b214e2afa7240.png"
+    ],
+    "releaseYear": 2007,
+    "rating": 86,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Mac",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Shooter",
+      "Simulator"
     ]
   },
   {
@@ -4139,12 +4139,12 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/ed58966527f3896422f854dc5d703513.png",
       "https://cdn2.steamgriddb.com/hero/c1210dd1376c754b78be3d9709965276.png",
-      "https://cdn2.steamgriddb.com/hero/f8051ec0460550327e241fc99e96c151.jpg",
       "https://cdn2.steamgriddb.com/hero/aa36f34f8e6457636146a39072acf955.png",
+      "https://cdn2.steamgriddb.com/hero/f8051ec0460550327e241fc99e96c151.jpg",
       "https://cdn2.steamgriddb.com/hero/704cddc91e28d1a5517518b2f12bc321.jpg",
       "https://cdn2.steamgriddb.com/hero/f581475b3b03d3686c8868d35352e20b.png",
-      "https://cdn2.steamgriddb.com/hero/6a4863caddb3218f6e90af05542d6aeb.png",
-      "https://cdn2.steamgriddb.com/hero/7c480323029bc52851b061a91341e79a.jpg"
+      "https://cdn2.steamgriddb.com/hero/7c480323029bc52851b061a91341e79a.jpg",
+      "https://cdn2.steamgriddb.com/hero/6a4863caddb3218f6e90af05542d6aeb.png"
     ],
     "releaseYear": 2008,
     "rating": 86,
@@ -4249,32 +4249,38 @@
     ]
   },
   {
-    "id": 13,
-    "name": "Fallout: A Post Nuclear Role Playing Game",
+    "id": 1318,
+    "name": "XCOM: Enemy Unknown",
     "posters": [
-      "data/covers/13.jpg"
+      "data/covers/1318.jpg"
     ],
     "heroes": [
-      "https://cdn2.steamgriddb.com/hero/e94a37c9b33d6a973b40a831d810b0c6.png",
-      "https://cdn2.steamgriddb.com/hero/5ab2d56d52aeb5fa908e3565823c21f2.png",
-      "https://cdn2.steamgriddb.com/hero/430a7e19cd27b66c8a4a756b85dbfd85.png",
-      "https://cdn2.steamgriddb.com/hero/282ed79347cfc23fc4a700154d671e05.png",
-      "https://cdn2.steamgriddb.com/hero/7eacb532570ff6858afd2723755ff790.jpg",
-      "https://cdn2.steamgriddb.com/hero/19f2eaea82caf2f1ad75be78c2f08db4.png",
-      "https://cdn2.steamgriddb.com/hero/4adef779a21771e0a5619a2157c8c22a.png",
-      "https://cdn2.steamgriddb.com/hero/9fb240549a5010b386ce6a6879eca1c1.png"
+      "https://cdn2.steamgriddb.com/hero/8ef1bcf08007f16f32e7933e174c7198.png",
+      "https://cdn2.steamgriddb.com/hero/7c3a966d88a80726a95c2e16e56c3997.png",
+      "https://cdn2.steamgriddb.com/hero/e4017fc196bfb479f173f387595d79e5.png",
+      "https://cdn2.steamgriddb.com/hero/28ec410e2ac9d191d1d1558806bace8c.png",
+      "https://cdn2.steamgriddb.com/hero/9b05c6867283045a3e83dbc8756803ad.png",
+      "https://cdn2.steamgriddb.com/hero/d9f4bbeff6ec13b9eeb925bc0efd1266.jpg",
+      "https://cdn2.steamgriddb.com/hero/d80460d2c687f8aeb7548ed896022043.png",
+      "https://cdn2.steamgriddb.com/hero/9ea256486ebf4710ff2623a18fa02ac5.jpg"
     ],
-    "releaseYear": 1997,
+    "releaseYear": 2012,
     "rating": 86,
     "platforms": [
-      "OnLive Game System",
+      "PlayStation 3",
       "Linux",
+      "Android",
       "PC (Microsoft Windows)",
+      "iOS",
       "Mac",
-      "DOS"
+      "Xbox 360"
     ],
     "genres": [
-      "Role-playing (RPG)"
+      "Role-playing (RPG)",
+      "Simulator",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Tactical"
     ]
   },
   {
@@ -5193,8 +5199,8 @@
       "https://cdn2.steamgriddb.com/hero/2426af4e20a955e5b25da3ae3d881121.jpg",
       "https://cdn2.steamgriddb.com/hero/542a2ef216fcbc3348128461e2913137.jpg",
       "https://cdn2.steamgriddb.com/hero/622135f78082662413b50aaecc376f11.jpg",
-      "https://cdn2.steamgriddb.com/hero/2cabcc15d436ce946b4530f0f438043e.png",
-      "https://cdn2.steamgriddb.com/hero/f3f0ada920b52da74bd97f8facc674eb.png"
+      "https://cdn2.steamgriddb.com/hero/d2c0501c1895d5f98fa300c552caf63c.jpg",
+      "https://cdn2.steamgriddb.com/hero/2cabcc15d436ce946b4530f0f438043e.png"
     ],
     "releaseYear": 2024,
     "rating": 89,
@@ -5509,34 +5515,6 @@
     ]
   },
   {
-    "id": 112874,
-    "name": "Horizon Forbidden West",
-    "posters": [
-      "data/covers/112874.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/8afe7323856249c73fe99086157110e2.jpg",
-      "https://cdn2.steamgriddb.com/hero/4ef10445b952a8b3c93a9379d581146a.jpg",
-      "https://cdn2.steamgriddb.com/hero/279b369266fbc65a0f271fe465b9e8e0.png",
-      "https://cdn2.steamgriddb.com/hero/c2d66337ca53fe0c1c58a92f2665ef70.png",
-      "https://cdn2.steamgriddb.com/hero/23a3e6f194568999c9a9737703423dfa.png",
-      "https://cdn2.steamgriddb.com/hero/357ce6d68076ea178620a62a901349d4.jpg",
-      "https://cdn2.steamgriddb.com/hero/07ba1599ce7c572506e7ea702fee5415.png",
-      "https://cdn2.steamgriddb.com/hero/94302fbe2968597131a0ae606df3f5e4.png"
-    ],
-    "releaseYear": 2022,
-    "rating": 89,
-    "platforms": [
-      "PlayStation 4",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 140839,
     "name": "Mass Effect Legendary Edition",
     "posters": [
@@ -5565,6 +5543,34 @@
       "Shooter",
       "Role-playing (RPG)",
       "Strategy",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 112874,
+    "name": "Horizon Forbidden West",
+    "posters": [
+      "data/covers/112874.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/8afe7323856249c73fe99086157110e2.jpg",
+      "https://cdn2.steamgriddb.com/hero/4ef10445b952a8b3c93a9379d581146a.jpg",
+      "https://cdn2.steamgriddb.com/hero/279b369266fbc65a0f271fe465b9e8e0.png",
+      "https://cdn2.steamgriddb.com/hero/c2d66337ca53fe0c1c58a92f2665ef70.png",
+      "https://cdn2.steamgriddb.com/hero/23a3e6f194568999c9a9737703423dfa.png",
+      "https://cdn2.steamgriddb.com/hero/357ce6d68076ea178620a62a901349d4.jpg",
+      "https://cdn2.steamgriddb.com/hero/07ba1599ce7c572506e7ea702fee5415.png",
+      "https://cdn2.steamgriddb.com/hero/94302fbe2968597131a0ae606df3f5e4.png"
+    ],
+    "releaseYear": 2022,
+    "rating": 89,
+    "platforms": [
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -6848,6 +6854,7 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/aa63cb5db66c1e8ef5028857ff1de37a.png",
       "https://cdn2.steamgriddb.com/hero/07d87a49fed03cc7d85a6f919f781c24.jpg",
+      "https://cdn2.steamgriddb.com/hero/fa4a520a7d75a890a306937ff0197866.jpg",
       "https://cdn2.steamgriddb.com/hero/f06d05041bc0e147609eabdb70a68e37.png",
       "https://cdn2.steamgriddb.com/hero/31c9d89fb29581af24f3ae4934efba58.jpg",
       "https://cdn2.steamgriddb.com/hero/f1cab1954b1fc4ff1914fc819d30f3c1.jpg",
