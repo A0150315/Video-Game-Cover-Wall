@@ -1045,8 +1045,8 @@
       "https://cdn2.steamgriddb.com/hero/6b5bf4d4122957763ce3b07201e4003e.png",
       "https://cdn2.steamgriddb.com/hero/33ef701c8059391708f1c3ddbe9f1f81.png",
       "https://cdn2.steamgriddb.com/hero/966027bad581348e96055f49c8af90f6.png",
-      "https://cdn2.steamgriddb.com/hero/4d5c3e59543d48a0ea6152d4bad9a10d.png",
       "https://cdn2.steamgriddb.com/hero/ae3d525daf92cee0003a7f2d92c34ea3.png",
+      "https://cdn2.steamgriddb.com/hero/4d5c3e59543d48a0ea6152d4bad9a10d.png",
       "https://cdn2.steamgriddb.com/hero/5a9261e940edbb56aab440902b1454e2.png",
       "https://cdn2.steamgriddb.com/hero/d23955eb48756631458a893ea6210428.jpg",
       "https://cdn2.steamgriddb.com/hero/32f14bac32a5cce63388a2ec80598c08.png"
@@ -1319,8 +1319,8 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/beac6d8fdd97a5e184ace84f9988a0fc.png",
-      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/452ae4bfb0544b0da41c345a2f1b5309.png",
+      "https://cdn2.steamgriddb.com/hero/23f811e37729965843d2906bda3eb947.png",
       "https://cdn2.steamgriddb.com/hero/763fed0defbe882aea794b20e4569b6c.png",
       "https://cdn2.steamgriddb.com/hero/56cb1764fd28103317c9cbc01f0e2f25.png",
       "https://cdn2.steamgriddb.com/hero/b2f12bd1a06e541cf214a57feb010bd1.jpg",
@@ -1728,9 +1728,9 @@
       "https://cdn2.steamgriddb.com/hero/fbf5a0f7b2ac2ffd30e433d6c394eb8f.png",
       "https://cdn2.steamgriddb.com/hero/a1677f67c9e0342b5dd4dd69762a0c43.png",
       "https://cdn2.steamgriddb.com/hero/4c562a922dda29172f86955ed505472e.png",
+      "https://cdn2.steamgriddb.com/hero/e2a5f13d6b6f916a564810e6fed60730.png",
       "https://cdn2.steamgriddb.com/hero/aca4bc50f57f2a211fde11758160a688.png",
-      "https://cdn2.steamgriddb.com/hero/530c64ce47e128820c350b8d62023927.png",
-      "https://cdn2.steamgriddb.com/hero/e7349182e7fd37666d520a499bcb3762.png"
+      "https://cdn2.steamgriddb.com/hero/530c64ce47e128820c350b8d62023927.png"
     ],
     "releaseYear": 2014,
     "rating": 90,
@@ -1827,9 +1827,9 @@
       "https://cdn2.steamgriddb.com/hero/a540033cae33272f44875ca0a0921ed4.png",
       "https://cdn2.steamgriddb.com/hero/f64b80080d773c653f03c03d50e2282c.jpg",
       "https://cdn2.steamgriddb.com/hero/696e8c935c8ce98badc28242fad73dfb.png",
+      "https://cdn2.steamgriddb.com/hero/a57b3c26174f2ec2c5e8c83044073c1c.png",
       "https://cdn2.steamgriddb.com/hero/5059216b9ce4e76eed1e909d6c7fbc52.png",
-      "https://cdn2.steamgriddb.com/hero/e67eecf0ca844bd510ca62420eb53769.png",
-      "https://cdn2.steamgriddb.com/hero/86a2cd9c81622bc127010daa5acce587.png"
+      "https://cdn2.steamgriddb.com/hero/e67eecf0ca844bd510ca62420eb53769.png"
     ],
     "releaseYear": 2007,
     "rating": 90,
@@ -2631,43 +2631,6 @@
     ]
   },
   {
-    "id": 40477,
-    "name": "Slay the Spire",
-    "posters": [
-      "data/covers/40477.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/5cfa02f9154d8220d0a911d6ca82ddb5.png",
-      "https://cdn2.steamgriddb.com/hero/c27c5f620909cb0edeeb508e6a83bdf0.png",
-      "https://cdn2.steamgriddb.com/hero/1ab5aada2cb986e11015afe596b6a57a.png",
-      "https://cdn2.steamgriddb.com/hero/91c36e90096e5b5b6d5de85077018406.png",
-      "https://cdn2.steamgriddb.com/hero/086e34bf4e3aebbb142ead2fd4901c0a.png",
-      "https://cdn2.steamgriddb.com/hero/c10e0ec01bfb458ce0ce532fe1f07873.png",
-      "https://cdn2.steamgriddb.com/hero/d632dab0bd82fad268f38b319729e1c3.png",
-      "https://cdn2.steamgriddb.com/hero/94d3f952cdecf25fcd46982fd373990a.png"
-    ],
-    "releaseYear": 2019,
-    "rating": 88,
-    "platforms": [
-      "PlayStation 4",
-      "Linux",
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS",
-      "Mac",
-      "Xbox One",
-      "Nintendo Switch"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Strategy",
-      "Turn-based strategy (TBS)",
-      "Adventure",
-      "Indie",
-      "Card & Board Game"
-    ]
-  },
-  {
     "id": 41,
     "name": "Deus Ex",
     "posters": [
@@ -2745,6 +2708,43 @@
       "Point-and-click",
       "Puzzle",
       "Adventure"
+    ]
+  },
+  {
+    "id": 40477,
+    "name": "Slay the Spire",
+    "posters": [
+      "data/covers/40477.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/5cfa02f9154d8220d0a911d6ca82ddb5.png",
+      "https://cdn2.steamgriddb.com/hero/c27c5f620909cb0edeeb508e6a83bdf0.png",
+      "https://cdn2.steamgriddb.com/hero/1ab5aada2cb986e11015afe596b6a57a.png",
+      "https://cdn2.steamgriddb.com/hero/91c36e90096e5b5b6d5de85077018406.png",
+      "https://cdn2.steamgriddb.com/hero/086e34bf4e3aebbb142ead2fd4901c0a.png",
+      "https://cdn2.steamgriddb.com/hero/c10e0ec01bfb458ce0ce532fe1f07873.png",
+      "https://cdn2.steamgriddb.com/hero/d632dab0bd82fad268f38b319729e1c3.png",
+      "https://cdn2.steamgriddb.com/hero/94d3f952cdecf25fcd46982fd373990a.png"
+    ],
+    "releaseYear": 2019,
+    "rating": 88,
+    "platforms": [
+      "PlayStation 4",
+      "Linux",
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "Mac",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Strategy",
+      "Turn-based strategy (TBS)",
+      "Adventure",
+      "Indie",
+      "Card & Board Game"
     ]
   },
   {
@@ -3325,6 +3325,29 @@
     ]
   },
   {
+    "id": 620,
+    "name": "Burnout Paradise",
+    "posters": [
+      "data/covers/620.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/1068c6e4c8051cfd4e9ea8072e3189e2.jpg",
+      "https://cdn2.steamgriddb.com/hero/487d2595b01818e7e50ab02cae458182.png",
+      "https://cdn2.steamgriddb.com/hero/d82e8c597f33f54ae2396e3effc34fbd.jpg",
+      "https://cdn2.steamgriddb.com/hero/bd5e1e0597ef620657bdd9f8b6f397a9.jpg"
+    ],
+    "releaseYear": 2008,
+    "rating": 87,
+    "platforms": [
+      "PlayStation 3",
+      "PC (Microsoft Windows)",
+      "Xbox 360"
+    ],
+    "genres": [
+      "Racing"
+    ]
+  },
+  {
     "id": 11737,
     "name": "Outer Wilds",
     "posters": [
@@ -3355,29 +3378,6 @@
       "Simulator",
       "Adventure",
       "Indie"
-    ]
-  },
-  {
-    "id": 620,
-    "name": "Burnout Paradise",
-    "posters": [
-      "data/covers/620.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/1068c6e4c8051cfd4e9ea8072e3189e2.jpg",
-      "https://cdn2.steamgriddb.com/hero/487d2595b01818e7e50ab02cae458182.png",
-      "https://cdn2.steamgriddb.com/hero/d82e8c597f33f54ae2396e3effc34fbd.jpg",
-      "https://cdn2.steamgriddb.com/hero/bd5e1e0597ef620657bdd9f8b6f397a9.jpg"
-    ],
-    "releaseYear": 2008,
-    "rating": 87,
-    "platforms": [
-      "PlayStation 3",
-      "PC (Microsoft Windows)",
-      "Xbox 360"
-    ],
-    "genres": [
-      "Racing"
     ]
   },
   {
@@ -4552,10 +4552,10 @@
       "https://cdn2.steamgriddb.com/hero/c2cb5756ab726e065755c4743ef4cb87.png",
       "https://cdn2.steamgriddb.com/hero/d7443dfe18d3fabe07b4f4c99b92b031.jpg",
       "https://cdn2.steamgriddb.com/hero/7f4c930feecc8cf0591498c3ccfdba1e.png",
-      "https://cdn2.steamgriddb.com/hero/981020b1e5c06e2a5b64240682df92ec.png",
       "https://cdn2.steamgriddb.com/hero/824476981708e1e6f7881f478f48c7e9.png",
       "https://cdn2.steamgriddb.com/hero/a263182ffb5ca713bff789b332b8dff5.jpg",
-      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg"
+      "https://cdn2.steamgriddb.com/hero/7796adb4d14bd64956eb240c7589b47f.jpg",
+      "https://cdn2.steamgriddb.com/hero/fc449691a99fc1782780ef6b8683f42b.png"
     ],
     "releaseYear": 2026,
     "rating": 92,
@@ -5723,33 +5723,6 @@
     ]
   },
   {
-    "id": 168668,
-    "name": "Uncharted 4: A Thief's End - Remastered",
-    "posters": [
-      "data/covers/168668.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/81ef6cd96ab8d7992d5a291b20897ec4.jpg",
-      "https://cdn2.steamgriddb.com/hero/21a38ed2ee0c2c081c31286d29db2acc.png",
-      "https://cdn2.steamgriddb.com/hero/bbf514d16a56cba73809fd0b7e262436.png",
-      "https://cdn2.steamgriddb.com/hero/eeb7eebbb38d3cd16f18d4a68f065866.png",
-      "https://cdn2.steamgriddb.com/hero/07a81d45ff030b63fe2a0f375b779f09.png",
-      "https://cdn2.steamgriddb.com/hero/df7c2b3c3966426c14e4b3005c931eb1.png",
-      "https://cdn2.steamgriddb.com/hero/baef4802848fb2c2e3026a7f26a53315.png",
-      "https://cdn2.steamgriddb.com/hero/f7b6da9dedde15499538bf7e5e23f0ee.png"
-    ],
-    "releaseYear": 2022,
-    "rating": 88,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 134582,
     "name": "Ratchet & Clank: Rift Apart",
     "posters": [
@@ -5774,6 +5747,33 @@
     "genres": [
       "Shooter",
       "Platform",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 168668,
+    "name": "Uncharted 4: A Thief's End - Remastered",
+    "posters": [
+      "data/covers/168668.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/81ef6cd96ab8d7992d5a291b20897ec4.jpg",
+      "https://cdn2.steamgriddb.com/hero/21a38ed2ee0c2c081c31286d29db2acc.png",
+      "https://cdn2.steamgriddb.com/hero/bbf514d16a56cba73809fd0b7e262436.png",
+      "https://cdn2.steamgriddb.com/hero/eeb7eebbb38d3cd16f18d4a68f065866.png",
+      "https://cdn2.steamgriddb.com/hero/07a81d45ff030b63fe2a0f375b779f09.png",
+      "https://cdn2.steamgriddb.com/hero/df7c2b3c3966426c14e4b3005c931eb1.png",
+      "https://cdn2.steamgriddb.com/hero/baef4802848fb2c2e3026a7f26a53315.png",
+      "https://cdn2.steamgriddb.com/hero/f7b6da9dedde15499538bf7e5e23f0ee.png"
+    ],
+    "releaseYear": 2022,
+    "rating": 88,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
@@ -6527,13 +6527,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/775f2b72be53bca3388d908ec8e28e83.jpg",
+      "https://cdn2.steamgriddb.com/hero/71b2529ef4e80653546612cf7df448c3.jpg",
       "https://cdn2.steamgriddb.com/hero/b5870795b849ce8888748b792579bea6.jpg",
       "https://cdn2.steamgriddb.com/hero/cd0d38dfeb7b86562529876d8b6153b7.jpg",
       "https://cdn2.steamgriddb.com/hero/fa16982e0beb5e2d3a4b8e13fb806a9f.jpg",
       "https://cdn2.steamgriddb.com/hero/17b92197f1c3dad77a22d216f685fdc6.jpg",
       "https://cdn2.steamgriddb.com/hero/14701dbe42d3932ec125ef008f5f8b45.jpg",
-      "https://cdn2.steamgriddb.com/hero/e18c3a738d1e7c4c987798c0d18769e4.jpg",
-      "https://cdn2.steamgriddb.com/hero/d8da53844282578c02828bc87dc46f58.jpg"
+      "https://cdn2.steamgriddb.com/hero/e18c3a738d1e7c4c987798c0d18769e4.jpg"
     ],
     "releaseYear": 2026,
     "rating": 86,
@@ -7165,27 +7165,6 @@
     ]
   },
   {
-    "id": 28029,
-    "name": "Half-Life 3",
-    "posters": [
-      "data/covers/28029.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/ec4b2e408e41a86f2fd70cc17c564994.png",
-      "https://cdn2.steamgriddb.com/hero/4fd04fbeeb9aabf2f029c8133c4bf881.jpg"
-    ],
-    "releaseYear": 0,
-    "rating": 0,
-    "platforms": [
-      "Linux",
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "genres": [
-      "Shooter"
-    ]
-  },
-  {
     "id": 350503,
     "name": "Blood Message",
     "posters": [
@@ -7209,6 +7188,27 @@
     ],
     "genres": [
       "Adventure"
+    ]
+  },
+  {
+    "id": 28029,
+    "name": "Half-Life 3",
+    "posters": [
+      "data/covers/28029.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/ec4b2e408e41a86f2fd70cc17c564994.png",
+      "https://cdn2.steamgriddb.com/hero/4fd04fbeeb9aabf2f029c8133c4bf881.jpg"
+    ],
+    "releaseYear": 0,
+    "rating": 0,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "genres": [
+      "Shooter"
     ]
   },
   {
