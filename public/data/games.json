@@ -753,8 +753,8 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/e2ccf95a7f2e1878fcafc8376649b6e8.png",
       "https://cdn2.steamgriddb.com/hero/55c11616b1aeb14d5166f02b07e17eb7.png",
-      "https://cdn2.steamgriddb.com/hero/8fc019d475d2d5220014dd496524b7d0.png",
       "https://cdn2.steamgriddb.com/hero/7e806cac30fa898ea5f94dd6224f49c8.png",
+      "https://cdn2.steamgriddb.com/hero/8fc019d475d2d5220014dd496524b7d0.png",
       "https://cdn2.steamgriddb.com/hero/00841c11a439c66f349544070b8ae045.png",
       "https://cdn2.steamgriddb.com/hero/8a146f1a3da4700cbf03cdc55e2daae6.png",
       "https://cdn2.steamgriddb.com/hero/6a45c2b39692eedbfd0b378c47a5a693.jpg",
@@ -1571,6 +1571,32 @@
     ]
   },
   {
+    "id": 2985,
+    "name": "Persona 4 Golden",
+    "posters": [
+      "data/covers/2985.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/5a834ec7e9dc45a5fae01dc7497e534f.png",
+      "https://cdn2.steamgriddb.com/hero/0e77458dd99a75aba518e5e70728aa5b.png",
+      "https://cdn2.steamgriddb.com/hero/5b6197f0d9457592cc439fce42933ebb.png",
+      "https://cdn2.steamgriddb.com/hero/66c3fc5cce73d075260679880ee17680.png",
+      "https://cdn2.steamgriddb.com/hero/9b48bc0354c5477f2baf720f96cd2e43.jpg",
+      "https://cdn2.steamgriddb.com/hero/2df41f38afef75d8c599483001daf2e1.jpg",
+      "https://cdn2.steamgriddb.com/hero/380300f2977be97431f05aacf79c59d8.png",
+      "https://cdn2.steamgriddb.com/hero/e4287a184ea4fcadd89e90717c88e3f9.png"
+    ],
+    "releaseYear": 2012,
+    "rating": 90,
+    "platforms": [
+      "PlayStation Vita"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
     "id": 1985,
     "name": "Metal Gear Solid V: The Phantom Pain",
     "posters": [
@@ -1598,32 +1624,6 @@
     "genres": [
       "Shooter",
       "Tactical",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 2985,
-    "name": "Persona 4 Golden",
-    "posters": [
-      "data/covers/2985.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/5a834ec7e9dc45a5fae01dc7497e534f.png",
-      "https://cdn2.steamgriddb.com/hero/0e77458dd99a75aba518e5e70728aa5b.png",
-      "https://cdn2.steamgriddb.com/hero/5b6197f0d9457592cc439fce42933ebb.png",
-      "https://cdn2.steamgriddb.com/hero/66c3fc5cce73d075260679880ee17680.png",
-      "https://cdn2.steamgriddb.com/hero/9b48bc0354c5477f2baf720f96cd2e43.jpg",
-      "https://cdn2.steamgriddb.com/hero/2df41f38afef75d8c599483001daf2e1.jpg",
-      "https://cdn2.steamgriddb.com/hero/380300f2977be97431f05aacf79c59d8.png",
-      "https://cdn2.steamgriddb.com/hero/e4287a184ea4fcadd89e90717c88e3f9.png"
-    ],
-    "releaseYear": 2012,
-    "rating": 90,
-    "platforms": [
-      "PlayStation Vita"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -3962,13 +3962,13 @@
     ],
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/1baff70e2669e8376347efd3a874a341.png",
-      "https://cdn2.steamgriddb.com/hero/204fdcae117b31aa8d74aad10e7e37ce.png",
       "https://cdn2.steamgriddb.com/hero/90fd26a243f6d14c4b3df082cdc8da66.png",
+      "https://cdn2.steamgriddb.com/hero/204fdcae117b31aa8d74aad10e7e37ce.png",
       "https://cdn2.steamgriddb.com/hero/1b38cc09ed3fb15e797212489bdb9e48.png",
       "https://cdn2.steamgriddb.com/hero/97cc775a12dd85b38c4c63bf11e43fef.png",
       "https://cdn2.steamgriddb.com/hero/89f927c72c9114c5c36b7fdb2d1198a8.jpg",
-      "https://cdn2.steamgriddb.com/hero/3de74f78d82c374f9edd8dc7f3b126ed.png",
-      "https://cdn2.steamgriddb.com/hero/f070d86251aaa3f977261bc44bce5341.jpg"
+      "https://cdn2.steamgriddb.com/hero/f070d86251aaa3f977261bc44bce5341.jpg",
+      "https://cdn2.steamgriddb.com/hero/3de74f78d82c374f9edd8dc7f3b126ed.png"
     ],
     "releaseYear": 2016,
     "rating": 86,
@@ -4470,7 +4470,7 @@
       "https://cdn2.steamgriddb.com/hero/d1bce81c9cffa0442874e4fe688fccaf.png"
     ],
     "releaseYear": 2024,
-    "rating": 92,
+    "rating": 93,
     "platforms": [
       "PlayStation 5"
     ],
@@ -4939,7 +4939,7 @@
       "https://cdn2.steamgriddb.com/hero/dc23640934cc23782aba6c6058d6aca3.png",
       "https://cdn2.steamgriddb.com/hero/adac3ab52816548eaad12812ffe86574.jpg",
       "https://cdn2.steamgriddb.com/hero/3c8f39934eb407254cd865270c5492f6.png",
-      "https://cdn2.steamgriddb.com/hero/1258e7898e0d685adf6b58d762e21ca4.png"
+      "https://cdn2.steamgriddb.com/hero/323e46bc728642bee163428297b0ec46.png"
     ],
     "releaseYear": 2026,
     "rating": 90,
@@ -5132,6 +5132,37 @@
     ]
   },
   {
+    "id": 252647,
+    "name": "Persona 3 Reload",
+    "posters": [
+      "data/covers/252647.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/915464a6b655320681a2a2557623a88c.png",
+      "https://cdn2.steamgriddb.com/hero/7587d3514b0acf05f71217ccedc39a0e.png",
+      "https://cdn2.steamgriddb.com/hero/edb932e845b3b816bc39ef91f702042b.png",
+      "https://cdn2.steamgriddb.com/hero/f5376def264bb8f80e75febe0a36b089.png",
+      "https://cdn2.steamgriddb.com/hero/f52cb0325088a89af9c48d4e89dd2ce2.png",
+      "https://cdn2.steamgriddb.com/hero/b1248c25e8dd803710143fa7cb1a80ff.png",
+      "https://cdn2.steamgriddb.com/hero/b87dbad34e20b42e70f2ff693ad9537d.png",
+      "https://cdn2.steamgriddb.com/hero/9bcc497db9a888cacffb2780c613790c.png"
+    ],
+    "releaseYear": 2024,
+    "rating": 89,
+    "platforms": [
+      "Xbox Series X|S",
+      "PlayStation 4",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Xbox One"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
     "id": 134606,
     "name": "Demon's Souls",
     "posters": [
@@ -5244,37 +5275,6 @@
     "genres": [
       "Role-playing (RPG)",
       "Turn-based strategy (TBS)",
-      "Adventure"
-    ]
-  },
-  {
-    "id": 252647,
-    "name": "Persona 3 Reload",
-    "posters": [
-      "data/covers/252647.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/915464a6b655320681a2a2557623a88c.png",
-      "https://cdn2.steamgriddb.com/hero/7587d3514b0acf05f71217ccedc39a0e.png",
-      "https://cdn2.steamgriddb.com/hero/edb932e845b3b816bc39ef91f702042b.png",
-      "https://cdn2.steamgriddb.com/hero/f5376def264bb8f80e75febe0a36b089.png",
-      "https://cdn2.steamgriddb.com/hero/f52cb0325088a89af9c48d4e89dd2ce2.png",
-      "https://cdn2.steamgriddb.com/hero/b1248c25e8dd803710143fa7cb1a80ff.png",
-      "https://cdn2.steamgriddb.com/hero/b87dbad34e20b42e70f2ff693ad9537d.png",
-      "https://cdn2.steamgriddb.com/hero/9bcc497db9a888cacffb2780c613790c.png"
-    ],
-    "releaseYear": 2024,
-    "rating": 89,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 4",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Xbox One"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -5487,34 +5487,6 @@
     ]
   },
   {
-    "id": 117297,
-    "name": "Aion 2",
-    "posters": [
-      "data/covers/117297.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
-      "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
-      "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
-      "https://cdn2.steamgriddb.com/hero/9f1f420b2de771cc35e6f422d928775b.png",
-      "https://cdn2.steamgriddb.com/hero/967b664a4304098ac3c0c12cb92a5de8.png",
-      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
-      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
-      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png"
-    ],
-    "releaseYear": 2025,
-    "rating": 89,
-    "platforms": [
-      "Android",
-      "PC (Microsoft Windows)",
-      "iOS"
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure"
-    ]
-  },
-  {
     "id": 140839,
     "name": "Mass Effect Legendary Edition",
     "posters": [
@@ -5599,6 +5571,34 @@
     ],
     "genres": [
       "Puzzle",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 117297,
+    "name": "Aion 2",
+    "posters": [
+      "data/covers/117297.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/6531a98f0c7d3f6462c461fe46c632fe.png",
+      "https://cdn2.steamgriddb.com/hero/57e82787ed765d35b35a286918e7fb71.png",
+      "https://cdn2.steamgriddb.com/hero/9b937c8ab128933ebde69d2036b21fe0.png",
+      "https://cdn2.steamgriddb.com/hero/9f1f420b2de771cc35e6f422d928775b.png",
+      "https://cdn2.steamgriddb.com/hero/967b664a4304098ac3c0c12cb92a5de8.png",
+      "https://cdn2.steamgriddb.com/hero/82279ea98c68eb5f5bda286efe5ebab6.png",
+      "https://cdn2.steamgriddb.com/hero/d87ba2602eb78dec55cea8d6bf5db631.png",
+      "https://cdn2.steamgriddb.com/hero/19312eb5dcc4c6cefddd15d4d1cceca8.png"
+    ],
+    "releaseYear": 2025,
+    "rating": 89,
+    "platforms": [
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS"
+    ],
+    "genres": [
+      "Role-playing (RPG)",
       "Adventure"
     ]
   },
@@ -5968,10 +5968,10 @@
       "https://cdn2.steamgriddb.com/hero/7b768b11f3424457e8d2958b2f670d60.png",
       "https://cdn2.steamgriddb.com/hero/b94f73bd89a64970ead711d67d7b0bc6.jpg",
       "https://cdn2.steamgriddb.com/hero/9974b2d01e7436f2a9f206329e40370c.jpg",
+      "https://cdn2.steamgriddb.com/hero/6f96b32950aa95f9cca659c7bd483f55.png",
       "https://cdn2.steamgriddb.com/hero/a2ccc016c4c9cea96d0a9a9277d1535c.png",
       "https://cdn2.steamgriddb.com/hero/f12613bbc3192e2f471d7c39c178f30d.png",
-      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg",
-      "https://cdn2.steamgriddb.com/hero/9e7d04fbbff07517b7b660c0434bac2c.png"
+      "https://cdn2.steamgriddb.com/hero/5fd286ef971606f7e6b05ab1f9e3b410.jpg"
     ],
     "releaseYear": 2025,
     "rating": 87,
@@ -6958,23 +6958,6 @@
     ]
   },
   {
-    "id": 25905,
-    "name": "Winds of Revenge",
-    "posters": [
-      "data/covers/25905.jpg"
-    ],
-    "heroes": [],
-    "releaseYear": 2016,
-    "rating": 0,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "genres": [
-      "Puzzle",
-      "Arcade"
-    ]
-  },
-  {
     "id": 228527,
     "name": "Judas",
     "posters": [
@@ -6991,6 +6974,23 @@
     "genres": [
       "Shooter",
       "Adventure"
+    ]
+  },
+  {
+    "id": 25905,
+    "name": "Winds of Revenge",
+    "posters": [
+      "data/covers/25905.jpg"
+    ],
+    "heroes": [],
+    "releaseYear": 2016,
+    "rating": 0,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "genres": [
+      "Puzzle",
+      "Arcade"
     ]
   },
   {
