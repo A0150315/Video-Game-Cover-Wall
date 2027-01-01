@@ -807,32 +807,6 @@
     ]
   },
   {
-    "id": 1009,
-    "name": "The Last of Us",
-    "posters": [
-      "data/covers/1009.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/6bea0302f5aaab6a0700a70eaf85605e.png",
-      "https://cdn2.steamgriddb.com/hero/6eda0403281df4b9a24d37790828effb.png",
-      "https://cdn2.steamgriddb.com/hero/7695ea769f021803c508817dd374bb27.png",
-      "https://cdn2.steamgriddb.com/hero/e826eaaf7a8c5f8be22153762a98ebe2.jpg",
-      "https://cdn2.steamgriddb.com/hero/29fe9fa1194f3e4c69f9a5477839526e.jpg",
-      "https://cdn2.steamgriddb.com/hero/5416967f58f1726f626753b88ecefd40.jpg",
-      "https://cdn2.steamgriddb.com/hero/d4c074c60c57087c95fd0a17f986210c.png",
-      "https://cdn2.steamgriddb.com/hero/5d582c50afcf15d63acdfa2df2f088e6.png"
-    ],
-    "releaseYear": 2013,
-    "rating": 92,
-    "platforms": [
-      "PlayStation 3"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 1128,
     "name": "Castlevania: Symphony of the Night",
     "posters": [
@@ -859,6 +833,32 @@
     "genres": [
       "Platform",
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 1009,
+    "name": "The Last of Us",
+    "posters": [
+      "data/covers/1009.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/6bea0302f5aaab6a0700a70eaf85605e.png",
+      "https://cdn2.steamgriddb.com/hero/6eda0403281df4b9a24d37790828effb.png",
+      "https://cdn2.steamgriddb.com/hero/7695ea769f021803c508817dd374bb27.png",
+      "https://cdn2.steamgriddb.com/hero/e826eaaf7a8c5f8be22153762a98ebe2.jpg",
+      "https://cdn2.steamgriddb.com/hero/29fe9fa1194f3e4c69f9a5477839526e.jpg",
+      "https://cdn2.steamgriddb.com/hero/5416967f58f1726f626753b88ecefd40.jpg",
+      "https://cdn2.steamgriddb.com/hero/d4c074c60c57087c95fd0a17f986210c.png",
+      "https://cdn2.steamgriddb.com/hero/5d582c50afcf15d63acdfa2df2f088e6.png"
+    ],
+    "releaseYear": 2013,
+    "rating": 92,
+    "platforms": [
+      "PlayStation 3"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
@@ -5019,8 +5019,8 @@
     "heroes": [
       "https://cdn2.steamgriddb.com/hero/0dd95a7728742f77d0bcd4a5988b0daa.jpg",
       "https://cdn2.steamgriddb.com/hero/7754747050d51e40650737204a3c02d5.png",
-      "https://cdn2.steamgriddb.com/hero/d9970d914c7f3e873ae0c999aed5fcdc.png",
       "https://cdn2.steamgriddb.com/hero/e19bd161e67208d50a8dd6f3ba3ea582.jpg",
+      "https://cdn2.steamgriddb.com/hero/d9970d914c7f3e873ae0c999aed5fcdc.png",
       "https://cdn2.steamgriddb.com/hero/55b963b039cd73cc8f61b6730f0d5099.png",
       "https://cdn2.steamgriddb.com/hero/225b13b17df5a65427070216ac0a2b10.jpg",
       "https://cdn2.steamgriddb.com/hero/51a1f67432f7cb0f6e885a6b9dcaf1f1.png",
@@ -6016,35 +6016,6 @@
     ]
   },
   {
-    "id": 134612,
-    "name": "Pragmata",
-    "posters": [
-      "data/covers/134612.jpg"
-    ],
-    "heroes": [
-      "https://cdn2.steamgriddb.com/hero/0b9f166f1f75217d3a28dc96e53eecfb.png",
-      "https://cdn2.steamgriddb.com/hero/b5a62c52a3558ae63099a7b1f21a46e1.png",
-      "https://cdn2.steamgriddb.com/hero/1593937e2099ea418f9c25f83e5425aa.png",
-      "https://cdn2.steamgriddb.com/hero/646d2f7cc11dd365e6f0aaa39831a7cc.png",
-      "https://cdn2.steamgriddb.com/hero/16b42e3bdfb5aa64c9519c72fb9fd613.png",
-      "https://cdn2.steamgriddb.com/hero/2e951e37ba37f327f064614bc8d63378.png",
-      "https://cdn2.steamgriddb.com/hero/c941029b040ed6e0da88249464283423.png",
-      "https://cdn2.steamgriddb.com/hero/7e2967e9f0dfe8106faf21d564639308.jpg"
-    ],
-    "releaseYear": 2026,
-    "rating": 87,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ]
-  },
-  {
     "id": 14741,
     "name": "Psychonauts 2",
     "posters": [
@@ -6101,6 +6072,35 @@
     ],
     "genres": [
       "Role-playing (RPG)",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 134612,
+    "name": "Pragmata",
+    "posters": [
+      "data/covers/134612.jpg"
+    ],
+    "heroes": [
+      "https://cdn2.steamgriddb.com/hero/0b9f166f1f75217d3a28dc96e53eecfb.png",
+      "https://cdn2.steamgriddb.com/hero/b5a62c52a3558ae63099a7b1f21a46e1.png",
+      "https://cdn2.steamgriddb.com/hero/1593937e2099ea418f9c25f83e5425aa.png",
+      "https://cdn2.steamgriddb.com/hero/646d2f7cc11dd365e6f0aaa39831a7cc.png",
+      "https://cdn2.steamgriddb.com/hero/16b42e3bdfb5aa64c9519c72fb9fd613.png",
+      "https://cdn2.steamgriddb.com/hero/2e951e37ba37f327f064614bc8d63378.png",
+      "https://cdn2.steamgriddb.com/hero/c941029b040ed6e0da88249464283423.png",
+      "https://cdn2.steamgriddb.com/hero/7e2967e9f0dfe8106faf21d564639308.jpg"
+    ],
+    "releaseYear": 2026,
+    "rating": 87,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "genres": [
+      "Shooter",
       "Adventure"
     ]
   },
